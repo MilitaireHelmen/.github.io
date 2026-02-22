@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian beret &quot;16 Pantser Division&quot; - Commentaires</title>
+  <description>Belgian beret with the insigna of the &quot;16 Pantser Division&quot;
+ 
+A.B.L. = Armée Belge / Belgisch Leger
+= Army Belgium
+ 
+Black Baret made by preta in the year 1990.
+PRETA according to Google still exists as manufacturer of professional clothing.
+&quot;Pre&quot;vost-&quot;Ta&quot;vernier BVBA;
+Oude Tieltstraat 118 A Meulebeke .
+ 
+
+mitin is the product they used to protect the fabric against the moth.
+
+
+ 
+
+ 
+
+
+
+ 
+
+v
+v
+
+Return to List of Berets
+ 
+Dit is het kenteken van de 16de Geblindeerde Divisie gestationeerd in de B.S.D.
+Werd gedragen met zwarte baret maar met verschillende schildjes onder het kenteken volgens de eenheid :
+
+HK 16 DIV NEHEIM - wit schildje
+17 Ps Bde SIEGEN - wit schildje
+Cie HK en TR 16 DIV NEHEIM - huzaarblauw schildje
+Comd Recce AROLSEN - lichtgeel schildje
+Variatie 2 : kleinere kroon en kop
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3319047736_comment_1.html#c-20306755450" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3319047736_comment_1.html#c-20306397326" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3319047736_comment_1.html#c-20306755450">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3319047736_comment_1.html#c-20306755450</link>
+		<dc:date>2019-05-25T10:05:37+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hello Thierry, I have not found another picture or a beret with this insignia yet , I think that normally there should be a white back ground with this insignia. 
+I bought this beret with an insignia of a logistic unit which never used black berets so I wanted an insignia from a cavalry unit to make the beret original again.  I&#039;m not an expert and I have yet a lot to learn about ABL berets and insignias. I enjoy gathering information and learning.,
+Greetings Bertie</description>
+		<content:encoded><![CDATA[
+			Hello Thierry, I have not found another picture or a beret with this insignia yet , I think that normally there should be a white back ground with this insignia. <br />
+I bought this beret with an insignia of a logistic unit which never used black berets so I wanted an insignia from a cavalry unit to make the beret original again.  I&#039;m not an expert and I have yet a lot to learn about ABL berets and insignias. I enjoy gathering information and learning.,<br />
+Greetings Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3319047736_comment_1.html#c-20306397326">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3319047736_comment_1.html#c-20306397326</link>
+		<dc:date>2019-05-23T23:12:37+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hello! Very Nice! Never seen  this  insigne on a beret...but for sure it must exist! I think that comrecce Is under 1BE corps command.... as 1JP...2JP....and 4ChCh all the best ! Thierry</description>
+		<content:encoded><![CDATA[
+			Hello! Very Nice! Never seen  this  insigne on a beret...but for sure it must exist! I think that comrecce Is under 1BE corps command.... as 1JP...2JP....and 4ChCh all the best ! Thierry
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

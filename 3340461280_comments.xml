@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian beret ZeeMacht - Force Naval volunteers - Commentaires</title>
+  <description>Belgian beret ZeeMacht - Force Naval Seaman
+ 
+ 
+&#65279;ZeeMacht - Force Naval = Navy
+ 
+Beret worn by volunteers,
+ranks below Non-commissioned officers.
+ 
+see; https://en.wikipedia.org/wiki/Belgian_military_ranks
+ 
+ 
+ 
+
+ 
+ 
+MAR = Marine
+PRETA = 
+1999 = Year of production
+ Beret made by preta in the year 1999.
+PRETA according to Google still exists as manufacturer of professional clothing.
+&quot;Pre&quot;vost-&quot;Ta&quot;vernier BVBA;
+Oude Tieltstraat 118 A Meulebeke .
+ 
+Return to List of Berets 
+
+
+
+
+
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340461280_comment_1.html#c-20524049706" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340461280_comment_1.html#c-20523678792" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340461280_comment_1.html#c-20524049706">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3340461280_comment_1.html#c-20524049706</link>
+		<dc:date>2021-03-16T13:19:59+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bonjour Ced
+oui, ce béret est en bon état
+merci pour ton passage,
+Bertie</description>
+		<content:encoded><![CDATA[
+			bonjour Ced<br />
+oui, ce béret est en bon état<br />
+merci pour ton passage,<br />
+Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340461280_comment_1.html#c-20523678792">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3340461280_comment_1.html#c-20523678792</link>
+		<dc:date>2021-03-15T09:01:35+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>comme neuf!!!!!!!!!</description>
+		<content:encoded><![CDATA[
+			comme neuf!!!!!!!!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

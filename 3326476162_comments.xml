@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Panzergrenadiere - Commentaires</title>
+  <description>Germany beret Panzergrenadiere
+ 
+https://de.wikipedia.org/wiki/Panzergrenadiertruppe_(Bundeswehr)
+ 
+The Panzergrenadiertruppe is a branch of troops in the Army of the Bundeswehr. The German Panzergrenadiertruppe is one of the combat troops of the army and forms with the Panzertruppe the troop generale Panzertruppen. The main weapon system of the Panzergrenadiertruppe is the armored infantry vehicle Puma. Attacked is the main task of the fight against enemy infantry and armored units in open terrain, dismounted due to their equipment primarily against enemy infantry in partially covered terrain.
+ 
+text in the beret
+Schmidt + Hartlieb MÜTZEN-FABRIKATION SCHMIDT &amp; HARTLIEB GMBH, HEIDENAU
+M0006
+91
+58
+8405-12-151-8771
+Motten und
+käferecht durch EULAN
+
+ 
+ 
+List of German Berets
+ 
+
+ 
+https://www.youtube.com/watch?v=Ml1vYX8puUk
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343847522" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343847010" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343571654" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343847522">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343847522</link>
+		<dc:date>2019-09-29T09:31:46+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>au fort Eben-Emael cet après-midi?
+à 2 heures de l&#039;après-midi commence une reconstitution re-enactment </description>
+		<content:encoded><![CDATA[
+			au fort Eben-Emael cet après-midi?<br />
+à 2 heures de l&#039;après-midi commence une reconstitution re-enactment 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343847010">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343847010</link>
+		<dc:date>2019-09-29T09:28:03+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced, Panzergrenadiere étaient déjà là dans ww2 https://www.youtube.com/watch?v=rE4gW-khgKs</description>
+		<content:encoded><![CDATA[
+			Merci Ced, Panzergrenadiere étaient déjà là dans ww2 https://www.youtube.com/watch?v=rE4gW-khgKs
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343571654">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3326476162_comment_1.html#c-20343571654</link>
+		<dc:date>2019-09-27T22:15:17+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>SUPERBE! une unité prestigieuse:-)</description>
+		<content:encoded><![CDATA[
+			SUPERBE! une unité prestigieuse:-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands Beret Generale Staf - Commentaires</title>
+  <description>The Netherlands Beret Generale Staf
+ 
+Insigne is used from 1946 till 1976
+ 
+https://nl.wikipedia.org/wiki/Generale_Staf
+ 
+General Staff is a general, though non-exclusive term, denoting in many countries the supreme body that prepares and directs wartime operations in peacetime.
+ 
+The origin of the General Staff system lies in the increased complexity of military operations since the end of the 17th century, which meant that the sovereign, head of state and general could no longer oversee all aspects of command alone and needed helpers. The first impetus was given by Swedish monarchs. Napoleon installed a General Staff, in French &quot;État-major&quot;, for the campaign against the Russians. The idea was then adopted by Prussia and developed into a system: a central General Staff and seconded General Staff officers in the staffs of large units and other key positions. They had been selected and trained for their duties as junior officers. They were all under the control of the same superior, the Chief of the General Staff. The officers in the Central General Staff and the officers on secondment belonged to the same General Staff Corps. Their career was within the Corps. The term General Staff would soon refer to the organization and to the social group, the General Staff officers, characterized by a strict work ethic, close ties, privileged mutual relations, own norms and values, behavior and appearance.
+ 
+ 
+
+ 
+ 
+ 
+
+ 
+Beret made in 1975 by the company ELO. 
+
+ 
+Return to List of Berets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

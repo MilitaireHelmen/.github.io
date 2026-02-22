@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Beret &quot;Korps Burger Bescherming - Corps Protection Civil&quot; - Commentaires</title>
+  <description>Belgian Beret &quot;Korps Burger Bescherming - Corps Protection Civil&quot;
+ 
+Marked CPC-KBB
+ 
+At the end of 1945, the PLB and other known air protection services were transformed into
+N.H.K.-C.N.S. = Nationaal Hulp Korps - Corps National de Secours =
+National Aid Corps - Corps National de Secours and in 1951 again transformed into
+K.B.B.- C.P.C. = Korps Burger Bescherming - Corps Protection Civil =
+Civil Protection Corps - Civil Protection Corps.
+These stamps are also in the berets and other things that were made for this service.
+ 
+Moto: Impavidum ferient ruinae = 
+part of &#8216;Si fractus illabatur orbis impavidum ferient ruinae&#8217; and means: &#8216;Should the world break and fall about him, its ruins will strike him unafraid&#8217;.
+
+ 
+I also have a helmet of this Civil Defense organisation see:
+Befgian M31 helmet used by the Civil Defence
+
+ https://en.wikipedia.org/wiki/Belgian_Civil_Protection
+https://www.civieleveiligheid.be/nl/historiek
+ 
+
+ 
+ 
+Return to List of Berets
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

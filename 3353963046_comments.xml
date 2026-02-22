@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Italian Model 933 helmet Army - Commentaires</title>
+  <description>Italian Model 933 helmet used by the Italian army
+This ia a pre WW2 helmet.
+My helmet is in a beautiful condition and has a leather chin strap
+ 
+Found a very interesting book about italian helmets:
+https://www.difesa.it/Area_Storica_HTML/editoria/2015/100elmetto/Pagine/index.aspx
+ 
+ 
+
+
+
+
+
+ 
+There is also a number in the front, at the inside B 17
+B = SMV Smalteria e Metallurgia Veneta s.p.a. di Bassano del Grappa
+https://bbcc.ibc.regione.emilia-romagna.it/pater/loadcard.do?id_card=228441
+1925/ 1976 , active in  Bassano del Grappa
+enamelling
+Biographical notes
+Smalteria Metallurgica Veneta was founded in 1925 by a company whose capital, of three million lire, was subscribed by a group of Italian, Austrian and German lenders led by the Hungarian brothers Augusto and Adolfo Westen, already owners at the time of numerous plants for the production of enamelled tableware in several Central and Eastern European countries. The management of the Bassano Smalteria was followed by Augusto who moved permanently to Italy. After his death in 1960, the presidency of the company will pass to his nephew Karl Hermann, son of Peter, and in 1973 to his sons, Carlo and Peter jr.
+The first signs of the crisis began in the 1960s, due to a backward and deteriorated production system, with non-renewed production, and to competition that was becoming increasingly fierce. In 1973 the rise in the price of oil and the bank credit block slowed down the expansion projects of the Smalterie, the increase in labor costs, the progressive reduction of the workforce, the redundancy fund led to the bankruptcy of the company in June 1976.
+
+ 
+More information about this helmet can be found at my favorit web site:
+http://world-war-helmets.com/fiche.php?q=Casque-Italien-Mle-933
+ 
+I also found this Italian web site:
+https://www.cascoscoleccion.com/italia/ital33.html
+ 
+This is a webside of the Italian Army:
+http://www.esercito.difesa.it Helmets
+ 
+Return to List of Helmets
+ 
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3353963046_comment_1.html#c-20668587956" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3353963046_comment_1.html#c-20668587956">
+		<title>Commentaire de lor141257</title>
+				<link>https://helmliefhebber.skyrock.com/3353963046_comment_1.html#c-20668587956</link>
+		<dc:date>2023-01-15T08:39:49+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>lor141257</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>joli</description>
+		<content:encoded><![CDATA[
+			joli
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

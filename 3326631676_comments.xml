@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> German Beret Heeresmusikkorps 300 Koblenz - Commentaires</title>
+  <description>German Beret Heeresmusikkorps 300 Koblenz
+ 
+ 
+https://en.wikipedia.org/wiki/Military_bands_of_the_Bundeswehr
+ 
+There are 14 military bands of the Bundeswehr, including those of the German Army, Air Force, Navy, and joint bands. Before 2009, the military musicians of the Bundeswehr constituted a joint specialist service, the Military Music Service (German: Militärmusikdienst), subordinate to the Armed Forces Office (German: Streitkräfteamt). In 2009, as part of a larger reorganisation of the Bundeswehr, the organization of the Military Music Service was replaced by the new Military Music Center of the Bundeswehr (German: Zentrum Militärmusik der Bundeswehr) in Bonn, and several bands were disbanded. The bands of the Bundeswehr provide music for official ceremonies such as the Großer Zapfenstreich and the swearing-in of new recruits. In addition to their traditional military music repertoire, they perform concert band and light music, as well as genres such as jazz, rock, and pop.
+
+
+text in the beret
+Schmidt + Hartlieb MÜTZEN-FABRIKATION SCHMIDT &amp; HARTLIEB GMBH, HEIDENAU
+Q/B51F/K0175/K1244
+3/90       =  March 1990
+61          = size
+8405-12-177-4529
+Motten und
+käferecht durch EULAN
+
+
+
+
+
+
+
+List of German Berets
+ 
+
+
+
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

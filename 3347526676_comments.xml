@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Canadian MK I Helmet GSW 1941 Blok Hoofd (part 2) - Commentaires</title>
+  <description>Canadian MK I Helmet GSW 1941 Blok Hoofd (part 2)
+Continued from Canada Helmet, Steel, MKII GSW 1941 Blok Hoofd
+ 
+These helmets were used the &quot;Bescherming Bevolking&quot; a Dutch organisation founded in 1952.
+The organisation used many refurbished helmets used in WW2.
+
+Additional information can be found at: https://dutchhelmets.nl part Bescherming Bevolking / civil defense
+ 
+ 
+Distinctions on helmets of the Protection Population:
+       
+Regional commander   3 wide blue line surface white
+Provincial commander  3 wide blue line background white
+Head B.B.                     3 wide blue line background white
+Deputy H.B.B.               3 wide blue line background white
+Locally H.B.B.               2 wide blue line background white
+District head                  2 checkered blue line background white
+Deputy District Head     2 checkered blue line background white
+Block head                    1 checkered blue line background white
+Deputy Block Head       1 checkered blue line background white
+ 
+This one is used by a BB Block head, more about these helmets used by the BB see:
+https://dutchhelmets.nl/en/helmets-civil-defense
+ 
+
+
+
+
+
+
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+The stamp in the liner shows M.v.O = Ministerie van Oorlog = Ministry of War.
+194? this liner is Dutch but made before the 1952 the founding year of the BB.
+This is my first liner with the M.v.O stamp, These liners were made for the Netherlands army and re-used by the BB. Ofcourse we do not know if this helmet and liner were ever used by the Dutch army. 
+ 
+ 
+Back to List of Helmets
+ 
+See also my helmets used by the BB:
+Canada Helmet, Steel, Mark II
+United Kingdom Mark III BMB 1944 Dutch BB
+The Netherlands M34 Bescherming Bevolking Helmet
+The Netherlands MKII BB
+The Netherlands MKII BB Block Head
+Beret The Netherlands Bescherming Bevolking
+ 
+People who had a somewhat managerial role at the BB could be found through the Enamel signs. These original signs were attached to the front door or door frame in the 1950s/60s/70s.
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3347526676_comment_1.html#c-20598740334" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3347526676_comment_1.html#c-20598740334">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3347526676_comment_1.html#c-20598740334</link>
+		<dc:date>2022-02-14T09:14:06+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>waouw,belle rentrée Bertie :-)</description>
+		<content:encoded><![CDATA[
+			waouw,belle rentrée Bertie :-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

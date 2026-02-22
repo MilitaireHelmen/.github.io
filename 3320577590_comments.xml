@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Switzerland Helmet Model 18  - Commentaires</title>
+  <description>Switzerland Helmet Model 18 
+ 
+The color of this helmet was used by civil defense forces.
+The liner shows the text:
+M. Hunger
+38 for 1938
+ 
+Switzerland Helmet Model 18 Comparison
+ 
+
+
+ 
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3320577590_comment_1.html#c-20271811038" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3320577590_comment_1.html#c-20271807094" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3320577590_comment_1.html#c-20271811038">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3320577590_comment_1.html#c-20271811038</link>
+		<dc:date>2019-02-09T12:37:40+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced, aussi un bon week-end !</description>
+		<content:encoded><![CDATA[
+			Merci Ced, aussi un bon week-end !
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3320577590_comment_1.html#c-20271807094">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3320577590_comment_1.html#c-20271807094</link>
+		<dc:date>2019-02-09T12:29:16+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Superbe rentrée l ami!
+Passe un bon week-end!&#128579;&#128521;
+Ced</description>
+		<content:encoded><![CDATA[
+			Superbe rentrée l ami!<br />
+Passe un bon week-end!&#128579;&#128521;<br />
+Ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

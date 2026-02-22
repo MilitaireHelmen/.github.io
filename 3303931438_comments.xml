@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> British MK V helmet - Commentaires</title>
+  <description>These are pictures of a British Mark V steel helmet.
+The only difference between the Mark IV is the liner system.
+The Lift Dot stayed.
+
+There are no markings or inscriptions in the metal of the shell.
+ 
+Text on the liner: C.W.L  1985 CN 8415-99-973-6750
+Text on the sock W.S.M LTD CN 8415-99-973-6749
+I haven&#039;t found any information on these companies.
+
+v
+v
+
+
+v
+
+v
+v
+National Stock Number:
+8415-99-973-6750
+Federal Supply Class:
+8415
+National Item Identification Number:
+999736750
+Description:
+SPIDER CROWN,STEEL
+
+Manufacturer Information:
+23-367  U1725 MINISTRY OF DEFENCE AIR DOMESTIC R FERENCE NUMBER USE ONLY
+CN 2252 K2203 MINISTRY OF DEFENCE ARMY
+CN 2252 U1269 MINISTRY OF DEFENCE - DEFENCE LOGIST S ORGANISATION DLO
+v</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

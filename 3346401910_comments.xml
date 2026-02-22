@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian M1 helmet for the airforce 2 new  - Commentaires</title>
+  <description>Belgian M1 helmet for the airforce number 2 new pictures of the Belgium M51 Helmet Airforce #2.
+ 
+These are pictures of my second Belgian Airforce helmet. It is painted light blue with a smooth finish.
+In the rim is stamped VDN 88/1. This helmet is made by the German company
+VDN = Vereinigte Deutsche Nickel-Werke. in the year 1988
+ 
+I got this helmet shell from a neigbour who had been using this shell as a flower pot for some years.
+ 
+These pictures show the cleaned helmet.
+For some additional pictures showing some interesting details see part 2 details
+ 
+I was able to obtain a liner for it see: part 3 The Liner
+ 
+ 
+
+
+
+ 
+ 
+ 
+
+
+ 
+ 
+
+The chin strap of the shell is discolored by the time hanging outside.
+continue at see part 2 details or  part 3 The Liner
+ 
+return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3346401910_comment_1.html#c-20586781470" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3346401910_comment_1.html#c-20586601006" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3346401910_comment_1.html#c-20586781470">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3346401910_comment_1.html#c-20586781470</link>
+		<dc:date>2021-12-19T09:12:31+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>merci, bon weekend
+Bertie</description>
+		<content:encoded><![CDATA[
+			merci, bon weekend<br />
+Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3346401910_comment_1.html#c-20586601006">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3346401910_comment_1.html#c-20586601006</link>
+		<dc:date>2021-12-18T08:59:19+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>passe un bon w-e :-) ced</description>
+		<content:encoded><![CDATA[
+			passe un bon w-e :-) ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

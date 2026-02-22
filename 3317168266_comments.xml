@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch Model 53 Troepenhelm - Commentaires</title>
+  <description>These are pictures of a Dutch Model 53 Troepenhelm.
+This helmet shell is made by Verblifa: see https://nl.wikipedia.org/wiki/Verblifa
+The inscription shows VB 1953
+VB = Verblifa
+1953 year of production, this was the first year of M53 production.
+ 
+see the liner  in the next article: M53 helmet 1953 came with liner SW83
+ 
+I have found an interesting article on the internet see: https://www.mediafire.com/file/kra262vxu5dbve7/talens_ii_507-515_c.pdf/file
+
+
+
+ 
+ 
+Return to List of Helmets
+ 
+ 
+ Verblifa produced Troop helmets (m53) with the following production codes (stamps can be found on the front,
+ inside of the steel outer helmet, on the rim):
+          - KL 1953 VB or whit inkt
+          - VB855S3 en VB55 8S3,
+          - VB55 11S3,
+          - VB55 12S3,
+          - VB56 2S3,
+          - VB56 4S3,
+          - VB56 7S3,
+          - VB56 8S3,
+          - VB56 9S3,
+          - VB56 12S3.
+
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

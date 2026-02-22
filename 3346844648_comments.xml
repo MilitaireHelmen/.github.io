@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Peru M1 clone - Commentaires</title>
+  <description>Peru M1 clone
+ 
+This helmet shell could be an actual USA M1 or clone like the M53 made in The Netherlands.
+
+In the rim we can see the inscription RUCO EP.
+In The Netherlands there is still is a company called Ruco Metaal.
+Site: www.ruco-metaal.nl
+But they were not the makers of these helmets.
+
+I received information that RUCO was not a production company but rather a trading organisation.
+They gathered and refurbished helmets for export.
+A new stainless steel rim would be installed with inscription RUCO or RUCO EP.
+In most cases used USA liners would be installed into the shells.
+I found information on the internet the letters EP  are telling us this helmet was made for Peru, and
+if only RUCO the helmet might have gon to Indonesia.
+These helmets are from the sixties and seventies.
+If someone knows more about RUCO please let me known.
+
+ 
+for additional pictures see Peru M1 clone part 2
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+RUCO EP in the rim
+ 
+  
+ 
+return to List of Helmets
+ 
+information I found:
+ 
+https://www.benvanhelden.nl/helmen/SteelHelmetsWorlds/Netherlands/Netherlands.html
+ 
+https://ablhistoryforum.be/viewtopic.php?f=54&amp;t=7671
+ 
+ 
+https://www.world-war-helmets.com/articles</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3346844648_comment_1.html#c-20592770430" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3346844648_comment_1.html#c-20592770430">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3346844648_comment_1.html#c-20592770430</link>
+		<dc:date>2022-01-18T09:04:08+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe!</description>
+		<content:encoded><![CDATA[
+			superbe!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

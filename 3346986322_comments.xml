@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands beret Regiment Huzaren &quot;Prinses Catharina-Amalia&quot; - Commentaires</title>
+  <description> 
+The Netherlands beret Regiment Huzaren &quot;Prinses Catharina-Amalia&quot;
+ 
+ 
+ 
+The Regiment Huzaren Prinses Catharina-Amalia is a cavalry regiment of the Royal Netherlands Army. The regiment was formed in late 2020 through the amalgamation of three other Dutch cavalry regiments that, at the time, existed in suspension - the Regiment Huzaren Prins Alexander, Regiment Huzaren Van Sytzama and Regiment Huzaren Prins van Oranje.
+The new regiment took over the operation of the army&#039;s remaining main battle tanks, as well as two of the army&#039;s ceremonial units, the Cavalry Escort (Cavalerie Ere Escorte) and the Mounted Units Regimental Band (Regimentsfanfare Bereden Wapens).
+ 
+Part of 43 Gemechaniseerde Brigade
+Garrison/HQ  Bergen-Lohheide
+ 
+Motto:  Pro Rege, Lege et Grege
+            (For King, Law and People) 
+ 
+
+ 
+ 
+ 
+Return to List of Berets
+ 
+Links:
+ 
+https://www.rhpca.nl/
+ 
+ 
+https://www.defensie.nl/onderwerpen/emblemen/emblemen-koninklijke-landmacht/regiment-huzaren-prinses-catharina-amalia
+ 
+https://www.facebook.com/groups/392887261906918/posts/618162136046095/
+ 
+
+ https://www.huzarenvanboreel.nl/index.php/2020/11/20/reorganisatie-regimenten/</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> French Helmet &quot;Casque Troupes Toutes Armes Modèle 51 OTAN&quot; Dunios - Commentaires</title>
+  <description>This helmet is a &quot;Casque Troupes Toutes Armes Modèle 51 OTAN&quot; made by Dunois &amp; Fils de Vincennes in 1962.
+This is an example of a type 3 shell. It has fixed bails but the shape of the bails is different then the type 1.
+ I haven&#039;t found any further information about Dunois.
+ For pictures of the liner that came with this helmet see part 2 the liner 
+v
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

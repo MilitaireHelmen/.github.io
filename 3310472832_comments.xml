@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> 33 Refrains de bataillons chasseurs Fanfare du 27 eme  Bataillon de Chasseurs alpins - Commentaires</title>
+  <description>
+
+Besides army helmets I enjoy army bands like the Fanfare du 27 eme Bataillon de Chasseurs alpins.
+
+
+Les Chasseurs Alpins march in a higher pace, 135 steps in a minute,  then regulary French Troops see this video:
+
+
+ 
+
+Every batallion has his own call:
+
+ 
+Note their beret, it is very large, the soldiers called their &quot;Tarte&quot; 
+a Tarte is a big pie
+ 
+
+ 
+their music is great:
+
+ 
+Mix: Les Chasseurs Alpins together with the Italian Alpini.
+Once enemies.
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3310472832_comment_1.html#c-20473407704" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3310472832_comment_1.html#c-20473401032" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3310472832_comment_1.html#c-20473407704">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3310472832_comment_1.html#c-20473407704</link>
+		<dc:date>2020-09-26T09:29:31+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>oui fantastique, </description>
+		<content:encoded><![CDATA[
+			oui fantastique, 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3310472832_comment_1.html#c-20473401032">
+		<title>Commentaire de fafage</title>
+				<link>https://helmliefhebber.skyrock.com/3310472832_comment_1.html#c-20473401032</link>
+		<dc:date>2020-09-26T08:22:55+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>fafage</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Rien ne vaut la téméraire que j&#039;écoute souvent.</description>
+		<content:encoded><![CDATA[
+			Rien ne vaut la téméraire que j&#039;écoute souvent.
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

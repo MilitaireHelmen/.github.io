@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch M53 helmet 1987 (part 3) - Commentaires</title>
+  <description>Dutch M53 helmet 1987 (part 3)
+continued from Dutch M53 helmet 1987 part 2
+ 
+Both the helmet shell and the liner are made in 1987.
+ 
+The inscription in thie liner is BEC 87.
+BEC = The plastic liners from N.V. BECCON.
+87 = 1987
+ 
+
+ 
+ 
+ 
+ 
+ 
+NV BECCON
+I found information about this company: www.berghapedia.nl/index.php/N.V._Beccon
+ 
+N.v. Beccon, that existed from 1921 until 1993, was located in Doetinchem. One of the directors was Mr b. Becking. The name Beccon stands for Becking and Conijn. 
+It was a metal pressing plant and emaillefabriek, and later also a galvanizing plant. There were petroleum and pans created, and further for example street signs. In a letter of 11 december 1936 to the municipality Bergh is informed that in note 18 street signs are taken according to the information you provide against the cleanliness of contents f. 1.25 per piece NET.
+On 30 november 1944, towards the end of the second world war, the factory bombed by Allied aircraft. A Department that came with the Germans was in use, was destroyed, and part of the factory was in ashes. Director Becking is killed in this attack, as well as its Managing Director Schultz, a worker and three German soldiers. The day before was still present at the funeral in Becking Azewijn by Zeno Door Frost, which likewise factory Director was.
+The company was, along with Vredestein, one of the first who are establised on the Hamburger industrieterrien pants. In 2004 has been in the hands of Intermeco. In 2008 are the premises, located a the north side of the track and to the East of the Misset Street, demolished.
+
+
+Return to List of Helmets
+
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

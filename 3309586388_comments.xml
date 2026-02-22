@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Portugal Model 940/63 helmet - Commentaires</title>
+  <description>These are pictures of my Portuguese  Model 940/63 helmet.
+Capacete M940 = Helmet model 940 = 1940
+Capacete M/940-63 Helmet model 1940 modified in 1963.
+At the moment I do not have a Model 940 in my collection.
+The difference between the two models is that the 940/63 received a new liner design similar as the liner used in the American M1, its called Riddel type.
+I haven&#039;t found any markings within this helmet but I was able to find this helmet has been made by 
+Fábrica de Braço de Prata.
+see: https://en.wikipedia.org/wiki/F%C3%A1brica_de_Bra%C3%A7o_de_Prata
+.
+Again more information on this helmet can be found on my favorit web site:
+https://www.world-war-helmets.com Casque Portugais Mle 940/63
+and on
+http://www.cascoscoleccion.com/portugal/por40.html
+
+This is also interesting:
+http://www.warrelics.eu/portuguese m940/63
+and
+https://www.facebook.com/pg/philipsmilitaryhelmets/photos/?tab=album&amp;album_id=797508940294732
+ 
+https://www.facebook.com/media/set/?set=oa.1693220847662131&amp;type=3
+
+ Equipamento do Exército Português
+
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

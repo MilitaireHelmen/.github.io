@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Artillerietruppe - Commentaires</title>
+  <description>Germany beret Artillerietruppe
+ 
+ https://de.wikipedia.org/wiki/Artillerietruppe_(Bundeswehr)
+ 
+The Artillerietruppe is a branch of troops in the Army of the Bundeswehr. The artillery is one of the combat support troops of the army. It supports the combat troops with artillery fire over long distances. Since the end of the 20th century, the artillery group has been equipped with rocket launchers MARS II and Panzerhaubitzen 2000 as main weapon systems.
+ 
+
+Bamberger Mützen-Industrie
+Adresse
+Bamberger Mützen-Industrie- und Verwaltungs GmbH &amp; Co. KG
+Straße - Nr. Kleberstr. 26
+PLZ - Ort 96047 Bamberg
+Telefon 0951-98134-0
+
+Q/B52F/EQ081/E1703
+V/85
+Grösse 60
+8405-12-177-4528
+
+ 
+ 
+List of German Berets
+ 
+ 
+
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

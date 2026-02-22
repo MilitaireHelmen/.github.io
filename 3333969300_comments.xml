@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands Beret Rabbijn - Commentaires</title>
+  <description>The Netherlands Beret Rabbijn
+ 
+Rabbijn = Rabbi, a jewish priest
+ 
+&quot;To be physically powerful as well as physically powerful. The rabbi works together with other spiritual carers for the same purpose. For soldiers and civilians who live according to the Jewish tradition, rabbis have a responsibility at the special moments in life. For example, when it comes to health , sickness, birth, death, love, the everyday and the sacred, these soldiers recognize themselves more in our view of life than that of others. &quot;
+ 
+
+The tables of the law, above which is the Star of David.
+
+
+
+
+
+This beret is from the early fifties.
+ 
+Return to List of Berets
+ 
+
+this picture was found on:
+https://magazines.defensie.nl/landmacht/2018/05/08_dewetvan7_05-2018
+https://magazines.defensie.nl/landmacht/2018/03/09_dewetvan7_03-2018
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3333969300_comment_1.html#c-20449954566" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3333969300_comment_1.html#c-20449954566">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3333969300_comment_1.html#c-20449954566</link>
+		<dc:date>2020-07-07T22:00:31+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>très belle trouvaille Bertie!!</description>
+		<content:encoded><![CDATA[
+			très belle trouvaille Bertie!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

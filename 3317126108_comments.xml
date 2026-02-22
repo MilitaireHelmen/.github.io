@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands M53 troepenhelm LS77 (part 1) - Commentaires</title>
+  <description> 
+The Netherlands M53 troepenhelm LS77
+ 
+The liner belonging to this shell is presented in part 2
+ 
+ 
+This helmet was a gift from my brother.
+
+
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3317126108_comment_1.html#c-20230861106" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3317126108_comment_1.html#c-20230690368" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3317126108_comment_1.html#c-20230861106">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3317126108_comment_1.html#c-20230861106</link>
+		<dc:date>2018-10-07T22:04:45+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>merci, ami, aussi un bon week-end</description>
+		<content:encoded><![CDATA[
+			merci, ami, aussi un bon week-end
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3317126108_comment_1.html#c-20230690368">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3317126108_comment_1.html#c-20230690368</link>
+		<dc:date>2018-10-07T14:40:18+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>BON dimanche l ami :-)</description>
+		<content:encoded><![CDATA[
+			BON dimanche l ami :-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgium M51 helmet liner used by the Air Force Police - Commentaires</title>
+  <description>Belgium M51 helmet liner.
+ 
+First I had no idea who had used these helmets.
+It looks a lot like the ones used by the Belgium Military Police, see Belgium M51 helmet liner Military Police
+ 
+thanks to my colleague collector &quot;CasquesCollection&quot; I now know more see his blog:
+https://casquescollection.skyrock.com/3336915888-12-1-Sous-casque-de-la-Force-Aerienne-marquage-P.html
+ 
+ This liner was used by &quot;Regimental Police&quot; personnel  at Belgian Air Force bases.
+Now I understand why the I can see grey at places where the white paint came of.
+ 
+This liner is made by SW = Schuberth Werke
+69 = 1969
+ 
+Company still exists: https://www.schuberth.com/en/company/about-us.html
+and https://en.wikipedia.org/wiki/Schuberth
+
+ Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485909302" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485845734" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485837744" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485909302">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485909302</link>
+		<dc:date>2020-11-08T09:18:35+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Dag Thierry, dank U wel voor deze informatie, ik ben er erg blij mee, inderdaad waar de witte verf weg is zie je het oorspronkelijke grijs van de helm, ik vond dat al vreemd.
+met vriendelijke groeten
+Bertie</description>
+		<content:encoded><![CDATA[
+			Dag Thierry, dank U wel voor deze informatie, ik ben er erg blij mee, inderdaad waar de witte verf weg is zie je het oorspronkelijke grijs van de helm, ik vond dat al vreemd.<br />
+met vriendelijke groeten<br />
+Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485845734">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485845734</link>
+		<dc:date>2020-11-07T23:12:58+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Halo Bertie Kijk hier ! https://casquescollection.skyrock.com/3336915888-12-1-Sous-casque-de-la-Force-Aerienne-marquage-P.html</description>
+		<content:encoded><![CDATA[
+			Halo Bertie Kijk hier ! https://casquescollection.skyrock.com/3336915888-12-1-Sous-casque-de-la-Force-Aerienne-marquage-P.html
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485837744">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3336898174_comment_1.html#c-20485837744</link>
+		<dc:date>2020-11-07T22:44:52+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Halo  Bertie! Ik denk dat uw helm een &quot;RP&quot; helm van de LuM is !  Thierry </description>
+		<content:encoded><![CDATA[
+			Halo  Bertie! Ik denk dat uw helm een &quot;RP&quot; helm van de LuM is !  Thierry 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

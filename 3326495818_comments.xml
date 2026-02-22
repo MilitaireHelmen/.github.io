@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> German beret Fallschirmjägertruppe - Commentaires</title>
+  <description>German beret Fallschirmjägertruppe (Bundeswehr)
+ 
+https://de.wikipedia.org/wiki/Fallschirmj%C3%A4gertruppe_(Bundeswehr)
+The Fallschirmjägertruppe is a branch of troops in the Army of the Bundeswehr. The German paratroop troop is one of the combat troops of the army and forms with the hunter and the mountain hunters troop the infantry. The paratroop troop forms the infantry core of German airborne troops. Specially equipped and trained, the paratroop troop serves as an infantry fight in difficult terrain by approaching the parachute jump.
+ 
+https://de.wikipedia.org/wiki/Liste_der_Fallschirmj%C3%A4gerverb%C3%A4nde_der_Bundeswehr
+ 
+
+ 
+
+
+
+ text in the beret
+BINI-Caps
+LHBw 451760
+Grösse 56     2010
+ASD 01020A070
+8405-12-151-8783
+Barettstumpen:
+100% Wolle
+Futter:
+100% Baumwolle
+ 
+ 
+List of German Berets
+ 
+https://www.xn--fallschirmjger-museum-g2b.de/fallschirmj%C3%A4ger/
+
+
+ 
+
+ 
+https://rp-online.de/politik/deutschland/hollands-fallschirmjaeger-verstaerken-bundeswehr_aid-15581729
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

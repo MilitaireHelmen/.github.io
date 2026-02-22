@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Heeresflieger - Commentaires</title>
+  <description>Germany beret Heeresflieger
+ 
+The Army Aviation Troop (HFlgTr) is a type of troop in the army of the Bundeswehr. The German Army Air Force is one of the combat support troops. With its combat and transport helicopters, the Army Aviation Troop contributes to airborne and mechanized operations of the Army.
+https://de.wikipedia.org/wiki/Heeresfliegertruppe_(Bundeswehr)
+ 
+ 
+
+text in the beret
+ASD 01020A050
+Albert Kempf GmbH &amp; Co.KG
+     428738 LHBw
+Grösse: 54        2008
+8405-12-151-8781
+Barettsrumpen:   100% Wolle
+Futter : 100% Baumwolle
+ 
+
+List of German Berets
+
+Return to List of Berets
+ 
+ 
+Links:
+https://www.bundeswehr.de/de/organisation/heer/organisation/truppengattungen/heeresfliegertruppe
+ 
+https://www.bundeswehr.de/de/das-ist-unsere-ausruestung-98408
+ 
+https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/Hubschrauberausbildungszentrum-in-Bueckeburg,heeresflieger104.html
+ 
+
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

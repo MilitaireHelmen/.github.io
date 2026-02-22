@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch Schuberth 826 helmet Tan - Commentaires</title>
+  <description>This article is about my Dutch Model 95 or Schubert 826 helmet.
+It is a composite helmet.
+The company Schuberth still manufactures Combat 826 helmets, see: https://www.schuberth.com/en/products/military/combat-826.html
+ 
+This helmet is painted in a sand color also known as tan.
+The webite Dutchhelmets.nl gives a little additional information about this color.
+ I don&#039;t know if this helmet was actually used by Afghanistan, Battle Group-4.
+
+
+
+
+Afghanistan, Battle Group-4 helmet?
+
+I obtained the helmet missing the sweatband:
+
+I was able to buy a brand new sweat band from https://militaria4you.com/paginas/artikel-details.php?id=3705The picture below shows the new sweatband installed into the helmet, now it is complete again.</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret ABC-Abwehrtruppe - Commentaires</title>
+  <description>Germany beret ABC-Abwehrtruppe
+ 
+ABC-Abwehrtruppe = NBC defense troops
+https://de.wikipedia.org/wiki/ABC-Abwehrtruppe_(Bundeswehr)
+ 
+ 
+
+ 
+ Text in the beret:
+Compton Webb Derby U.K.
+Q/B51F/K0431/F4178
+11/90
+Grösse 59
+8405-12-177-4527
+ 
+ 
+The company who made this beret used by Germany ABC-Abwehrtruppe is Compton Webb Derby U.K..
+COMPTON WEBB (HEADDRESS) LIMITED
+ http://schema.org/PostalAddress&quot; style=&quot;box-sizing: border-box;&quot;&gt;Gosforth Road, Derby, Derbyshire, DE24 8BU
+DISSOLVED Accounts: 1996Age: 83 Year(s)Directors: 4Company No: 00315053Edit Company
+ 
+
+
+ 
+
+ 
+List of German Berets
+ 
+
+ 
+https://www.youtube.com/watch?v=15-eOOB28iU
+ 
+https://www.youtube.com/watch?v=WmOcxMN-u7E
+ 
+https://www.chemie-schule.de/KnowHow/ABC-Abwehrtruppe_(Bundeswehr)</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3325718766_comment_1.html#c-20336154668" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3325718766_comment_1.html#c-20336112894" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3325718766_comment_1.html#c-20336154668">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3325718766_comment_1.html#c-20336154668</link>
+		<dc:date>2019-09-01T15:03:52+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bon dimanche ced, Je regarde la course de F1 maintenant</description>
+		<content:encoded><![CDATA[
+			bon dimanche ced, Je regarde la course de F1 maintenant
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3325718766_comment_1.html#c-20336112894">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3325718766_comment_1.html#c-20336112894</link>
+		<dc:date>2019-09-01T12:25:38+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>tres beau beret !! bon dimanche Bertie!!!!  ced</description>
+		<content:encoded><![CDATA[
+			tres beau beret !! bon dimanche Bertie!!!!  ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

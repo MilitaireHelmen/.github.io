@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Beret USA Multinational Force &amp; Observers - Commentaires</title>
+  <description>Beret USA Multinational Force &amp; Observers
+ To read more about the MFO see: http://mfo.org/en
+and http://www.steenrode-baretten.nl/
+ 
+This beret is made by the company Bancroft Military Caps from Framingham Massachuttes USA 
+https://www.justcollecting.com/miscellania/bancroft vintage military caps
+https://www.bloomberg.com/research/stocks/private/snapshot.asp?privcapId=7664953
+Company Overview
+Bancroft Cap Company manufactures embroidered items for military and civilian customers in the United States. It offers army caps, navy dress caps, army work caps, CAMO caps, baseball caps, berets, school logos, corporate messages, and event themes. The company was founded in 1901 and is based in Cabot, Arkansas. It has a plant in Cabot, Arkansas. On January 16, 2007, Bancroft Cap Company filed a voluntary petition for reorganization under Chapter 11 of the United States Bankruptcy Court for the Eastern District of Arkansas, Little Rock.
+
+ 
+
+ 
+Return to List of Berets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Beret Miliciens Para-Commando - Commentaires</title>
+  <description> 
+Belgian Beret Miliciens Para-Commando
+ 
+A beret like this would be worn by candidate Para-Commando&#039;s
+
+The KAKI beret was worn during training by the conscript para-command candidates in the later period of the regiment. The regimental badge was worn as a badge, namely the wind.
+Picture on these links:
+ http://www.mpcevents.be/kledij/klr_roodgroenmuts1988.html
+
+ 
+ 
+
+ 
+ 
+Return to List of Berets
+ 
+More information and pictures at: 
+http://www.mpcevents.be/gallerij/gallerij20190720.html
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3331246628_comment_1.html#c-20399925656" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3331246628_comment_1.html#c-20399761322" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3331246628_comment_1.html#c-20399925656">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3331246628_comment_1.html#c-20399925656</link>
+		<dc:date>2020-03-27T22:34:35+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>il est beau ce béret Bertie!bon w-e! ced</description>
+		<content:encoded><![CDATA[
+			il est beau ce béret Bertie!bon w-e! ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3331246628_comment_1.html#c-20399761322">
+		<title>Commentaire de legio-patria-nostra1863</title>
+				<link>https://helmliefhebber.skyrock.com/3331246628_comment_1.html#c-20399761322</link>
+		<dc:date>2020-03-27T17:14:38+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>legio-patria-nostra1863</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>beret de candidat para instruction </description>
+		<content:encoded><![CDATA[
+			beret de candidat para instruction 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Romanian paratrooper helmet model 75 (part 2) - Commentaires</title>
+  <description>Romanian paratrooper helmet model 75 (part 2)
+ 
+continued from Romania Helmet model 75 paratrooper
+ 
+ 
+
+
+ 
+ 
+ 
+Return to List of Helmets
+ 
+what all the different helmets used by these Romanian paratroopers in 2017:
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3346671746_comment_1.html#c-20588963558" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3346671746_comment_1.html#c-20588921908" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3346671746_comment_1.html#c-20588963558">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3346671746_comment_1.html#c-20588963558</link>
+		<dc:date>2021-12-31T08:42:22+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>oui j&#039;en suis très content</description>
+		<content:encoded><![CDATA[
+			oui j&#039;en suis très content
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3346671746_comment_1.html#c-20588921908">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3346671746_comment_1.html#c-20588921908</link>
+		<dc:date>2021-12-30T22:28:01+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>très bel état!</description>
+		<content:encoded><![CDATA[
+			très bel état!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

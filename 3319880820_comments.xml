@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Beret The Netherlands &quot;Regiment Garde Grenadiers&quot; - Commentaires</title>
+  <description> 
+ 
+Beret The Netherlands &quot;Regiment Garde Grenadiers&quot;
+ 
+Made by the company K.M.A. in the year 1987.
+ 
+&quot;Regiment Garde Grenadiers&quot; is Grenadiers and Rifles Guard Regiment they served as guards of the Dutch king.
+ 
+
+
+Above the Dutch king Willem Alexander wearing a beret of the Garde Regiment Grenadiers.
+ 
+
+ 
+Return to List of Berets
+ 
+Below comes from https://nl.wikipedia.org/wiki/Garderegiment
+A Garde regiment is a regiment that has a separate status within the army.
+The term guard indicates that this is an elite unit,
+a unit that is better than the other units in terms of combat power, status, equipment, exercise, etc.
+Garde regiments arose with the founding of standing armies, in the late 17th century.
+Garde regiments were established by the head of state as a personal unit, charged with the protection of the head of state and the palaces.
+Other regiments acquired that status later when they distinguished themselves in wars.
+For the Garde regiments the best soldiers were often selected,
+although many garment regiments only had a ceremonial function and the men were only selected for certain characteristics such as height.
+Often the garde regiments were a breeding ground for officers for the rest of the army, as in Napoleon&#039;s guard.
+Soldiers of wardrobe regiments were often distinguished by better equipment,
+uniformity, armament and, of course, payment of ordinary soldiers.
+In 1829 the Garderegiment Grenadiers and Jagers was established in the Netherlands,
+which aimed to be an example for the rest of the army. A regiment that has earned its status as a guard is the Garderegiment Fuseliers Prinses Irene,
+which continues the traditions of the Princess Irene Brigade, which was established in Great Britain during the Second World War and helped to liberate the Netherlands.</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3319880820_comment_1.html#c-20262010096" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3319880820_comment_1.html#c-20262010096">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3319880820_comment_1.html#c-20262010096</link>
+		<dc:date>2019-01-13T21:15:32+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>super ce béret!!</description>
+		<content:encoded><![CDATA[
+			super ce béret!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

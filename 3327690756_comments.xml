@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Topographietruppe - Commentaires</title>
+  <description>Germany beret Topographietruppe
+ 
+https://de.wikipedia.org/wiki/Topographietruppe
+The topographical force was a branch of the Army of the Bundeswehr. Technically, the topographical force was part of the Joint Military Geographic Service. Main task was the procurement and preparation of information about terrain and space and the appropriate supply of the troops with the obtained geo information.
+The topographical group was dissolved until 2004. Personnel and equipment were used in the Armed Forces Base to set up the Geoinformation Service of the Bundeswehr. Most army uniform carriers in the geoinformation of the Bundeswehr continue to bear beret, military grade badge and gun color of decommissioned topographical force. In this Bundeswehr Military Geographic Service, most notably in the Bundeswehr&#039;s Geoinformation Center, most of the topographical work is continued.
+
+ 
+ 
+Text in beret:
+Mützenfabrik 
+Bebra GMBH
+Q/B52F/A0110/A1590
+9/81
+57
+8405-12-177-4525
+ 
+List of German Berets
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3327690756_comment_1.html#c-20356186228" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3327690756_comment_1.html#c-20356186228">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3327690756_comment_1.html#c-20356186228</link>
+		<dc:date>2019-11-12T08:51:26+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>belle rentrée Bertie!! bonne semaine! ced</description>
+		<content:encoded><![CDATA[
+			belle rentrée Bertie!! bonne semaine! ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

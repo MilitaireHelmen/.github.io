@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret BW Heeresaufklärungstruppe - Commentaires</title>
+  <description> 
+Germany beret BW Heeresaufklärungstruppe = Reconnaissance troops
+ 
+The Heeresaufklärungstruppe (Army Reconnaissance Troop) (HAufklTr) is a type of troop in the army of the Bundeswehr. The German Army Reconnaissance Troop is one of the operational and command support troops. The main task is to uncover enemy forces and to explore unknown terrain.
+see: https://de.wikipedia.org/wiki/Heeresaufkl%C3%A4rungstruppe_(Bundeswehr)
+ 
+ 
+see: https://pzaufkl.de/das-schwarze-barett  and my article  Das schwarze Barett
+ 
+This beret is an example  Reconnaissance troops black beret of: They are getting smaller!
+  By the way, for many years now, the Barrets - not just the armored troops - have been able to observe the &quot;French disease&quot;: they are getting smaller and smaller! The French &#8220;Plein Ceil&#8221; beret with the small cap is gradually replacing the German &#8220;Pizza Hat&#8221;.
+This example is branded &quot;Commando&quot; instead of  &#8220;Plein Ceil&#8221;
+ 
+
+ 
+
+
+ 
+ 
+ 
+List of German Berets
+ 
+
+ 
+ 
+ 
+
+ 
+
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20427348332" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20376882488" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20376837698" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20427348332">
+		<title>Commentaire de BASSIGNOTS</title>
+				<link>https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20427348332</link>
+		<dc:date>2020-05-12T13:53:12+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>BASSIGNOTS</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>j aime pas</description>
+		<content:encoded><![CDATA[
+			j aime pas
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20376882488">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20376882488</link>
+		<dc:date>2020-01-21T16:18:21+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci, Ced</description>
+		<content:encoded><![CDATA[
+			Merci, Ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20376837698">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3329399902_comment_1.html#c-20376837698</link>
+		<dc:date>2020-01-21T13:30:28+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe ce béret!!</description>
+		<content:encoded><![CDATA[
+			superbe ce béret!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Berets listed - Commentaires</title>
+  <description>See the Belgian berets listed as given in: &quot;Catalogus Mutskentekens Belgisch Leger&quot;
+Baretten in gebruik bij het Belgische Leger
+I found a document showing the insignes in use by the Belgian Army sinds 2011 see:
+Voltooiing van de Transformatie benamingen en tradities Defensie.pdf
+https://www.yumpu.com/nl/document/read/7576961/voltooiing-van-de-transformatie-benamingen-en-tradities-defensie
+ 
+Also interesting: http://www.grwv.be/Tekst/Reglement%20Mil%20tenues.pdf
+ 
+see this: https://drive.google.com/file/d/1Qf1bXXmTeEwUKPCtjRDiUOrI4aUIQiqU/view
+ 
+    4   Belgium Opleidingscentrum Infanetrie Centre de formation
+    5   Belgium Infanterieschool
+    6   Belgium Opleidingscentrum
+    8   Belgium Bataljon Bevrijding
+         Belgium Bataljon Bevrijding 1963
+    9   Belgium Grenadiers
+  11   Belgium 1ste Linie Regiment
+  12   Belgium 2de Linie Regiment
+  13   Belgium 3de Linie Regiment
+  14   Belgium 4e Linie Regiment
+  15   Belgium 5de Linie Regiment
+         Belgium Bataljon Bevrijding 5de Linie
+  16   Belgium 6de Linie Regiment
+  18   Belgium 7de Linie
+  19   Belgium 8ste Linie Regiment
+  20   Belgium 9de Linie Regiment
+  22   Belgium 11 Linie
+  24   Belgium 12de Linie Regiment
+  25   Belgium 12de Linie Regiment Prins Leopold
+  26   Belgium 13de Linie
+  27   Belgium 14de Linie
+  28   Belgium Wachtbataljon
+  30   Belgium Compagnie Zware Mortieren
+  31   Belgium Cie&#039;s Anti Tank (ATK)
+  36   Belgium Carabiniers Wielrijders / Carabiniers-Cyclistes
+  37   Belgium Carabiniers Prins Boudewijn
+         Belgium Regiment Carabiniers Prins Boudewijn-Grenadiers
+  38   Belgium 1 Chasseurs à Pied / 1ste Jagers te Voet
+  40   Belgium 2 Chasseurs à Pied / 2de Jagers te Voet
+  42   Belgium 3 Chasseurs a Pied / 3de Jagers te Voet
+  44   Belgium Ardense Jagers/Chasseurs Ardennais
+  47   Belgium 1st Bataljon Parachutisten
+  48   Belgium 3e Bataljon der Parachutisten.
+  49   Belgium Para-Commando
+         Belgium Miliciens Para-Commando
+  50   Belgium Batterij ParaCommando
+  53   Belgium 1er Regiment de Lanciers / 1st Regiment Lansiers
+  54   Belgium 2e Regiment de Lanciers / 2de Regiment Lansiers
+  55   Belgium 3e Regiment de Lanciers / 3de Regiment Lansiers
+  56   Belgium 4de Regiment Lansiers
+  57   Belgium 5de Regiment Lansiers
+  58   Belgium 5de Regiment Lansiers
+  59   Belgium 6de Regiment Lanciers
+  60   Belgium 6de Regiment Lanciers
+  65   Belgium 9de Regiment Lansiers
+  69   Belgium Reserve Pantsereenheden
+  73   Belgium 1st Regiment der Gidsen
+  74   Belgium 2de Regiment der Gidsen
+  75   Belgium 3de Regiment der Gidsen
+  77   Belgium 1e Jagers te Paard
+  78   Belgium 2de Chasseurs à Cheval / 2de Jagers te Paard
+  79   Belgium 3 Chasseurs a Cheval / 3de Jagers te Paard
+  80   Belgium 4 Chasseurs a Cheval / 4de Jagers te Paard
+  84   Belgium16 Pantser Division
+  94   Belgium Eskadron Recce
+  99   Belgium Opleidingscentrum Pantsertroepen
+100   Belgium Pantserschool Stockem
+101   Belgium Veldartillerieschool
+102   Belgium Luchtdoelartillerie
+103   Belgium Artillerie 1955
+104   Belgium Opleidingscentrum / Centre de formation
+105   Belgium &quot;K.M.S.&quot;
+106   Belgium Koninklijke Cadettenschool
+         Belgium Garrison Cap School voor Onderofficieren
+ 110  Belgium Garrison Cap School voor Onderofficieren Zedelgem/Dinant
+ 111  Belgium Genieschool/Ecole du Genie
+ 112  Belgium Genie
+ 112  Belgium Genie Grey
+ 112  Belgium Genie Black
+ 113  Belgium Transmissietroepen before 1960
+ 114  Belgium Transmissietroepen
+ 114  Belgium Transmissietroepen Black 
+ 114  Belgium Transmissietroepen (3)
+ 116  Belgium Ordonnance
+ 116  Belgium Ordonnance 1966
+ 118  Belgium RASC
+ 119  Belgium Kwartiermeestertroepen
+ 120  Belgium Logistiek Khaki 1965
+ 122  Belgium Logistiek (Khaki)
+ 122  Belgium Logistiek silver
+ 122  Belgium Logistiek gold
+ 123  Belgium Service General du Renseignement
+ 126  Belgium Administratie green
+ 126  Belgium Administratie blue
+ 128  Belgium Militaire Politie
+ 128  Belgium Militaire Politie Red
+ 130  Belgium Medische Dienst
+ 131  Belgium Medische Dienst
+         Belgium Garrison Cap Medische Dienst
+ 132  Belgium Medische Dienst Tandarts
+ 136  Belgium Licht Vliegwezen
+ 138  a. Belgium Air Force
+ 138  b. Belgium Air Force
+ 139  Belgium Vliegveldverdediging
+ 142  Belgium Marinefuseliers
+ 143  Belgium Gendarmerie / Rijkswacht 
+ 145  Belgium beret &quot;Opperofficieren&quot;
+ 147  Belgium Advocaat Generaal
+         Belgium Korps Burger Bescherming - Corps Protection Civil
+
+        In use after 1992:
+         Belgium DOVO / SEDEE
+         Belgium Field Accommodation Unit
+ 
+         Belgium ZeeMacht / Force Naval Volunteer
+         Belgium ZeeMacht / Force Naval NCO
+         Belgium ZeeMacht / Force Naval Officers
+ 
+Return to List of Berets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> USA M1 strange mix (part 3) - Commentaires</title>
+  <description>continued from USA M1 strange mix part 2
+Here we can see the liner inside.
+The suspension straps are made of cotton, woven in herringbone twill weave.
+The color is almost tan so this is a late war time production.
+ 
+
+picture 2 and 3 show the Firestone F and the number 40.
+The 40 was the number of the mold used to make this helmet.
+
+picture 4 and 5 show a print RAT KCOL, I haven&#039;t found what this stands for.
+
+ The protective finish of the A washers before 1943 was chemical coatings
+and than changed to green paint because of its lower cost.
+after June 1944 the A washers were made in brass with black corosion inhibitor coating.
+ 
+Found on: http://www.usmilitariaforum.com/forums/index.php?/topic/19550-marked-helmet-liners-the-unsung-hero-of-the-m-1/page-16
+
+ 
+ 
+return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

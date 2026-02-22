@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Truppe für Operative Kommunikation - Commentaires</title>
+  <description> 
+Germany beret Truppe für Operative Kommunikation
+ 
+https://de.wikipedia.org/wiki/Truppe_f%C3%BCr_Operative_Kommunikation
+ 
+The Troop for Operative Communication is a branch of the Bundeswehr Armed Forces Base. The main task is to influence the behavior and attitudes of hostile armed forces, conflict parties and foreign civilians by means of communication to facilitate their own military operations.
+In accordance with its changing focus of assignments, the type of troops originally located in the army initially described themselves as a troop for psychological warfare (PSK for short), later as a troop for psychological defense (PSV for short), until 2013 as a troop for operational information (OpInfo for short).
+ 
+
+ text in the beret
+Schmidt + Hartlieb MÜTZEN-FABRIKATION SCHMIDT &amp; HARTLIEB GMBH, HEIDENAU
+A. Gärtner
+Q/B21F/Z0014/Z0635
+Grösse 58         1999
+8405-12-177-4526
+Barettstumpen:   100% Wolle
+Futter:                 100% Baumwolle
+Motten und käferecht 
+durch MITIN
+schadtstoffgeprüft
+
+
+List of German Berets
+
+Return to List of Berets
+ 
+found on tuotube: https://www.youtube.com/watch?v=gXYW_YpS9_E
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329831414_comment_1.html#c-20381086314" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329831414_comment_1.html#c-20380687280" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329831414_comment_1.html#c-20381086314">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3329831414_comment_1.html#c-20381086314</link>
+		<dc:date>2020-02-04T09:57:05+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>this is my last German Red beret</description>
+		<content:encoded><![CDATA[
+			this is my last German Red beret
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329831414_comment_1.html#c-20380687280">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3329831414_comment_1.html#c-20380687280</link>
+		<dc:date>2020-02-03T09:04:04+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>one more :-):-)</description>
+		<content:encoded><![CDATA[
+			one more :-):-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

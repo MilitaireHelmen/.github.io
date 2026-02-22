@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian beret &quot;Artillerie&quot; 1955 - Commentaires</title>
+  <description>Belgian beret &quot;Artillerie&quot; 
+ 
+old model
+Made by J.P.M.
+in the year 1955
+ 
+Inscription of the emblem &quot;REGIS ULTIMA RATIO&quot; = The artillery is used as the last hope of the king.
+ 
+ 
+
+ 
+ 
+
+ 
+ 
+ Return to List of Berets
+ 
+https://2de-artillerie.be/
+picture found at https://2de-artillerie.be/2010-2/
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3320565654_comment_1.html#c-20451013350" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3320565654_comment_1.html#c-20450754796" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3320565654_comment_1.html#c-20451013350">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3320565654_comment_1.html#c-20451013350</link>
+		<dc:date>2020-07-10T19:02:23+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>une question?
+lorsque vous avez changé d&#039;école d&#039;artillerie en artillerie,
+avez-vous obtenu un nouveau béret avec l&#039;emblème d&#039;artillerie ou juste un nouvel emblème?</description>
+		<content:encoded><![CDATA[
+			une question?<br />
+lorsque vous avez changé d&#039;école d&#039;artillerie en artillerie,<br />
+avez-vous obtenu un nouveau béret avec l&#039;emblème d&#039;artillerie ou juste un nouvel emblème?
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3320565654_comment_1.html#c-20450754796">
+		<title>Commentaire de fafage</title>
+				<link>https://helmliefhebber.skyrock.com/3320565654_comment_1.html#c-20450754796</link>
+		<dc:date>2020-07-10T06:37:35+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>fafage</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Mon ancienne arme.....</description>
+		<content:encoded><![CDATA[
+			Mon ancienne arme.....
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

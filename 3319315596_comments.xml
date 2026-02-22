@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands Beret Regiment Infantry Menno van Coehoorn - Commentaires</title>
+  <description>The Netherlands Beret Regiment Infantry Menno van Coehoorn
+Made by ELO in 1979
+ 
+ The Regiment Infantry Menno van Coehoorn was equipped with heavy mortars.
+For several years part of this regiment was based at the Tapijn kazerne in Maastricht.
+By the locals this regiment was known by their nickname &quot;Kachelpiepers&quot; (The Stovepipes) because of their mortars.
+ 
+
+
+ 
+ 
+
+ 
+Return to List of Berets
+ 
+Text below is from https://nl.wikipedia.org/wiki/Regiment_Infanterie_Menno_van_Coehoorn
+The Regiment Infantry Menno van Coehoorn was a Dutch infantry regiment that continued the traditions of the 3rd Infantry Regiment from Bergen op Zoom. This city was set up as a fortress by Major General of Major and Fortress Menno van Coehoorn and for a long time a heavily defended city. From 1977 it also continued the tradition of the former 4th Infantry Regiment from Leiden.
+The regiment was established on 1 July 1950 as Regiment Mortieren Menno van Coehoorn, and is named after General Menno van Coehoorn (1641 - 1704). Van Coehoorn was the designer of the mortar of 13 inches (about 33 cm). Already in 1953 it is renamed in Regiment Infanterie Menno van Coehoorn (RIMvC).
+
+As part of the upcoming mechanization, the name of the ready infantry battalions (Infbat) was changed to Armored Infantry Battalion (Painfbat) on 1 November 1960.
+The 47 Painfbat RIMvC was equipped with the AMX-PRI from 1963, which was replaced in 1978 by the YPR-765. 
+The mobilisable 46 Painfbat RIMvC (53 Painfbrig of 1 LK) belonged to the RI Menno van Coehoorn, because it was filled with personnel who had spent the ready service at 47 Painfbat RIMvC. 
+In 1977, the tradition of the former 4th Infantry Regiment from Leiden (the &quot;dirty four&quot;) was transferred to RI Menno van Coehoorn.  To the banner of the RI Menno van Coehoorn the cravatten of 4 R.I. confirmed with the inscriptions: &quot;4 R.I. Valkenburg 1940&quot; and &quot;4 R.I. Java 1946-1949&quot;. 
+In 6 October 1995 RI Menno van Coehoorn is dissolved.  The last battalion of this regiment was 47 Painfbat RIMvC, stationed in the Johannes Post barracks in Havelte. From 1993 to 1997 (the dissolution) the traditions and name were continued at 451 Infanterie Beveiligingiging RIMvC. 
+The banner is imposed in the Infantry Museum in Harskamp.</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

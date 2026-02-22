@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> France Model 56 TAP - Commentaires</title>
+  <description>France Model 56 TAP  = Troupes Aéroportées Modèle 1956. It was designed for use by paratroopers.
+ 
+I bought this helmet from Surplus France Armées
+300 Rue de la Pièce Cornue, 21160 Marsannay-la-Côte, Dijon France. 
+ 
+The helmet shape of the Model 56 TAP is equal to the Model 51 TTA, the difference is that the Model 56 TAP
+has three fixed bails for the chin strap. To bad my helmet is missing the chin strap.
+ 
+My helmet is re-painted dark blue for use by the Gendarmerie, the inside is still green.
+ 
+It has been made by the company Dunois &amp; Fils in Vincennes in the year 1967.
+ 
+For the liner that came with this shell see: France Model 56 TAP liner
+ 
+
+
+ 
+
+
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3315854926_comment_1.html#c-20214282126" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3315854926_comment_1.html#c-20214281766" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3315854926_comment_1.html#c-20214282126">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3315854926_comment_1.html#c-20214282126</link>
+		<dc:date>2018-08-20T21:48:12+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Un pti look us?</description>
+		<content:encoded><![CDATA[
+			Un pti look us?
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3315854926_comment_1.html#c-20214281766">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3315854926_comment_1.html#c-20214281766</link>
+		<dc:date>2018-08-20T21:47:31+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>&#039; belle rentrée ?</description>
+		<content:encoded><![CDATA[
+			&#039; belle rentrée ?
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

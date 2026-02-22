@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Danish M23 - Commentaires</title>
+  <description>Danish M23 helmet
+My blog continues with one of my Danish helmets, these are pictures of a Model 23, or &quot;Hjelm&quot; 1923.
+I have found a nice description on http://m55q.weebly.com/m1923-helmet-army.html
+And if you know French you can go to my favorite side:  http://world-war-helmets.com/fiche.php?q=Casque-Danois-Mle-23
+ 
+ 
+On the front it has what is called the &#8220;Hærmærket&#8221; or army emblem. This is not an original, I bought it from http://spikehelmets.pl/gallery/helmet-plates/other-other/ot-07/92.html
+ 
+More about Danish emblems can be found on : http://www.tsknudsen.dk/
+
+ 
+ 
+Return to List of Helmets
+ 
+ 
+https://www.youtube.com/watch?v=ECJDVXR80Vc</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3292453084_comment_1.html#c-20247434568" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3292453084_comment_1.html#c-20247434568">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3292453084_comment_1.html#c-20247434568</link>
+		<dc:date>2018-11-29T16:22:08+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Original emblem is really hard to find . This helmet was used by Civil Defense, but you are right to show it with the royal Danish emblem (coat of arms) </description>
+		<content:encoded><![CDATA[
+			Original emblem is really hard to find . This helmet was used by Civil Defense, but you are right to show it with the royal Danish emblem (coat of arms) 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

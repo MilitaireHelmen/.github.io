@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian M1 Army helmet - Commentaires</title>
+  <description> 
+This is my next Belgian helmet, Belgium used a lot of different helmet models, wich makes them very interesting for collectors like myself. This example has been used by the Belgian army.
+This type of helmet has been produced and used since 1951 up to the nineties.
+It looks like the US M1 but is mainly manufactured in Belgium by Belgian companies. I don&#039;t know who made the shell of my helmet but the liner has been made by the company NV Menten SA: http://www.levior.com/site/frames.htm from Tongeren. Levior is one of their brand names.
+Almost every Belgian helmet has a flag sticker at the left side.
+  In the liner there is also a stamp ABL 1979, ABL =  Armee Belge, Belgisch Leger.
+ 
+more pictures see https://helmliefhebber.skyrock.com/3346111320-Belgian-M1-Army-helmet-part-2.html
+ 
+for the liner see https://helmliefhebber.skyrock.com/3346111390-Belgian-M1-Army-helmet-part-3.html
+
+
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

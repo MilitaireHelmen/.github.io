@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands Beret Regiment Aan en Afvoer Troepen old - Commentaires</title>
+  <description>The Netherlands Beret Regiment Aan en Afvoer Troepen old
+ 
+
+
+Aan en Afvoer Troepen are the Supply and Transportation Troops
+ 
+https://aat-blauwbloed.nl/
+
+
+This insigna was used from 1953 till 1962, recognizable by the wheel with the five visible bolts.
+ 
+compare of AAT emblems see: Aan en Afvoer Troepen
+
+
+
+
+ 
+
+D.M.L.
+Beret made by the company Theo De Hoogen was located in Tilburg
+404 M,v,O, 1954
+order no T. 31.4553/11 
+
+
+Return to List of Berets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340683056_comment_1.html#c-20525632788" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340683056_comment_1.html#c-20525632788">
+		<title>Commentaire de museebourguignon</title>
+				<link>https://helmliefhebber.skyrock.com/3340683056_comment_1.html#c-20525632788</link>
+		<dc:date>2021-03-22T09:22:23+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>museebourguignon</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>SUPERBE </description>
+		<content:encoded><![CDATA[
+			SUPERBE 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

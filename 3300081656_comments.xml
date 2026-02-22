@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany Model 1A1 LL &quot;Luftlandetruppenstahlhelm&quot; - Commentaires</title>
+  <description>This German helmet is the model 1A1 used by the airborne troops or Luftlandetruppen.
+This type of helmet has been in use since 1961.
+Notice the blue/green camouflage I think this has been done by an induvidual soldier. I haven&#039;t found any information yet telling this was officially used by Germany or Belgian Airborne troops.
+I&#039;m thinking about Belgian troops based on picture 4. One can clearly see the place where I think was the Belgian flag. See my Belgian M71 with flag: Belgian Paratrooper helmet 1972
+ 
+
+I found information showing this is a Belgian used 1A1 LL: An essential difference between the German and Belgian models is the small leather strap that turns the chin strap into a chin cup. The Belgians designated this helmet as the Model 71.
+The helmet liner is dated September 1980 and made by, again, SW or Schubert Werke.
+The Belgian paracommandos also used these helmets with a French style liner as shown in a previous articale:
+http://helmliefhebber.skyrock.com/3288641706-Belgian-Paratrooper-helmet.html
+
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

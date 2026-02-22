@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Paratrooper helmet - Commentaires</title>
+  <description> 
+This helmet has been used by the Belgian paratroopers. I don&#039;t have a lot of information about it and I haven&#039;t found any markings inside. The liner looks a lot like the one used in the French model F-1 series 1 helmets.
+ 
+This helmet is designated Model 71 and equal to the Germany Luftlandetruppenstahlhelm 1A1 LL and
+Belgium Paratrooper helmet 1972
+ 
+
+
+
+
+
+
+
+
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511537078" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511519746" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511212110" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511201018" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463232200" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463228970" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463224176" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511537078">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511537078</link>
+		<dc:date>2021-01-30T16:35:34+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci, bon weekend</description>
+		<content:encoded><![CDATA[
+			Merci, bon weekend
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511519746">
+		<title>Commentaire de Briquets-Poilus</title>
+				<link>https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511519746</link>
+		<dc:date>2021-01-30T15:37:04+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Briquets-Poilus</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Très très belle pièce ! J&#039; adore !</description>
+		<content:encoded><![CDATA[
+			Très très belle pièce ! J&#039; adore !
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511212110">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511212110</link>
+		<dc:date>2021-01-29T11:54:23+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci,</description>
+		<content:encoded><![CDATA[
+			Merci,
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511201018">
+		<title>Commentaire de iwojima55</title>
+				<link>https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20511201018</link>
+		<dc:date>2021-01-29T11:06:33+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>iwojima55</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>magnifique camarade !</description>
+		<content:encoded><![CDATA[
+			magnifique camarade !
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463232200">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463232200</link>
+		<dc:date>2020-08-19T16:28:05+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Graag geprobeerd!! </description>
+		<content:encoded><![CDATA[
+			Graag geprobeerd!! 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463228970">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463228970</link>
+		<dc:date>2020-08-19T16:19:09+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hello Thierry,  thanks for visiting my blog, thanks for the effort of finding out about the french liner, greets Bertie</description>
+		<content:encoded><![CDATA[
+			Hello Thierry,  thanks for visiting my blog, thanks for the effort of finding out about the french liner, greets Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463224176">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3288641706_comment_1.html#c-20463224176</link>
+		<dc:date>2020-08-19T16:03:03+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hello B. ! I tried to get some info about the reasons the Belgian Paratroppers switch to this new French liner! Nobody could tell me! Even some of the bosses of the Paras units couldn&#039;t !  Thierry </description>
+		<content:encoded><![CDATA[
+			Hello B. ! I tried to get some info about the reasons the Belgian Paratroppers switch to this new French liner! Nobody could tell me! Even some of the bosses of the Paras units couldn&#039;t !  Thierry 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

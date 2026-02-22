@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch M53 helmet VB 1955 liner - Commentaires</title>
+  <description>Dutch M53 helmet VB 1955 liner
+ 
+ came with The Netherlands M53 helmet 1956.
+I think this combination has always been together. 
+ 
+ 
+see: additional details
+ 
+
+
+
+
+
+
+
+
+
+
+This picture shows VB 1955   2
+VB = Verblifa  Verenigde Blikfabrieken , tha manufacturer of this liner.
+1955  = production year
+2 = size
+
+
+
+ 
+ 
+ 
+ 
+ 
+
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3345756916_comment_1.html#c-20579766282" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3345756916_comment_1.html#c-20579706092" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3345756916_comment_1.html#c-20579766282">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3345756916_comment_1.html#c-20579766282</link>
+		<dc:date>2021-11-16T08:26:07+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bonne semain Ced</description>
+		<content:encoded><![CDATA[
+			bonne semain Ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3345756916_comment_1.html#c-20579706092">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3345756916_comment_1.html#c-20579706092</link>
+		<dc:date>2021-11-15T21:17:08+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>salut Bertie,bonne semaine:-)</description>
+		<content:encoded><![CDATA[
+			salut Bertie,bonne semaine:-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Slovenia VePlas T91 Helmet part 1 - Commentaires</title>
+  <description>These photos show my Slovenian helmet. It is the fourth helmet I brought from Ciney Militaria 2017.
+I found information telling this is a Slovenia Helmet VEPLAS T91 - Late type CVA500.
+First helmet produced in the ex republic of Yugoslavia after its independence
+Complete Composite helmet: with it chinstrap, suspension and clips (Same type than the ones used for the Ne 44 / 85 yugoslavian helmet ), headband , A nuts and screws
+Insigna / badge on the front with the coat of arms of Slovenia Army
+Helmet cover in woodland pattern / typically from Slovenia
+ 
+There 2 main types of this helmet :
+Early Type                                                                         Late type
+Sleek shell                                                                          Granulated shell
+Ridged rubber edge                                                            Sleek rubber edge
+Insignia with a light blue inside                                           Insignia with a dark blue inside
+part
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3297687972_comment_1.html#c-20134014318" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3297687972_comment_1.html#c-20134014318">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3297687972_comment_1.html#c-20134014318</link>
+		<dc:date>2018-01-06T21:32:27+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>special celui la:-)</description>
+		<content:encoded><![CDATA[
+			special celui la:-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

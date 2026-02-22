@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> 2nd Belgian M1 Army helmet - Commentaires</title>
+  <description>Another example of the Belgian US M1 helmet clone. This one has no inscriptions in the metal shell but the inscription HL80 in the liner. At this moment I do not know what it stands for. 80 could be the production year, HL?
+Notice that the paint finish of this helmet is a lot smoother than the previous helmet
+For more pictures of the liner see: HL80 helmet liner 
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201758502" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201757092" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201279242" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201279118" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201758502">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201758502</link>
+		<dc:date>2018-07-15T18:14:10+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>I found an additional picture and you are right, the helmet has no flag on it.</description>
+		<content:encoded><![CDATA[
+			I found an additional picture and you are right, the helmet has no flag on it.
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201757092">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201757092</link>
+		<dc:date>2018-07-15T18:10:05+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>cool, like your feedback a lot, I have to look up this liner to see if there is a Belgian national flag on it.
+</description>
+		<content:encoded><![CDATA[
+			cool, like your feedback a lot, I have to look up this liner to see if there is a Belgian national flag on it.<br />
+
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201279242">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201279242</link>
+		<dc:date>2018-07-13T23:25:09+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Liner is Dutch ! I guess : no Belgian national flag on it ? </description>
+		<content:encoded><![CDATA[
+			Liner is Dutch ! I guess : no Belgian national flag on it ? 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201279118">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3287669830_comment_1.html#c-20201279118</link>
+		<dc:date>2018-07-13T23:24:02+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Liner is a Dutch production . Look at the very specific sweatband ! Producer unknown</description>
+		<content:encoded><![CDATA[
+			Liner is a Dutch production . Look at the very specific sweatband ! Producer unknown
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

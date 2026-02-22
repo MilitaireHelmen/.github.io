@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch M53 helmet 1987 (part 1) - Commentaires</title>
+  <description>Dutch M53 helmet 1987 (part 1)
+ 
+ 
+This is a more recent Dutch Model 53 Troepenhelm
+lot 04/87 U&#039;s
+The lot code is 04
+The production year is 1987
+The manufacturer is U&#039;s = Ulbrichts Witwe
+Ulbrichts Witwe GmbH
+Kaufing 34
+4690 Schwanenstadt
+Österreich
+http://www.ulbrichts.com/
+ 
+I obtained this helmet from J.van den Abbeele who used it while serving as a conscript soldier in the Netherlands army from Nov. &#039;89 to Dec. &#039;90, he served with the Genie. First 4 months of training in Vught, then 10 months at the 13th Pantser Engineer Company in Oirschot. (building and building bridges, clearing and laying minefield support) You had to take the helmet with the entire combat outfit home and keep it until you were 50/55 years old in case you could be called up again as a reserve,... The only thing that had to be handed in was the net suit with matching beret.
+ 
+The helmet is made in 1987 just like the liner that came with it, so we know for sure this set has always been like this.
+ 
+ 
+
+
+
+This picture shows the typical dutch locking system.
+
+
+
+
+ 
+lot 04/87 U&#039;s
+ 
+ 
+continued at Dutch M53 helmet 1987 part 2
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3335479078_comment_1.html#c-20470098904" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3335479078_comment_1.html#c-20470081040" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3335479078_comment_1.html#c-20470098904">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3335479078_comment_1.html#c-20470098904</link>
+		<dc:date>2020-09-14T13:50:44+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced, 
+Les casques M1 néerlandais ou belges sont toujours intéressants
+
+c&#039;est dommage qu&#039;on ne puisse pas visiter les bourses
+Bertie</description>
+		<content:encoded><![CDATA[
+			Merci Ced, <br />
+Les casques M1 néerlandais ou belges sont toujours intéressants<br />
+<br />
+c&#039;est dommage qu&#039;on ne puisse pas visiter les bourses<br />
+Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3335479078_comment_1.html#c-20470081040">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3335479078_comment_1.html#c-20470081040</link>
+		<dc:date>2020-09-14T13:04:03+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>belle rentrée et avec son couvre casque!!!</description>
+		<content:encoded><![CDATA[
+			belle rentrée et avec son couvre casque!!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

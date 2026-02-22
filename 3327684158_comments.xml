@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Wachbataillon - Commentaires</title>
+  <description>Germany beret Wachbataillon
+ 
+https://en.wikipedia.org/wiki/Wachbataillon
+ 
+https://de.wikipedia.org/wiki/Wachbataillon
+ 
+The Wachbataillon (full name: Wachbataillon beim Bundesministerium der Verteidigung (WachBtl BMVg) (Guard battalion at the Federal Ministry of Defence)) is the German Bundeswehr&#039;s elite drill unit. The Wachbataillon is the largest battalion of the German forces with about 1,000 soldiers in Berlin. It consists of seven active companies (see list below) and belongs to the Streitkräftebasis (Joint Service Support Command) of the Bundeswehr. The soldiers of the Wachbataillon often refer to themselves as Protter or Protokollsoldaten, meaning protocol soldiers. 
+ 
+
+
+ 
+ 
+Text within beret:
+Bekleidung u. Mützen
+GmbhH Berlin
+Q/B 21 H/M 0247 /M 2164
+1992
+56
+8405-12-151-8769
+motten-u käferecht ausgerüstet durch
+MITIN
+
+ 
+List of German Berets
+ 
+https://www.youtube.com/watch?v=h7-_k1GeNNY
+ 
+
+ 
+ 
+https://en.wikipedia.org/wiki/Wachbataillon#/media/File:150910-D-VO565-037_German_honor_guard_members_stand_in_formation_at_the_Defense_Ministry_in_Berlin_2015.JPG
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3327684158_comment_1.html#c-20356185930" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3327684158_comment_1.html#c-20356185930">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3327684158_comment_1.html#c-20356185930</link>
+		<dc:date>2019-11-12T08:50:27+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>very nice!!!</description>
+		<content:encoded><![CDATA[
+			very nice!!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

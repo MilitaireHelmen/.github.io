@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret BW Panzerjägertruppe  - Commentaires</title>
+  <description>Germany beret BW Panzerjägertruppe 
+ 
+https://de.wikipedia.org/wiki/Panzerj%C3%A4gertruppe_(Bundeswehr)
+ 
+The Panzerjägertruppe was a type of troop of the army of the Bundeswehr. The Panzerjägertruppe was one of the armored combat troops. The main task was anti-tank defense. In 2006 the Bundeswehr tank destroyer troop was decommissioned.
+ 
+
+ 
+Bekleidung u. Mützen
+GmbH Berlin
+&quot;M0005&quot;
+1991
+58
+8405-12-151-8799
+
+ 
+List of German Berets
+ 
+ 
+ 
+
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329413636_comment_1.html#c-20376882444" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329413636_comment_1.html#c-20376838058" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329413636_comment_1.html#c-20376882444">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3329413636_comment_1.html#c-20376882444</link>
+		<dc:date>2020-01-21T16:18:14+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci, Ced</description>
+		<content:encoded><![CDATA[
+			Merci, Ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329413636_comment_1.html#c-20376838058">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3329413636_comment_1.html#c-20376838058</link>
+		<dc:date>2020-01-21T13:31:38+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>très bel insigne!!!</description>
+		<content:encoded><![CDATA[
+			très bel insigne!!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

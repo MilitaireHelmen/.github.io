@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Beret United Nations Pakistan - Commentaires</title>
+  <description>Beret United Nations made Pakistan
+ 
+I do not know if this was used by the Pakistan army, the person I got it from had it from a Canadian soldier.
+This beret must be from the mid eighties, before 1991. 
+ 
+ 
+
+ Text in beret:
+By Appointments
+S.H.Mohammad Shah &amp; Co.
+(Estd in Ludhiana 1856)
+Military Tailors, Contractors
+and Complete Outfitters
+5, The Mail
+RAWALPINDI
+(Pakistan)
+Tele:64443
+ 
+
+ 
+Text on back of emblem:
+J.R. Caunt
+Birmingham
+England
+Found at: https://www.britishbadgeforum.com/forums/showthread.php?p=65859#post65859
+
+J R Gaunt &amp; Son Birmingham (1870-1973)
+J R Gaunt &amp; Sons London (1884-1899, but also used well after this date)
+J R Gaunt &amp; Sons LTD London (1899-1991)
+J R Gaunt &amp; Sons LTD London ENG (1899-1991)
+J R Gaunt &amp; Sons LTD London ENGLD (1899-1991)
+J R Gaunt &amp; Sons LTD London England (1899-1991)
+J R Gaunt &amp; Sons LTD NY &amp; London (after 1900)
+J R Gaunt &amp; Sons Montreal (dates ?)
+J R Gaunt &amp; Son LTD Montreal Made in England (c.1901-c.1939?)
+J R Gaunt &amp; Son LTD Montreal (c.1914-c.1939)
+J R Gaunt &amp; Sons LTD Late Jennens London (1940-1948)
+Gaunt London (1950&#039;s/60&#039;s on)
+Gaunt London Eng (1950&#039;s/60&#039;s on)
+J R Gaunt &amp; Sons purchased by Firmin and Sons, Ltd.(1991)
+https://collection.sciencemuseumgroup.org.uk/people/cp18946/j-r-gaunt-and-son-limited
+ 
+and: https://www.firminhouse.com/
+ 
+ 
+Return to List of Berets
+ 
+List of berets:
+United Nations Belgium
+United Nations Canada
+United Nations New Zealand
+United Nations Pakistan
+United Nations UNIFIL
+USA Multinational Force &amp; Observers</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329635812_comment_1.html#c-20378984986" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329635812_comment_1.html#c-20378934712" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329635812_comment_1.html#c-20378984986">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3329635812_comment_1.html#c-20378984986</link>
+		<dc:date>2020-01-28T16:31:50+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>oui, c&#039;est un béret que tu ne cherches pas, mais que tu rencontrés par hasard</description>
+		<content:encoded><![CDATA[
+			oui, c&#039;est un béret que tu ne cherches pas, mais que tu rencontrés par hasard
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329635812_comment_1.html#c-20378934712">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3329635812_comment_1.html#c-20378934712</link>
+		<dc:date>2020-01-28T13:23:49+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>pas courant ça!!</description>
+		<content:encoded><![CDATA[
+			pas courant ça!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

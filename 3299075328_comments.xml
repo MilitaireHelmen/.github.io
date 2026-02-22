@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> French Adrian Helmet Model 15 - Commentaires</title>
+  <description>This is the presentation of my first French Adrian Helmet model 15.
+I forgot how I obtained it. It is in a very good condition but not complete, there is no liner and chin strap.
+This helmet is painted in the color &quot;Bleu Horizon&quot; and it has the artillery logo on the front.
+The size of this helmet is 57-B1 as shown in the picture below.
+The manufacturer is Le Jouet de Paris also known as JEP.
+In addition to Helmets was this manufacturer known for its metal toys: http://www.scoop.it/t/jep
+I want to invite you to visit this website for more detailed information: 
+http://world-war-helmets.com/fiche.php?q=Casque-Francais-Adrian-Mle-15
+ 
+I have been pointed to this very interesting side: http://www.ecpad.fr/la-fabrication-des-casques/
+
+
+ 
+ 
+some more information about adrian helmet production:
+http://www.world-war-helmets.com/forum/index.php?showtopic=10772&amp;hl=
+ 
+ 
+Return to List of Helmets
+ 
+ 
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

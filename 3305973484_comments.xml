@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch M53 helmet 1958 (part 1) - Commentaires</title>
+  <description>These pictures show my Dutch steel helmet model 53 &quot;Troepenhelm&quot; it is a USA M1helmet clone.
+This model has been used by the Dutch army from 1953 upto the mid 90ties.
+I found a lot of information about this helmet on http://dutchhelmets.nl troepenhelm model 1953
+ 
+My helmet is made in 1958 by the German company Linnemann-Schnetzer.
+See the inscription LS58 393 
+393 is a lot code
+ 
+
+
+The stamp shows: &quot;CONTROLE 637 ICW&quot;, the 637 Intendance Centrale Werkplaats (Intendance Central Workshop) at Woerden.
+Here were the turned in duffel bags by the conscripted soldiers, after their service in the army, checked/sorted and washed.
+For more about Conscription see: https://en.wikipedia.org/wiki/Conscription
+In The Netherlands Constription is still in the Law but since 1997 no one is drafted into active service anymore.
+
+continued at part 2
+ 
+Return to List of Helmets
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

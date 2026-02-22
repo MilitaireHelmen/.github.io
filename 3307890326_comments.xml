@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Army Show Maastricht 2018 - Commentaires</title>
+  <description> 
+Sunday January 21 2018, we have visited the Army Show at the MECC in Maastricht.
+http://www.armyshowmaastricht.nl/
+It was an indoor event with militaria fair, army vehicles and tanks, life entertainment, re-enactment and a veteran area. It was not a very big event but since I don&#039;t live far a way from Maastricht it was worth a visit.
+I was very happy to meet Bruce Crompton and a Dutch national hero Major Marco Kroon.
+ 
+
+Bruce Crompton known of the discovery channel series combat dealers.
+What a nice guy, I was glad I met hem.
+https://www.discovery.nl/programmas/combat-dealers/
+ 
+I&#039;m very proud to have meet and greet Major Marco Kroon
+Carier of the highest Dutch military medal the Willems-Orde
+A real national hero.
+
+ A second and the most recent receiver of the willems-orde is Major Gijs Tuinman
+ 
+ 
+Also in Maastricht the Dutch military band Fanfare Bereden Wapens
+
+
+
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3307890326_comment_1.html#c-20141718972" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3307890326_comment_1.html#c-20140902688" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3307890326_comment_1.html#c-20141718972">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3307890326_comment_1.html#c-20141718972</link>
+		<dc:date>2018-01-31T11:37:37+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci, avec moi tout va bien, J&#8217;espère que ça va aussi bien avec toi, le Army Show est organisée l&#8217;année prochaine a Maastricht le 19 et 20 janvier</description>
+		<content:encoded><![CDATA[
+			Merci, avec moi tout va bien, J&#8217;espère que ça va aussi bien avec toi, le Army Show est organisée l&#8217;année prochaine a Maastricht le 19 et 20 janvier
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3307890326_comment_1.html#c-20140902688">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3307890326_comment_1.html#c-20140902688</link>
+		<dc:date>2018-01-28T19:00:12+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Salut l ami,tu vas bien !
+Ça avait l&#039;air pas mal&#128077; j avais entendu mais pas eu l occase d y aller&#128512;&#128529; bonne semaine !
+Ced</description>
+		<content:encoded><![CDATA[
+			Salut l ami,tu vas bien !<br />
+Ça avait l&#039;air pas mal&#128077; j avais entendu mais pas eu l occase d y aller&#128512;&#128529; bonne semaine !<br />
+Ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

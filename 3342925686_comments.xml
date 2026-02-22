@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> French Helmet Model 45 (part 2) - Commentaires</title>
+  <description>French Helmet Model 45 (part 2)
+
+Continued from French Helmet Model 45
+ 
+ 
+ 
+ 
+
+ 
+ 
+ 
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550644462" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550486814" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550037006" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550644462">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550644462</link>
+		<dc:date>2021-06-30T21:08:38+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>merci Ced</description>
+		<content:encoded><![CDATA[
+			merci Ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550486814">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550486814</link>
+		<dc:date>2021-06-30T09:11:52+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>magnifique Bertis!!</description>
+		<content:encoded><![CDATA[
+			magnifique Bertis!!
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550037006">
+		<title>Commentaire de iwojima55</title>
+				<link>https://helmliefhebber.skyrock.com/3342925686_comment_1.html#c-20550037006</link>
+		<dc:date>2021-06-28T10:11:59+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>iwojima55</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe !!</description>
+		<content:encoded><![CDATA[
+			superbe !!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

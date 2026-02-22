@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> France Model 56 TAP (part 1) - Commentaires</title>
+  <description>France Model 56 TAP  = Troupes Aéroportées Modèle 1956. It was designed for use by paratroopers.
+ 
+Finally I was able to obtaina complete 56 TAP. I bought this helmet on catwiki 
+ 
+The helmet shape of the Model 56 TAP is equal to the Model 51 TTA, the difference is that the Model 56 TAP
+has three fixed bails for the chin strap. To bad my helmet is missing the chin strap.
+ 
+
+ 
+It has been made by the company Carpentier  in Cusset in the year 1959.
+ 
+continue at France Model 56 TAP part 2
+ 
+For the liner that came with this shell see: France Model 56 TAP part 3
+ 
+
+ 
+ 
+continue at France Model 56 TAP part 2
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3337986520_comment_1.html#c-20500506788" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3337986520_comment_1.html#c-20500506788">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3337986520_comment_1.html#c-20500506788</link>
+		<dc:date>2020-12-21T21:15:11+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>comme neuf!!!</description>
+		<content:encoded><![CDATA[
+			comme neuf!!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

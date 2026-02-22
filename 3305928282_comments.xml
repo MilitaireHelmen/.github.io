@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Russian Ssh40 helmet (part 1). - Commentaires</title>
+  <description>I present you my Russian Ssh 40 helmet.
+This helmet is in a very good condition despite his age. It was made in 1956.
+I found Ssh stands for stalnoy shlyem and means steel helmet.
+The model 40 has been in use from 1940 into the seventies.
+The Ssh 40 was the successor of the pre-ww2 Ssh39. The only difference is the used liner system.
+For pictures of the liner see part 2
+ 
+Russian helmets compare
+v
+v
+v</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3305928282_comment_1.html#c-20158615010" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3305928282_comment_1.html#c-20158337202" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3305928282_comment_1.html#c-20158615010">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3305928282_comment_1.html#c-20158615010</link>
+		<dc:date>2018-03-19T09:50:16+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>yes, Imade a compare study see http://helmliefhebber.skyrock.com/3309260546-Russian-helmets-compare.html</description>
+		<content:encoded><![CDATA[
+			yes, Imade a compare study see http://helmliefhebber.skyrock.com/3309260546-Russian-helmets-compare.html
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3305928282_comment_1.html#c-20158337202">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3305928282_comment_1.html#c-20158337202</link>
+		<dc:date>2018-03-18T16:27:12+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>looks like the ssh60,no?</description>
+		<content:encoded><![CDATA[
+			looks like the ssh60,no?
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

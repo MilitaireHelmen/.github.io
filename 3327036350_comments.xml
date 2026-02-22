@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Canadian Helmet MK I GSW 1942 - Commentaires</title>
+  <description>
+These pictures show another Canadian Helmet. It&#039;s the same as the British MK II. I know this helmet is made in Canada in 1942 by the letters stamped into the metal. GSW = General Steel Wares, the manufacturer from Toronto Ontario in Canada. You can see the MK I stamped below the GSW. The letter A I is the lot code.
+The liner in this helmet is not original, it is a post-war dutch liner.
+After the war this helmet is re-furbished and re-painted for use by the Dutch Bescherming Bevolking. (Civil Defense)
+
+This one is most likely used by the BB Medical Service, more about these helmets used by the BB see:
+https://dutchhelmets.nl/nederland-netherlands-dutch/lbd-bb-bzb-helm-helmen-arp-cd-helmet-helmets/bescherming-bevolking-civil-defense.html
+ 
+continue at part2
+ 
+
+
+
+ 
+ 
+continue at part2</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3327036350_comment_1.html#c-20348726802" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3327036350_comment_1.html#c-20348661336" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3327036350_comment_1.html#c-20348726802">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3327036350_comment_1.html#c-20348726802</link>
+		<dc:date>2019-10-17T08:43:13+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced
+Je vais laver ce casque avec de l&#039;eau tiède et Dreft, 
+et puis je prends de nouvelles photos pour ce blog.
+a bientot, peut-être à Ciney
+
+Bertie </description>
+		<content:encoded><![CDATA[
+			Merci Ced<br />
+Je vais laver ce casque avec de l&#039;eau tiède et Dreft, <br />
+et puis je prends de nouvelles photos pour ce blog.<br />
+a bientot, peut-être à Ciney<br />
+<br />
+Bertie 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3327036350_comment_1.html#c-20348661336">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3327036350_comment_1.html#c-20348661336</link>
+		<dc:date>2019-10-16T22:03:00+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe ce casque Bertie!!
+a bientot!
+ced</description>
+		<content:encoded><![CDATA[
+			superbe ce casque Bertie!!<br />
+a bientot!<br />
+ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> British MKII EC&amp;C - Commentaires</title>
+  <description> 
+ 
+Now pictures of my British MKII helmet. this helmet is manufactured by EC&amp;C , most likely
+EC &amp; CO LTD. E Camelinat &amp; Co Ltd. 1939-42 
+I have found an interesting website about the MKII or brodie helmets.
+The Brodie Helmet
+
+
+ 
+
+
+ 
+
+ E. CAMELINAT &amp; CO. LTD 14 April 1908 No. 977597 and acquired by Rubery Owen &amp; Co. Ltd after the Second War. In 1976 the company was transferred to a new sub-Group comrising it and Rubery Owen (Metal Assemblies) Ltd and was making trays, baking pans and bread tins for the industrial catering trade, and for Rover Motors, sumps, servo housings, handbrake levers and pedals.
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

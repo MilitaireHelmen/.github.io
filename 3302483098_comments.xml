@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> South Africa MKII used by The Netherlands BB - Commentaires</title>
+  <description>This is my latest addition to my collection. It is a South African made MKII, refurbished for use by The Netherlands &quot;Bescherming Bevoling&quot;.
+Several details on this helmet show it is a South African made MKII.
+The method used to rivet the chin strap lugs to the helmet.
+The three holes drilled in the back of the helmet.
+There is no text stamped in the metal.
+ 
+The liner is Dutch made post WW2.
+ 
+I have decided to name this a South African MKII.
+Some day I hope to find a Soutn African MKII in its Original condition. 
+
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3302483098_comment_1.html#c-20598740362" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3302483098_comment_1.html#c-20598740362">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3302483098_comment_1.html#c-20598740362</link>
+		<dc:date>2022-02-14T09:14:17+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>passe une bonne semaine!</description>
+		<content:encoded><![CDATA[
+			passe une bonne semaine!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

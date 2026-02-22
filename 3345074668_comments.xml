@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian used MKII HRB 1940 part 2 - Commentaires</title>
+  <description>Belgian used MKII HRB 1940 part 2
+
+
+continued from United Kingdom MKII HRB 1940, used by Belgium
+
+
+
+
+
+
+
+
+
+I think I found the helmet maker
+The HRB is possibly a lot code
+The maker is W D
+William Dodson &amp; Sons of Birmingham who made them from 1938-1943,
+ 
+See this example I found:
+https://www.treasurebunker.com/forums/index.php?/topic/1514-british-commonwealth-ww1-ww2-brodie-helmet-maker-stamps/page/3/#comments
+
+
+
+
+ 
+ 
+ 
+ 62 = size, which is very big
+ ABL = Armée Belge / Belgisch Leger
+XB = manufactured by the company X.B. Xavier Buisset from Vilvoorde.
+1949 = production year
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571680156" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571679860" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571675542" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571635352" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571680156">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571680156</link>
+		<dc:date>2021-10-10T16:15:31+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>peux-tu m&#039;envoyer des photos de ton casque ?
+bon Dimanche</description>
+		<content:encoded><![CDATA[
+			peux-tu m&#039;envoyer des photos de ton casque ?<br />
+bon Dimanche
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571679860">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571679860</link>
+		<dc:date>2021-10-10T16:14:12+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci, bon dimanche Ced</description>
+		<content:encoded><![CDATA[
+			Merci, bon dimanche Ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571675542">
+		<title>Commentaire de fafage</title>
+				<link>https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571675542</link>
+		<dc:date>2021-10-10T15:31:13+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>fafage</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>j&#039;ai le même je crois...</description>
+		<content:encoded><![CDATA[
+			j&#039;ai le même je crois...
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571635352">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3345074668_comment_1.html#c-20571635352</link>
+		<dc:date>2021-10-10T11:46:55+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>très bel état!!bon dimanche Bertie:-)</description>
+		<content:encoded><![CDATA[
+			très bel état!!bon dimanche Bertie:-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

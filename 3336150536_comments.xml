@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret BW Jägertruppe before 1980 - Commentaires</title>
+  <description>Germany beret BW Jägertruppe before 1980
+ 
+ 
+see: https://de.wikipedia.org/wiki/J%C3%A4gertruppe_(Bundeswehr)
+The Jägertruppe is an army type and, together with the paratroopers and the mountain troops, forms the infantry group, which is one of the combat troops with the armored and armored infantry. The task force of the Jäger (hunter) is to fight infantry in the low mountains, in forests and in built battle rooms.
+ 
+ 
+
+
+In 1971 the beret was introduced for armored forces, hunters and paratroopers. The badges did not have a national emblem.
+In 1980 the beret was introduced for all branches of the army and the badges had the flag as a national emblem. From this point on, the first three branches of the army also wore their badges with flags. At least officially.
+
+
+ 
+ 
+List of German Berets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3336150536_comment_1.html#c-20477057130" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3336150536_comment_1.html#c-20477053402" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3336150536_comment_1.html#c-20477057130">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3336150536_comment_1.html#c-20477057130</link>
+		<dc:date>2020-10-10T09:33:16+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced, bon weekend</description>
+		<content:encoded><![CDATA[
+			Merci Ced, bon weekend
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3336150536_comment_1.html#c-20477053402">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3336150536_comment_1.html#c-20477053402</link>
+		<dc:date>2020-10-10T09:19:23+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe ce béret Bertie!!! bon w-e! ced</description>
+		<content:encoded><![CDATA[
+			superbe ce béret Bertie!!! bon w-e! ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

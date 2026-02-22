@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> British MK 6 helmet (part 1) - Commentaires</title>
+  <description>Here by I present you a British MK 6 helmet.
+This helmet is no longer made of steel but it&#039;s made out of &#8220;ballistic nylon&#8221;.
+&#8220;ballistic nylon&#8221; is not the same as Kevlar.
+The Mark 6 became the standard British combat helmet in 1986.
+
+Name: de Wit
+No: 330 57
+Helmet Combat
+GS MK 6
+Year 1990/91
+Size Large
+Nato Stock No:
+8415-99-132-6007
+Serial No: 4990
+Batch: 8486
+N.P. Coventry
+ 
+I could only find information about a company called NP Aerospace: see: http://www.morgandefencesystems.com/history-excellence
+ 
+In recent years, the Company has been known as NP Aerospace and it is one of the largest thermosetting moulding companies in Europe, manufacturing an extensive range of products for a wide variety of customers in the Defence, Aerospace, Electrical, Automotive and Medical Industries.
+The company has been acquired by Morgan Advanced Materials plc and is now known as Morgan Advanced Materials - Composites and Defence Systems. Morgan delivers technical expertise and complimentary materials technologies as well as a global business infrastructure to reach customers worldwide.
+
+
+Interesting website: http://www.morgandefencesystems.com/
+and https://en.wikipedia.org/wiki/Mk_6_helmet and https://en.wikipedia.org/wiki/Combat_helmet
+This picture is from Wikipedia and shows a soldier wearing a MK 6 Helmet with camouflage cover.
+
+ 
+ 
+ 
+ 
+
+Continue at part 2</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands Beret Technische Staf - Commentaires</title>
+  <description>The Netherlands Beret Technische Staf
+ 
+het Dienstvak van de Technische Staf = the Service Section of the Technical Staff
+ 
+Moto: Arte Pugnantibus Adsum:
+Arte pugnatibus adsum&quot; is a Latin expression and can be translated with:
+The science is present with the combatants, or (as established by the Army order):
+With professionalism I assist the warriors.
+Artes = art, science
+Pugnantes = the warriors
+Adsum = be present, be there
+ 
+ 
+Beret made by K.M.A. in the year 1988
+ 
+ 
+
+ 
+Return to List of Berets
+ 
+The Technical Service should not be confused with the Service Section of the Technical Staff (TS). The TS consists of higher technically (university) trained officers. This relatively small part of the Technical Troops often carries out projects such as tenders and modifications in the technical field. The TS also has a different beret emblem. This consists of the gearwheel containing a lion with a sword and arrows. The color of the logo background is red, in contrast to the black of the technical department.</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3323006200_comment_1.html#c-20303794406" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3323006200_comment_1.html#c-20303794406">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3323006200_comment_1.html#c-20303794406</link>
+		<dc:date>2019-05-15T09:00:17+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>belles couleurs ce béret!!</description>
+		<content:encoded><![CDATA[
+			belles couleurs ce béret!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Beret &quot;Licht Vliegwezen&quot; - Commentaires</title>
+  <description>Belgian Beret &quot;Licht Vliegwezen /  l&#039;Aviation Légère &quot;
+ 
+Licht Vliegwezen = Light Flying&quot; = normally an Army group with reconnaissance helicopters.
+ 
+Moto: &quot;Semper Labora&quot; =  always working
+ 
+A.B.L. Armee Belge / Belgisch Leger
+ 
+Made by COFABEBA:   Mutsfabriek van Cofabeba from Mouscron
+Manufacture Belge de Bérets Basques (COFABEBA) rue de Dixmude 24  in 1995 Toujours en activité
+in 2007 Démolition, habitat en partie 
+
+Year 1982
+MITIN is the product used to protect against moths.
+ 
+ 
+
+ 
+Return to List of Berets
+ 
+http://www.bdrw.be/document10/index-nl.html
+ 
+https://fr.wikipedia.org/wiki/Base_a%C3%A9rienne_de_Bierset
+ 
+http://www.ailes-militaires-belges.be/index.php?option=com_content&amp;view=article&amp;id=66&amp;Itemid=476&amp;lang=fr</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294184724" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294182358" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294176288" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294184724">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294184724</link>
+		<dc:date>2019-04-14T14:21:29+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>oui,elle a fait militaire de carrière mais elle a arreté en 1985...
+elle était casernée a SAIVE  :-)</description>
+		<content:encoded><![CDATA[
+			oui,elle a fait militaire de carrière mais elle a arreté en 1985...<br />
+elle était casernée a SAIVE  :-)
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294182358">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294182358</link>
+		<dc:date>2019-04-14T14:15:57+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>ta mère a été dans l&#039;armée?,   l&#039;Aviation Légère  a Bierset?</description>
+		<content:encoded><![CDATA[
+			ta mère a été dans l&#039;armée?,   l&#039;Aviation Légère  a Bierset?
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294176288">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3322204102_comment_1.html#c-20294176288</link>
+		<dc:date>2019-04-14T13:56:25+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>super ce beret!!
+j ai une photo de ma mère dans cet hélico quand elle était a l armée :-)
+bon dimanche l ami!!
+a bientot!
+ced</description>
+		<content:encoded><![CDATA[
+			super ce beret!!<br />
+j ai une photo de ma mère dans cet hélico quand elle était a l armée :-)<br />
+bon dimanche l ami!!<br />
+a bientot!<br />
+ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

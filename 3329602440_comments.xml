@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Heeresflugabwehrtruppe - Commentaires</title>
+  <description>Germany beret Heeresflugabwehrtruppe
+ 
+The army anti-aircraft force was a type of troop in the army of the Bundeswehr and was one of the combat support troops. The task of the army air defense was the land-based defense of enemy missiles in the near and close range. The main weapon system of the army anti-aircraft force was recently the light anti-aircraft system Ozelot, until 2010 also the anti-aircraft tank Gepard 1A2.
+The Air Force was entrusted with a large part of the orders of the military type. The anti-aircraft force was decommissioned on March 12, 2012. The troops were completely disbanded by the end of 2012.
+ 
+ 
+
+ 
+Bekleidung u. Mützen
+GmbH Berlin
+Q/B21H/P0055/P1312
+1994              58
+8405-12-177-4526
+Barettstumpen: 100% Wolle
+Futter:  100% Baumwolle
+ 
+Motten und käferecht durch 
+         EULAN
+ 
+List of German Berets
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378380460" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378218852" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378163744" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378380460">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378380460</link>
+		<dc:date>2020-01-26T18:41:02+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci,
+pour votre passage</description>
+		<content:encoded><![CDATA[
+			Merci,<br />
+pour votre passage
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378218852">
+		<title>Commentaire de museebourguignon</title>
+				<link>https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378218852</link>
+		<dc:date>2020-01-26T09:53:43+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>museebourguignon</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe beau rouge</description>
+		<content:encoded><![CDATA[
+			superbe beau rouge
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378163744">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3329602440_comment_1.html#c-20378163744</link>
+		<dc:date>2020-01-25T22:59:20+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>et un de plus pour ta belle collection Bertie:-)</description>
+		<content:encoded><![CDATA[
+			et un de plus pour ta belle collection Bertie:-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

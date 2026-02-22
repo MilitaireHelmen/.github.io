@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> German Berets - Commentaires</title>
+  <description>This article is about my Berets used by the German Army the so called Bundeswehr
+ 
+Baretten und barettabzeichen getragen durch die Deutsche Bundeswehr:
+https://www.bundeswehr.de/de/organisation/heer
+ 
+https://en.wikipedia.org/wiki/German_Army
+ 
+https://bc-v2.pressmatrix.com/de/profiles/d503d8132bf0/editions/d149c8101a4a972f818a/pages/page/39
+ 
+Bundeswehr Berets
+ NSN numbers Bundesamt Wehrtechnik Beschaffung.pdf
+ 
+Bundeswehr Uniforms:
+uniformen der bundeswehr.pdf
+ 
+https://de.wikipedia.org/wiki/Barett_(Bundeswehr)#Barett-/Truppengattungsabzeichen
+ 
+
+
+
+ 
+Links to BundesWehr Cap Badges and berets: 
+https://de.wikipedia.org/wiki/Barett_(Bundeswehr)
+https://commons.wikimedia.org/wiki/Category:Army_cap_badges_of_Bundeswehr
+
+ 
+Green (Grün)  used by combat troops
+Jägertruppe before 1980
+Jägertruppe
+Panzergrenadiere
+Wachbataillon
+ 
+ 
+Black (schwarz)
+Panzerschutzmütze
+Panzertruppe before 1971
+Panzertruppe 1971
+Panzertruppe
+Panzeraufklarungstruppe &amp; Feldnachrichtentruppe
+Heeresaufklärungstruppe
+Panzerjägertruppe
+
+
+Red (Bordeauxrot) used by airborne troops
+Fallschirmjägertruppe 1972
+Fallschirmjägertruppe
+Heeresflieger
+KSK
+Fernspähtruppe
+ 
+
+Red (korallenrot) used by combat support troops
+Pioniere
+Instandsetzungstruppe
+Fernmeldetruppe
+Feldjäger
+ABC-Abwehrtruppe
+Nachschubtruppe
+Artillerietruppe
+Heeresflugabwehrtruppe
+Topographietruppe
+Truppe für Operative Kommunikation
+Heeresmusikkorps 300 Koblenz
+ 
+Blue (Kobaltblau)
+Sanitätsdienst
+ 
+Dark Blue (Marineblau)
+Germany/Netherlands 1 GE/NL Corps
+Seebataillon
+Eurokorps
+Brigade Franco - Allemande before 2008
+Brigade Franco - Allemande
+Multinationales Korps Nordost
+Object Schutzkräfte Luftwaffe
+KSK der Marine
+CIR
+
+Blue (Hell Blau) 
+Germany United Nations
+ 
+
+Gray (Silbergrau)
+Ziviles Feuerwehrpersonal der Bundeswehr
+ 
+Return to List of Berets
+ 
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

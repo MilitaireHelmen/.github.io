@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian used MKII BMB 1943 - Commentaires</title>
+  <description>Here we see pictures of my British MKII 1943 made by BMB.
+BMB stands for Briggs Motor Bodies of Dagenham Dock, Essex.
+Briggs Motor Bodies From Graces Guide:
+.
+Branch factories in Southampton and Doncaster.
+1930 Briggs Bodies Ltd was established to manufacture motor bodies, steel stampings, etc for Ford
+1935 Public company was formed to acquired Briggs Bodies and the benefits of the patents, rights to designs, etc in Britain of Briggs Manufacturing Co of Detroit which manufactured for Ford and Chrysler. 4,500 employees. Manufactured also for Austin, Riley, Chrysler, Standard 
+WWII Manufactured parts for the De Havilland Mosquito
+1951 Together with Austin Motor Co. Ltd., Ford and Pressed Steel Co Ltd., Briggs provided additional capital for British Indestructo Glass by taking up an issue of debentures which gave them voting control.
+1953 Acquired by Ford.
+
+ 
+This helmet has been reused after the war by Belgian Army.
+It has been painted in the typical green used by the Belgian Army and received a Belgian made liner.
+More pictures see  part 2
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+More pictures see  part 2
+ 
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3342182908_comment_1.html#c-20542363924" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3342182908_comment_1.html#c-20542304048" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3342182908_comment_1.html#c-20542363924">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3342182908_comment_1.html#c-20542363924</link>
+		<dc:date>2021-05-23T11:04:12+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bonjour Ced, merci, je suis très content avec cette trouvaille, bon weekend</description>
+		<content:encoded><![CDATA[
+			bonjour Ced, merci, je suis très content avec cette trouvaille, bon weekend
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3342182908_comment_1.html#c-20542304048">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3342182908_comment_1.html#c-20542304048</link>
+		<dc:date>2021-05-22T22:54:00+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbece casque Bertie!! félicitations:-)bon w-e! ced</description>
+		<content:encoded><![CDATA[
+			superbece casque Bertie!! félicitations:-)bon w-e! ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

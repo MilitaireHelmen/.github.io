@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Sweden Army helmet model 21 &quot;high&quot; #1 - Commentaires</title>
+  <description>Sweden Army helmet model 21 &quot;high&quot;
+ 
+No date stamps found in the shell.
+ 
+More pictures at part 2
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3320131664_comment_1.html#c-20266824506" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3320131664_comment_1.html#c-20265388280" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3320131664_comment_1.html#c-20266824506">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3320131664_comment_1.html#c-20266824506</link>
+		<dc:date>2019-01-26T16:17:10+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Tu as raison
+ils n&#039;ont pas pris le temps de peindre l&#039;extérieur, mais si pour les couronnes sur le côté</description>
+		<content:encoded><![CDATA[
+			Tu as raison<br />
+ils n&#039;ont pas pris le temps de peindre l&#039;extérieur, mais si pour les couronnes sur le côté
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3320131664_comment_1.html#c-20265388280">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3320131664_comment_1.html#c-20265388280</link>
+		<dc:date>2019-01-22T21:47:35+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>très belle rentrée!
+ils peignait vraiment vite fait a l époque..
+meme certains adrian,on dirait qu on a versé le pot de peinture dessus..
+a bientot!
+ced</description>
+		<content:encoded><![CDATA[
+			très belle rentrée!<br />
+ils peignait vraiment vite fait a l époque..<br />
+meme certains adrian,on dirait qu on a versé le pot de peinture dessus..<br />
+a bientot!<br />
+ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

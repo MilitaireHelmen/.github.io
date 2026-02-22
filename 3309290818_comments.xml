@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Poland Wz67 Helmet - Commentaires</title>
+  <description>These are pictures of my Polish Wz67 helmet.
+The Wz67 helmet shape differs with the shape of the Wz50.
+Also the liner is different, the liner in the Wz67 is connected to the shell at only one point in the top of the shell.
+see: Comparison of Polish Helmets
+ 
+v
+v
+v
+
+ 
+Links to helmet sides:
+http://brendonshelmets.weebly.com/poland-wz67.html
+http://brendonshelmets.weebly.com/poland-wz6775.html
+http://www.helmy.w8w.pl/polski%20wz.67%20probny.htm
+http://www.helmy.w8w.pl/polski%20wz.67.htm
+v
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3309290818_comment_1.html#c-20150507712" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3309290818_comment_1.html#c-20150342652" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3309290818_comment_1.html#c-20150507712">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3309290818_comment_1.html#c-20150507712</link>
+		<dc:date>2018-02-25T07:49:04+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci, 
+luckily, Polish helmets are still easy to find at favorable prices</description>
+		<content:encoded><![CDATA[
+			Merci, <br />
+luckily, Polish helmets are still easy to find at favorable prices
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3309290818_comment_1.html#c-20150342652">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3309290818_comment_1.html#c-20150342652</link>
+		<dc:date>2018-02-24T18:28:37+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>excellent condition!!!</description>
+		<content:encoded><![CDATA[
+			excellent condition!!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

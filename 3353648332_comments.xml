@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian beret Marine Infantrie - Commentaires</title>
+  <description>Belgian beret Marine Infantrie
+ 
+Belgian Marine Infantry
+Moto &quot;Courage to The Last&quot;
+ 
+Marine Infanterie (DIVMAR) 
+see: http://navyreserve.knuroo-urnsor.be/index.php/nl/structure-reserve-nl/370-structure-reserve-nl-7
+
+
+The Marine Infantry Division (DIVMAR) will be relaunched in 2021. The Marine Infantry has a long tradition within the Navy and also within its reserve. For decades, the security and defense of the Marine installations, together with the provision of the necessary platoons for the Military Defense of the Territory (MVG), have been among the main tasks of the Marine Infantry.
+Today there are new challenges, especially within the maritime domain. Hence, the DIVMAR will once again focus on the military security and defense of the Navy&#039;s maritime installations and ships.
+In addition, she will also be deployed on new, important tasks in support of our operational capacity. In particular, the DIVMAR will also provide support during the military training of personnel and provide armed support to the expeditionary Harbor Protection module and the boarding capacity of our Navy.
+Young, sporty profiles with a sense of responsibility and a sense of initiative are sought. Our people have a sense of action and adventure, can handle weapons responsibly and like to work within a strong Corps spirit in which operating in small, close-knit teams is at the core of the Division. The coveted &#8220;black beret&#8221; is the externalization of this.
+
+
+
+
+
+ 
+ 
+
+
+
+
+
+
+
+ABL = Armée Belge / Belgisch Leger
+manufacturer = M.B.B.B
+1964
+Size 56
+
+
+
+
+
+
+
+ 
+ 
+ 
+ 
+ Return to List of Berets
+ 
+Below a snapshot of this Belgian Marine Museum:  http://exponl.knuroo-urnsor.be/index.htm
+In this picture you see the uniform as worn by the Marine Infantry
+ 
+Visit the virtual museum at http://navyreserve.knuroo-urnsor.be/index.php/nl/history-reserve-nl/380-history-nl-01
+
+
+ 
+See my Belgian Navy helmet at Belgium M51 Helmet Navy and also pictures of
+a RP liner: Belgium M51 helmet liner Regimental Police
+ 
+check out this link: http://navyreserve.knuroo-urnsor.be/index.php/nl/history-reserve-nl
+ 
+ 
+Read a story from a former Marine Infanterist
+https://www.flows.be/mensen/2019/05/weekendportret-hubert-rubbens-gaat-oostende-voor-anker/?gdpr=deny</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

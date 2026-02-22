@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> USA M1 strange mix - Commentaires</title>
+  <description>
+
+
+
+
+
+
+
+I obtained this helmet in this strange combination.
+The helmet shell is post war, looks eighties or maybe seventies, but what made me happy is the liner.
+I will show pictures in my next articles. part 2 and part 3
+See the liner?
+Recognize the inside of the liner?
+I removed the head band, shown in a separate picture below. 
+
+I found the heat stamp 8723 
+ 
+HEADBAND HELMET
+DSA-100-76-C-1076 = made in 1976
+NSN 8470-00-153-6671
+Steinberg Bros Inc&quot;
+
+
+Cover Helmet Camouflage,   ERDL pattern: https://en.wikipedia.org/wiki/ERDL_pattern
+Nato Stock Number 8415-00-105-0605 10
+DLA 100-78-F-U048, made in the year 1978
+MPLS. SOC. F/T BLIND INC.=  manufacturer Minneapolis Society For The Blind Inc 
+1936 Lyndale Avenue South Minneapolis, MN 55403 
+
+Found on http://mar-prod.com/helmetscontracts/contract-chc.html and on
+https://www.world-war-helmets.com/annexe.php?q=Les-marquages-des-couvre-casques-du-casque-M-1
+ 
+ 
+continued on part 2</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3312872808_comment_1.html#c-20178958724" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3312872808_comment_1.html#c-20178958724">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3312872808_comment_1.html#c-20178958724</link>
+		<dc:date>2018-05-10T22:04:19+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe ce casque!!</description>
+		<content:encoded><![CDATA[
+			superbe ce casque!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

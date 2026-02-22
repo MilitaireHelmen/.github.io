@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Danish Model 48 &quot;Staalhjelm 1948&quot; continued - Commentaires</title>
+  <description>The Army helmet came with a camouflage cover. There are no markings on the cover showings it is actually Danish.
+I found a website about helmet covers: http://www.matshelmets.se/nets.html
+
+ 
+
+This picture shows the helmet with an original camouflage net. Personally, I don&#039;t think it is a good system, it is not easy to place the net over the helmet. The liner doesn&#039;t fit into the helmet anymore when the net is installed. 
+ 
+This picture shows a funny detail: they used an actual hand grenade pin to hold the rubber band to the net.
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247618204" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247541550" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247435020" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247618204">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247618204</link>
+		<dc:date>2018-11-30T09:50:59+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Indeed! Have a good day Thierry </description>
+		<content:encoded><![CDATA[
+			Indeed! Have a good day Thierry 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247541550">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247541550</link>
+		<dc:date>2018-11-29T21:46:11+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>the net does not give the helmet a professional look</description>
+		<content:encoded><![CDATA[
+			the net does not give the helmet a professional look
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247435020">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3293666856_comment_1.html#c-20247435020</link>
+		<dc:date>2018-11-29T16:24:15+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>I faced the same problem </description>
+		<content:encoded><![CDATA[
+			I faced the same problem 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

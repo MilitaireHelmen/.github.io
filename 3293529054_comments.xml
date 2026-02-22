@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Danish Model 48 &quot;Staalhjelm 1948&quot; - Commentaires</title>
+  <description>Yesterday 30 April I went to Ciney Militaria and I picked up some Danish helmets This is the first one I want to present. It&#039;s a Model 48 or Staalhjelm model 48 used by the Danish army.
+This helmet is in a very good condition. I found information, on my favorite website: http://www.world-war-helmets.com/fiche.php?q=Casque-Danois-Mle-48,  telling me this helmet has been made in Danemark, between 1957 and 1965. I could not find any inscriptions or markings telling the year of production.
+The liner is made by the company&quot;Dansk Kunststof Industri&quot; but there are no markings.
+
+
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3293529054_comment_1.html#c-20134013066" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3293529054_comment_1.html#c-20134013066">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3293529054_comment_1.html#c-20134013066</link>
+		<dc:date>2018-01-06T21:28:58+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>un pti look Us:-)
+</description>
+		<content:encoded><![CDATA[
+			un pti look Us:-)<br />
+
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

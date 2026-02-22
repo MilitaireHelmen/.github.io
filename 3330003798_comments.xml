@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret CIR - Commentaires</title>
+  <description>Germany beret CIR
+ 
+ The Bundeswehr&#039;s Cyber and Information Room (CIR) was set up on April 5, 2017 as an independent military organizational area, but is not a separate armed force.
+https://de.wikipedia.org/wiki/Cyber-_und_Informationsraum
+ 
+and
+ 
+https://de.wikipedia.org/wiki/Truppe_f%C3%BCr_Operative_Kommunikation
+ 
+ 
+
+
+text in the beret
+ BIMI-Caps
+LHBw 451764
+Grösse: 57        2010
+ASD 01070A080
+8405-12-196-7536
+Barettsrumpen:
+100% Wolle
+Futter&quot;
+100% Baumwolle
+ 
+BIMI-Caps www.bimi-caps.de
+Adres: Clausewitzstraße 47A, 42389 Wuppertal, Duitsland
+Telefoon: +49 202 9469056
+
+
+List of German Berets
+
+Return to List of Berets
+ 
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3330003798_comment_1.html#c-20383059042" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3330003798_comment_1.html#c-20382966606" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3330003798_comment_1.html#c-20383059042">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3330003798_comment_1.html#c-20383059042</link>
+		<dc:date>2020-02-10T14:28:17+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>J&#039;ai deux autres bérets rouges BW bordeaux à ajouter à ce blog</description>
+		<content:encoded><![CDATA[
+			J&#039;ai deux autres bérets rouges BW bordeaux à ajouter à ce blog
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3330003798_comment_1.html#c-20382966606">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3330003798_comment_1.html#c-20382966606</link>
+		<dc:date>2020-02-10T08:50:01+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>belle rentrée!!</description>
+		<content:encoded><![CDATA[
+			belle rentrée!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

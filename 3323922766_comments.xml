@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> United States Combat Vehicle Crewman&#039;s Helmet (CVC) - Commentaires</title>
+  <description>United States Combat Vehicle Crewman&#039;s Helmet (CVC)
+More pictures in part 2
+ 
+I bought this helmet at La Gleize International Military Antique Fair http://www.lagleize.org/en/accueil.htm
+ 
+ Read information about ths CVC helmet at:
+http://combathelmets.blogspot.com/2008/07/united-states-combat-vehicle-crewmans_27.html
+ 
+and some additional information at:
+https://www.awm.gov.au/collection/C1142872
+
+
+ 
+Picture below from: https://www.army.mil/article/127818/cav_troops_perfect_tank_operations_day_and_night
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3323922766_comment_1.html#c-20314293408" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3323922766_comment_1.html#c-20314105254" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3323922766_comment_1.html#c-20314293408">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3323922766_comment_1.html#c-20314293408</link>
+		<dc:date>2019-06-18T16:09:30+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>merci ced
+Je suis très content de ce casque, 
+le prix était aussi très acceptable.
+
+compense un peu le autre mauvais achat que j&#039;avais fait a La Gleize.
+un casque probablement belge converti en casque Para US.
+
+Mais tu as raison, la plupart des articles étaient chers.
+Malgré tout, c&#8217;était un beau jour à La Gleize.</description>
+		<content:encoded><![CDATA[
+			merci ced<br />
+Je suis très content de ce casque, <br />
+le prix était aussi très acceptable.<br />
+<br />
+compense un peu le autre mauvais achat que j&#039;avais fait a La Gleize.<br />
+un casque probablement belge converti en casque Para US.<br />
+<br />
+Mais tu as raison, la plupart des articles étaient chers.<br />
+Malgré tout, c&#8217;était un beau jour à La Gleize.
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3323922766_comment_1.html#c-20314105254">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3323922766_comment_1.html#c-20314105254</link>
+		<dc:date>2019-06-17T22:12:42+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>salut Bertie:-) il est magnifique ce ce casque!! belle rentree!! a bientot!  ced</description>
+		<content:encoded><![CDATA[
+			salut Bertie:-) il est magnifique ce ce casque!! belle rentree!! a bientot!  ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

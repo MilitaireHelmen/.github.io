@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> British MKIII BMB 1944 reused by Dutch BB - Commentaires</title>
+  <description>British MKIII BMB 1944 reused by the Netherlands &quot;Bescherming Bevolking.
+See the typical color, post war used by the BB
+I&#039;m very Lucky I obtained this helmet.
+See the next article for pictures of the MKIII used by the Bescherming Bevolking
+ 
+
+v
+v
+v
+v
+v
+v
+v
+This is the typical Dutch post war liner system:
+
+ 
+Here we see the BMB MK III  
+Briggs Motor Bodies of Dagenham Dock, Essex.
+Lot code 82
+Year of manufacturing 1944
+
+v
+Back to List of Helmets
+ 
+See also my helmets used by the BB:
+Canada Helmet, Steel, Mark II
+Canada Helmet, Steel, MKII GSW 1941 Blok Hoofd
+United Kingdom Mark III BMB 1944 Dutch BB
+The Netherlands M34 Bescherming Bevolking Helmet
+The Netherlands MKII BB
+The Netherlands MKII BB Block Head
+Beret The Netherlands Bescherming Bevolking
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3307108346_comment_1.html#c-20136481874" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3307108346_comment_1.html#c-20136481874">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3307108346_comment_1.html#c-20136481874</link>
+		<dc:date>2018-01-14T21:58:45+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>tres belle rentree!</description>
+		<content:encoded><![CDATA[
+			tres belle rentree!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

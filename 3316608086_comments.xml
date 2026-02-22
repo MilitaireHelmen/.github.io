@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Helmet model 49FN white. - Commentaires</title>
+  <description>Belgian Helmet model 49FN. This is actually a normal green army helmet, ABL,
+painted white.Someone wrote BW on the front, I have no idea why and what it means.
+Could be:
+BW: BrandWeer = Fire Department
+BW: Burger Wacht = Civilian Guard
+ 
+I received information about this helmet.
+It was used by 950e Cie Mun at Houthulst.
+(950 Compagnie Munitie Houthulst) 
+ 
+This was the e-mail I received: 
+Hello B,
+
+I personally got that BW from the former 950th Cie Mun, when it was dissolved, from someone who was employed there. That was Mun.Dep. Houthulst. according to that man this was from the Military Fire Brigade, hence the lettering &quot;BW&quot; ... I obtained that helmet with the closure of this depot at the end of 2001.
+
+Grt, K.
+
+Note the text in the liner: ABL 1949 X.B. 1951.
+Model 1949 made by Xavier Buisset made in 1951.
+
+ 
+Additional pictures see:
+https://helmliefhebber.skyrock.com/3318149524-Belgian-Helmet-model-49FN-white-BW.html</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20491570518" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20491561980" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20247540926" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20247435414" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20224115684" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20491570518">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20491570518</link>
+		<dc:date>2020-11-23T14:40:56+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci</description>
+		<content:encoded><![CDATA[
+			Merci
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20491561980">
+		<title>Commentaire de Briquets-Poilus</title>
+				<link>https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20491561980</link>
+		<dc:date>2020-11-23T14:18:17+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Briquets-Poilus</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Very nice helmet !!!</description>
+		<content:encoded><![CDATA[
+			Very nice helmet !!!
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20247540926">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20247540926</link>
+		<dc:date>2018-11-29T21:43:59+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Thanks Thierry, groetjes Bertie</description>
+		<content:encoded><![CDATA[
+			Thanks Thierry, groetjes Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20247435414">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20247435414</link>
+		<dc:date>2018-11-29T16:26:22+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>I fully agree with your comment  Brandweer&#8230;. not Burger Wacht  Thierry </description>
+		<content:encoded><![CDATA[
+			I fully agree with your comment  Brandweer&#8230;. not Burger Wacht  Thierry 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20224115684">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3316608086_comment_1.html#c-20224115684</link>
+		<dc:date>2018-09-17T09:08:22+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>nice condition:-)</description>
+		<content:encoded><![CDATA[
+			nice condition:-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

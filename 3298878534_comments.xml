@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch M34 Helmet Restoration part 3 - Commentaires</title>
+  <description>Now the helmet was ready to receive its new paint.
+From a Dutch forum member a received the recipe / formula for the correct color.
+This formula is for an Akzo-Nobel paint mixing machine:
+WR 1 - 5,5
+WW 1 - 4,75
+WY 2 - 29,25
+WZ 1 - 33,75
+
+This is for 1/2 litre paint.
+The base is COLORLESS, silk mat, oil based paint, I used Trimetal PU Satin.
+https://wo2forum.nl/viewtopic.php?f=79&amp;t=35326
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

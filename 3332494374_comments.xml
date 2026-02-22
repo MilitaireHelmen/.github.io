@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> French Légion étrangère beret 2 REP - Commentaires</title>
+  <description>French Légion étrangère beret 2 REP  
+ 
+Le 2e régiment étranger de parachutistes (2e REP) = 2nd Foreign Parachute Regiment
+https://en.wikipedia.org/wiki/2nd_Foreign_Parachute_Regiment
+ 
+Inscription inside beret: Legio Patria Nostra =
+Moto of the Foreign Legion The Legion is our homeland
+ 
+I obtained this beret from a former Dutch Legionair who served in 2REP from 2003-2008
+ 
+
+ 
+ 
+ 
+ 
+Return to List of Berets
+ 
+https://en.wikipedia.org/wiki/French_Foreign_Legion
+https://nl.wikipedia.org/wiki/Frans_Vreemdelingenlegioen
+ 
+http://www.kwaak99.demon.nl/Lijst%20Nederlandse%20Legionairs%201954-1962%20Web.htm
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3332494374_comment_1.html#c-20424185842" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3332494374_comment_1.html#c-20424119982" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3332494374_comment_1.html#c-20424185842">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3332494374_comment_1.html#c-20424185842</link>
+		<dc:date>2020-05-06T21:31:19+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci pour ton passage</description>
+		<content:encoded><![CDATA[
+			Merci pour ton passage
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3332494374_comment_1.html#c-20424119982">
+		<title>Commentaire de legio-patria-nostra1863</title>
+				<link>https://helmliefhebber.skyrock.com/3332494374_comment_1.html#c-20424119982</link>
+		<dc:date>2020-05-06T19:32:45+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>legio-patria-nostra1863</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>béret du 2 . R E P </description>
+		<content:encoded><![CDATA[
+			béret du 2 . R E P 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

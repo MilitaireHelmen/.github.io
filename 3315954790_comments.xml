@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> USA M1 helmet 1983 liner - Commentaires</title>
+  <description>These are pictures of the USA M1 helmet 1983  liner. 
+This liner has been made by Firestone.
+The headband is made by Steinberg Bros Inc.
+
+
+ 
+ 
+Quote from:
+http://www.warrelics.eu/forum/us-m1-steel-helmet-forum/m1-helmet-liner-identification-242349/
+The first was DA, which stands for Defense Agency. It ran from 1953 to 1961. It was superceeded by the DSA, which stands for Defense Supply Agency. It was used from 1962 to 1977. After that, the DLA, the Defense Logistics Agency took over from 1978 to 1993. From 1994 to the present, the SPO - System Program Offices have been in charge of procurements.
+
+If your item has a Manufacture&#039;s Stamp only - it was made prior to the beginning of the Korean War. A knowledge of when the particular item was used will narrow down the time frame. A date stamp may, or may not be present.
+
+DA stamped items range from the Korean War to very early Vietnam War. Look for a two digit number, typically near the end of the code (it will range from 53 to 61) for the exact year of manufacture of your item.
+
+DSA stamped items introduced a systematic dating process:
+
+1962 thru 1964 - Prefix of DSA-1, Suffix of E6Y (Y=Year)
+1965 - Prefix of DSA-1, No Dating Suffix
+1966 - Prefix of DSA-100, No Dating Suffix
+1967 thru 1977 Prefix of DSA-100, Dating Suffix of YYM (YY=Year, M=Month)
+ 
+I received more information on my liner from the forum:
+see http://www.warrelics.eu/forum/us-m1-steel-helmet-forum/post-war-m1-helmet-liner-706958/
+Definitely a 1967 Liner without a doubt,the chinstrap was standard first created around 1969 but wasn&#039;t fitted as standard until 1975,the shell without seeing it could be from any decade spanning four decades,the only item that was produced in the 1980&#039;s obviously is the woodland cover.
+ 
+return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3315954790_comment_1.html#c-20215919996" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3315954790_comment_1.html#c-20215919996">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3315954790_comment_1.html#c-20215919996</link>
+		<dc:date>2018-08-25T09:36:25+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>joli!</description>
+		<content:encoded><![CDATA[
+			joli!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

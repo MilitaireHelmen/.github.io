@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Poland Wz50 Helmet - Commentaires</title>
+  <description>Poland army helmet model Wz50.
+This one is made in the year 1961 by the company HUTA SILESIA,
+ - a former zinc smelter located in &#346;wi&#281;toch&#322;owice in the Lipiny district.
+Following text was translated from https://pl.wikipedia.org/wiki/Huta_Silesia
+It was established in 1847 as Huta Konstancja. In 1852, Huta Gabor was built next to it. Both foundries in 1857 became the property of the &#346;l&#261;ski Spó&#322;ka Akcyjna for Mining and Zinc Cement Industry in Wroc&#322;aw. In the sixties of the nineteenth century there was further expansion of the steelworks and then they received the name Zinc Works &quot;Silesia&quot;. In 1859, a zinc rolling mill was started. In the years 1885-1895, a zinc sheet rolling mill was built, which before the First World War was the largest plant of this type on the European continent . In 1961, the &quot;Silesia&quot; Zinc Works in Lipiny and Zak&#322;ady Cynkowy &quot;We&#322;nowiec&quot; in Katowice, the former &quot;Hohenlohe&quot; Steel Mill, the Zinc Plant &quot;Silesia&quot; in Katowice, and the &quot;Silesia&quot; Metallurgical Plant in 1984 were merged. In the years 1998-2000, the Lipiny plant ceased to run a business, and the production of the main product - foundry alloys was transferred to the we&#322;nowiec mill . In 2001, the closed facility was bought by MetalCo, where it conducts processing of purchased zinc waste .
+To this day, only the western part of the complex has survived, that is, the complex of rolling mill buildings with equipment.
+
+
+ 
+http://www.helmy.w8w.pl/
+http://www.helmy.w8w.pl/polski%20wz.50.htm
+ 
+
+A medium-deep helmet with clearly contoured earmuffs and a small visor and clasp. Inside, there may be a stamp with the abbreviation of the producer and the year of production.
+There were three companies making helmets:
+KZWMet: KIELECKIE ZAK&#321;ADY WYROBÓW METALOWYCH     
+HS:          HUTA SILESIA
+WZR:      WOJSKOWE ZAK&#321;ADY REMONTOWE 
+ 
+
+
+In the early helmets, the liner was riveted, but later sewn.
+
+In the first years of production, internal equipment was made of one piece of leather and later of two.
+
+ 
+Markings found in the liner P.Z.W.R. Pozna&#324;
+Pozna&#324; is a city in Poland.
+Marz 1960
+ 
+see also Polish helmets compare
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3308792146_comment_1.html#c-20463717166" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3308792146_comment_1.html#c-20463222110" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3308792146_comment_1.html#c-20463717166">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3308792146_comment_1.html#c-20463717166</link>
+		<dc:date>2020-08-21T13:51:20+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hell Thierry, yes that&#039;s what we collectrs are loking for, as much information possible about a helm, cheers Bertie</description>
+		<content:encoded><![CDATA[
+			Hell Thierry, yes that&#039;s what we collectrs are loking for, as much information possible about a helm, cheers Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3308792146_comment_1.html#c-20463222110">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3308792146_comment_1.html#c-20463222110</link>
+		<dc:date>2020-08-19T15:57:40+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Brand new condition ! And a lot of stamps!  Very nice! I like it! Thierry </description>
+		<content:encoded><![CDATA[
+			Brand new condition ! And a lot of stamps!  Very nice! I like it! Thierry 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

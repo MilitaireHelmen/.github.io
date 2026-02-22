@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian beret &quot;Veldartillerieschool&quot; - Commentaires</title>
+  <description>Belgian beret &quot;Veldartillerieschool&quot;
+ 
+ Veldartillerieschool = Field artillery school
+ 
+FIELD ARTILLERY SCHOOL
+TRAIN ON THE SYSTEMS THAT DELIVER DECISIVE FIREPOWER
+Field Artillery Soldiers take on a variety of roles in order to support a combat operation. As a Soldier in AIT at the Field Artillery School, you will learn to operate a variety of electronics and communications platforms, as well as a variety of weapons systems and munitions.
+ 
+The mission of the Field Artillery School is to provide firepower during combat operations, enabling joint and maneuver commanders to complete their missions. Field Artillery Soldiers are trained in tactics, techniques and procedures for the employment of fire support systems.
+ 
+ 
+
+ 
+A.B.L. Armee Belge / Belgisch Leger
+ 
+Made by COFABEBA:   Mutsfabriek van Cofabeba from Mouscron
+Manufacture Belge de Bérets Basques (COFABEBA) rue de Dixmude 24  in 1995 Toujours en activité
+in 2007 Démolition, habitat en partie 
+
+Year 1975
+MITIN is the product used to protect against moths. 
+ 
+ 
+Return to List of Berets
+ 
+https://www.het-kamp-van-brasschaat.be/MilSit_KampBrasschaat.html
+ 
+BRASSCHAAT &#8211; KWARTIER WEST
+ 
+
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3334064466_comment_1.html#c-20451011808" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3334064466_comment_1.html#c-20450754924" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3334064466_comment_1.html#c-20451011808">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3334064466_comment_1.html#c-20451011808</link>
+		<dc:date>2020-07-10T18:56:06+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>était cette école en brasschaat?</description>
+		<content:encoded><![CDATA[
+			était cette école en brasschaat?
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3334064466_comment_1.html#c-20450754924">
+		<title>Commentaire de fafage</title>
+				<link>https://helmliefhebber.skyrock.com/3334064466_comment_1.html#c-20450754924</link>
+		<dc:date>2020-07-10T06:39:24+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>fafage</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>L&#039;université de l&#039;artillerie comme on disait. Je suis issu de cette école militaire...</description>
+		<content:encoded><![CDATA[
+			L&#039;université de l&#039;artillerie comme on disait. Je suis issu de cette école militaire...
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

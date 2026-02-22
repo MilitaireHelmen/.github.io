@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Beret &quot;3 Chasseurs à Pied /  3de Jagers te Voet&quot; - Commentaires</title>
+  <description>Belgian Beret &quot;3 Chasseurs à Pied /  3de Jagers te Voet&quot;
+
+I haven&#039;t found a lot about this unit only on wikipedia:
+https://fr.wikipedia.org/wiki/3e_r%C3%A9giment_de_chasseurs_%C3%A0_pied
+ 
+and at https://www.chasseurs-a-pied-belges.be/ 
+ 
+ 
+
+Belgian made brown Beret
+made by the company NV Pelsmaekers from Tielt 
+
+
+
+
+
+With the help of Google I found the contract number 9ST410:
+https://docplayer.nl/18843067-Bulletin-der-aanbestedingen-bulletin-der-ausschreibungen.html
+This shows this beret was made between 2009 and 2012.
+
+
+
+
+
+
+Return to List of Berets 
+
+
+
+ 
+
+
+ Today the traditions of th  &quot;3 Chasseurs à Pied /  3de Jagers te Voet&quot; are carried by:
+Camp MARCHE MARCHE-EN-FAMENNE see:  http://www.kamp-vogelsang.be/bsd/bz_a11a/index.php
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

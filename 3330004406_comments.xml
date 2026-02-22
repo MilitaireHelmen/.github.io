@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret KSK - Commentaires</title>
+  <description>Germany beret KSK
+ 
+KSK = Kommando Spezialkräfte
+https://en.wikipedia.org/wiki/Kommando_Spezialkr%C3%A4fte
+Kommando Spezialkräfte (Special Forces Command, KSK) is an elite special forces military command composed of special operations soldiers selected from the ranks of Germany&#039;s Bundeswehr and organized under the Rapid Forces Division. KSK has received many decorations and awards from NATO, the United States and its affiliates and KSK operatives are frequently requested for joint anti-terror operations, notably in the Balkans and Middle East.
+ 
+ 
+
+ 
+ 
+
+List of German Berets
+
+Return to List of Berets
+ 
+
+ 
+https://www.youtube.com/watch?v=bTQnYKwamVA</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3330004406_comment_1.html#c-20383041836" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3330004406_comment_1.html#c-20382966684" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3330004406_comment_1.html#c-20383041836">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3330004406_comment_1.html#c-20383041836</link>
+		<dc:date>2020-02-10T13:44:36+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bonne semaine Ced</description>
+		<content:encoded><![CDATA[
+			bonne semaine Ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3330004406_comment_1.html#c-20382966684">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3330004406_comment_1.html#c-20382966684</link>
+		<dc:date>2020-02-10T08:50:13+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bonne semaine Bertie!!</description>
+		<content:encoded><![CDATA[
+			bonne semaine Bertie!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Beret The Netherlands &quot;Marinier-Commando&quot; - Commentaires</title>
+  <description>Beret The Netherlands &quot;Marinier-Commando&quot;
+ 
+Previously, it was possible for members of the Marine Corps to complete the Dutch Commando training. He was presented with his green beret with red blood patch and anchor after sucsesfully completing the Elementary Command Training (ECO) training. 
+https://www.defensie.nl/onderwerpen/historische-canons/historische-canon-korps-commando-troepen/de-commando/de-elementaire-commando-opleiding
+ 
+https://www.mariniercommando.nl/
+https://www.mariniercommando.nl/foto-s-marinier-commando/
+ 
+Elementary Command Training (ECO)
+Commands speak to the imagination: soldiers who carry out very heavy missions. They are soldiers who want to explore and push the limits of their ability. The Korps Commandotroepen (KCT) selects candidate commands based on those character traits. The ultimate test is the illustrious Elementary Command Training (ECO).
+ 
+ECO elements
+Well-known elements from the ECO are the survival week in the Biesbosch and the climbing week in the Belgian Ardennes. After 7 weeks, the climax follows: the so-called &quot;weary&quot;. In that last week, the aspirants have to cover more than 200 kilometers, mostly on foot.
+There are physical assignments between different stages. During the last night, they cover the 25-kilometer &quot;commander&#039;s march&quot; with a heavier load. This tour ends in the Engelbrecht of Nassau barracks in Roosendaal. Here they come in through the &quot;Tears Gate&quot; on Friday morning. The ECO is then over. Whoever has made it, can exchange the hat tie for a (beer-filled) green beret during a special roll call.
+ 
+Preparation
+The ECO is a selection phase in the process of becoming a command. That selection is not tender. The prospective commandos undergo rigorous training for 8 weeks under difficult physical and mental conditions. It is the intention that only the best remain.
+The student dinner is the last decent meal. Then the ECO starts with the so-called &quot;hat tie exercise&quot;. During this roll call, students will perform with 2 typical historical pieces of equipment: the hat and the toggle rope. In this way they wear the uniform of the first Dutch commandos during the Second World War in the Commando Basic Training. They got this outfit from the British in the Scottish town of Achnacarry.
+
+
+
+ 
+This beret is not actually used by a marinier-commando, I bought this beret on
+ https://www.mariniers-webshop.nl/
+https://www.mariniers-webshop.nl/Webwinkel-Product-142154101/Baret-Marinier-Cdo.html
+
+
+ 
+ 
+Return to List of Berets
+ 
+https://image.jimcdn.com/app/cms/image/transf/dimension=710x10000:format=jpg/path/s38c1ac7846221c2f/image/idcbc2e9453e5d407/version/1459365197/image.jpg
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3333979128_comment_1.html#c-20450015152" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3333979128_comment_1.html#c-20449954698" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3333979128_comment_1.html#c-20450015152">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3333979128_comment_1.html#c-20450015152</link>
+		<dc:date>2020-07-08T08:45:55+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci</description>
+		<content:encoded><![CDATA[
+			Merci
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3333979128_comment_1.html#c-20449954698">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3333979128_comment_1.html#c-20449954698</link>
+		<dc:date>2020-07-07T22:01:09+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>super!</description>
+		<content:encoded><![CDATA[
+			super!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

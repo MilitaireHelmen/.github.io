@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany Bundeswehr beret Sanitätsdienst - Commentaires</title>
+  <description>Germany Bundeswehr beret Sanitätsdienst
+ 
+Sanitätsdienst = medical corps
+ 
+https://www.sanitaetsdienst-bundeswehr.de/portal/a/sanitaetsdienst/start
+ 
+https://de.wikipedia.org/wiki/Zentraler_Sanit%C3%A4tsdienst_der_Bundeswehr
+ 
+The Joint Medical Service (German: Zentraler Sanitätsdienst der Bundeswehr) is a part of the Bundeswehr, the armed forces of Germany and serves all three armed services (Army, Navy and Air Force). However, members of the central medical corps remain members of their respective military branches. Only a few specialized medical units such as the medical care for divers and aircraft crews are not incorporated in the Joint Medical Service. Prior to 2002 each military branch had its own medical service. The services were then largely merged, forming the Joint Medical Service.
+ 
+
+Text in the beret;
+Bamberger
+Mützen-Industrie
+Q/B51F/I0295/I2087
+VII/89
+57
+8405-12-177-4539
+motten- und käferecht ausgerüstet durch
+MITIN
+ 
+ 
+List of German Berets
+ 
+ 
+ 
+picture found at https://www.fueakbw.de/index.php/de/aktuelles/330-fuehrung-im-einsatz-will-auch-im-sanitaetsdienst-gelernt-sein
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3326772806_comment_1.html#c-20345649110" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3326772806_comment_1.html#c-20345649110">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3326772806_comment_1.html#c-20345649110</link>
+		<dc:date>2019-10-06T12:20:53+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>super ce béret médical!!bon dimanche :-)  ced</description>
+		<content:encoded><![CDATA[
+			super ce béret médical!!bon dimanche :-)  ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

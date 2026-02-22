@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> USA M1 (part 1) - Commentaires</title>
+  <description>This helmet has been sold to me as an original USA M1 helmet, but is it?
+The inscription looks like 91A
+See part 2 for the liner that came with this helmet.
+Lots of information about the M1 at:
+http://www.warrelics.eu/forum/us-m1-steel-helmet-forum/rough-guide-us-m-1-m-2-m-1c-shell-22931/
+ 
+and
+https://jmurrayinc1944.com/blogs/education/m1-helmet-lot-numbers
+ 
+and
+https://cdn.shopify.com/s/files/1/1065/6146/files/MC_H_Vol_70_No3_M1_Helmet_Lot_Nos.pdf?3737742651470471381
+
+
+
+
+
+
+
+
+
+
+v
+
+
+
+
+
+
+
+return to List of Helmets
+v</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20328688718" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20328684442" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20132551750" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20328688718">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20328688718</link>
+		<dc:date>2019-08-07T18:34:09+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>merci</description>
+		<content:encoded><![CDATA[
+			merci
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20328684442">
+		<title>Commentaire de marquis</title>
+				<link>https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20328684442</link>
+		<dc:date>2019-08-07T18:18:01+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>marquis</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Il est superbe  ;) </description>
+		<content:encoded><![CDATA[
+			Il est superbe  ;) 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20132551750">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3306350574_comment_1.html#c-20132551750</link>
+		<dc:date>2018-01-02T13:11:38+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>pas mal!!</description>
+		<content:encoded><![CDATA[
+			pas mal!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

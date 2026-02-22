@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Beret &quot;Gendarmerie / Rijkswacht&quot; - Commentaires</title>
+  <description>Belgian Beret &quot;Gendarmerie / Rijkswacht&quot;
+ 
+Made by COBEBA
+COmines BErets BAsques .
+in the year 1959
+ 
+https://gendarmerie-aero.skyrock.com/1342647738-BERET-STYLE-BERET-BASQUE-MODELE-1952.html
+ 
+
+
+ 
+Return to List of Berets
+ 
+
+ 
+
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294426502" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294358006" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294258594" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294426502">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294426502</link>
+		<dc:date>2019-04-15T08:52:05+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>joli!!!!! j ai toujours celui de mon père:-)</description>
+		<content:encoded><![CDATA[
+			joli!!!!! j ai toujours celui de mon père:-)
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294358006">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294358006</link>
+		<dc:date>2019-04-14T22:39:05+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>merci, J&#039;ai ajusté mon histoire</description>
+		<content:encoded><![CDATA[
+			merci, J&#039;ai ajusté mon histoire
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294258594">
+		<title>Commentaire de legio-patria-nostra1863</title>
+				<link>https://helmliefhebber.skyrock.com/3322214710_comment_1.html#c-20294258594</link>
+		<dc:date>2019-04-14T18:11:40+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>legio-patria-nostra1863</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>je dirai école de gendarmerie ??</description>
+		<content:encoded><![CDATA[
+			je dirai école de gendarmerie ??
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

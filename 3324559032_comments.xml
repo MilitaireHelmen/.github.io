@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Beret &quot;3e Régiment de Lanciers / 3de Regiment Lansiers&quot; - Commentaires</title>
+  <description>Belgian Beret &quot;3e Régiment de Lanciers / 3de Regiment Lansiers&quot;
+a cavalry regiment 
+
+ https://fr.wikipedia.org/wiki/3e_r%C3%A9giment_de_lanciers_(Belgique)
+ 
+Motto: &quot;COMME A ORSMAEL JE TIENS&quot;
+&quot;Like at Orsmael I hang on&quot;
+ 
+Beret made by COFABEBA in 1964
+ 
+
+
+
+Return to List of Berets
+ 
+Links:
+ 
+BRASSCHAAT &#8211; KWARTIER WEST
+ 
+http://www.abl1914.be/garnizoen/3lans.htm
+ 
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20450781040" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20450754836" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20321290190" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20321224680" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20450781040">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20450781040</link>
+		<dc:date>2020-07-10T08:58:44+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>intéressant
+en quelle année était ton frère avec les 3e lanciers?
+quels chars?</description>
+		<content:encoded><![CDATA[
+			intéressant<br />
+en quelle année était ton frère avec les 3e lanciers?<br />
+quels chars?
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20450754836">
+		<title>Commentaire de fafage</title>
+				<link>https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20450754836</link>
+		<dc:date>2020-07-10T06:38:28+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>fafage</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Le régiment de mon frère . &quot;Comme à Orsmael, je tiens...&quot;</description>
+		<content:encoded><![CDATA[
+			Le régiment de mon frère . &quot;Comme à Orsmael, je tiens...&quot;
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20321290190">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20321290190</link>
+		<dc:date>2019-07-13T15:42:56+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced, aussi un bon weekend, a bientot, Bertie</description>
+		<content:encoded><![CDATA[
+			Merci Ced, aussi un bon weekend, a bientot, Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20321224680">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3324559032_comment_1.html#c-20321224680</link>
+		<dc:date>2019-07-13T11:01:58+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>ahhh,il est beau celui la Bertie:-)!!! passe un bon w-e!!  a bientot! ced</description>
+		<content:encoded><![CDATA[
+			ahhh,il est beau celui la Bertie:-)!!! passe un bon w-e!!  a bientot! ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

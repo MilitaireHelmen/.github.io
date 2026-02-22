@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> South Africa MKII helmet 1 (part 1) - Commentaires</title>
+  <description>South Africa MKII
+ 
+This is my latest addition to my collection. It is a South African made MKII.
+Several details on this helmet show it is a South African made MKII.
+The method used to rivet the chin strap lugs to the helmet.
+The three holes drilled in the back of the helmet.
+There is no text stamped in the metal.
+
+
+My wish for a South African MKII in its Original condition came true. 
+
+The liner is an original made by Jager-Rand in 1942
+More pictures in South Africa MKII helmet 1 part 2
+
+The picture above and below show the difference between the English made and South African made helmet.
+The South African helmet is more round then the English made helmet.
+Size:
+Measured at the under site, over the rivets is 29,5cm
+From front to back is 30cm
+The outskirts:
+Over the rivets is 4,5cm
+at the front and the back is 3cm
+ 
+The English helmet:
+Measured at the under site, over the rivets is 29cm
+From front to back is 31cm
+The outskirts:
+Over the rivets is 4cm
+at the front and the back is 3,6cm
+
+ 
+
+ 
+I found an interesting web-side telling more about this helmet: http://thebrodiehelmet.weebly.com/mkii---south-africa.html
+ 
+ 
+Link
+https://www.facebook.com/watch/?v=269019667940149</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3317416498_comment_1.html#c-20233219846" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3317416498_comment_1.html#c-20233219846">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3317416498_comment_1.html#c-20233219846</link>
+		<dc:date>2018-10-15T21:28:46+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bien jus comme on les aime:-)</description>
+		<content:encoded><![CDATA[
+			bien jus comme on les aime:-)
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

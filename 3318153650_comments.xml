@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> French Helmet Sous Casque radio char M65 Galland - Commentaires</title>
+  <description>French Helmet Sous Casque radio char M65 Galland
+ 
+This is a French Helmet &quot;Sous Casque radio char M65&quot;
+Sous Casque means under helmet or liner. and could be used as a liner for the previous presented Model 51 TTA or the Model 56 TAP.
+Radio Char means tank radio, this helmet was designed so it could be used together with a tank communication system.
+This helmet is made by Galland in 1966.
+The R stamped in the mitlle tells us it is made of Rilsan.
+The interior of this helmet is made just like the US M1 liner.
+For lots of additional information visit:
+http://www.world-war-helmets.com/fiche?q=Casque-Francais-Tankiste-Mle-65
+ 
+
+
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20242195460" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20242155246" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20241851734" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20242195460">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20242195460</link>
+		<dc:date>2018-11-12T22:24:16+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Il y a un casque de chariste belge année 50 a vendre sur ebay&#128077;</description>
+		<content:encoded><![CDATA[
+			Il y a un casque de chariste belge année 50 a vendre sur ebay&#128077;
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20242155246">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20242155246</link>
+		<dc:date>2018-11-12T20:51:10+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci</description>
+		<content:encoded><![CDATA[
+			Merci
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20241851734">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3318153650_comment_1.html#c-20241851734</link>
+		<dc:date>2018-11-11T21:49:31+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>superbe!</description>
+		<content:encoded><![CDATA[
+			superbe!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

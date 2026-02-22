@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Pioniere - Commentaires</title>
+  <description>Germany beret Pioniere
+  
+Die pioniere are a German army unit like the British engineer units, they can bild roads, bridges and many more. 
+ 
+ Beret made by: CAP Lunzenauer Mützen GmbH
+Q/B21H/P0191/P4629
+Year: 1994
+Size: 60
+Nato Stock Number: 8405-12-151-4528
+ 
+I found some information about the company at:
+https://www.lunzenau.de/wirtschaft/rueckbaumassnahmen/muetzenfabrik/
+and
+https://www.lunzenau.de/fileadmin/lunzenau/dateien/Lunzenauer_Nachrichten/2009/Heimatblatt_2009.pdf
+ 
+ Lunzenau is a city in Germany
+ 
+A short history about the CAP Lunzenauer Mützen GmbH:
+In 1918, the cap factory was built by the brothers Bruno and Arthur Kern. In the following years, the company developed into a leading manufacturer of headgear. In 1939, 150 people worked in the factory. After 1945, the factory produced mainly for the Russian army. From 1949, the cap production could be resumed for the population. From 1959 the company existed as a limited partnership with state participation. In 1972, the company was nationalized. During this time approximately 116 workers were employed. After the fall of the plant continued to produce until 1995, since then, the building was empty and abandoned to decay.
+ 
+Some information about NATO Stock Number
+I have learned something about NSN, some more information: NATO Supply Classification Groups
+8405 = Outerwear, Men&#039;s
+12 =  Germany
+
+
+ 
+ 
+List of German Berets
+
+
+see also: 
+
+
+
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

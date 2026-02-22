@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> List of Berets - Commentaires</title>
+  <description> 
+On of my passions are helmets but I got also interested in military berets. 
+My special interest is in berets from The Netherlands and Belgium.
+Little by little I&#039;m building my collection. What I like about Dutch berets is that the emblems used are standardized in size and shape.
+I think The Netherlands started using berets after World War 2, about the same time they started using British style uniforms.
+I could be wrong, so correct me if that&#039;s the case.
+Do not trow away a beret but contact me or send it to me.
+Besides information about the beret manufacturer I like to look for information about the units using the emblem on the beret.
+Most information I find by using Google, so it could be wrong, always use multiple sources to find actual information. 
+I enjoy doing this and I include many links to related websites in my articles. Some of the links will get you to websites or blogs of fellow military collectors.
+Tags: Nederlandse Baret emblemen, Belgische ABL baret /  muts kentekens, emblèmes de béret, insigne
+          Baretten in gebruik bij het Nederlandse Leger / Baretten in gebruik bij Belgisch leger.
+ 
+
+see: tenuevoorschriften krijgsmacht 
+Koninklijke Marine Uniformen
+Landmacht Uniformen
+Luchtmacht Uniformen
+ 
+Some information about NATO Stock Number
+I have learned something about NSN, some more information: NATO Supply Classification Groups 
+
+
+ 
+List of berets:
+United Nations Belgium
+United Nations Canada
+United Nations New Zealand
+United Nations Pakistan
+United Nations UNIFIL
+United Nations The Netherlands
+USA Multinational Force &amp; Observers
+OSCE
+ 
+Germany/Netherlands 1 GE/NL Corps
+Brigade Franco - Allemande
+ 
+
+ 
+ 
+ 
+
+The Netherlands
+        The Netherlands berets
+ 
+ 
+Belgium
+        Belgian Berets listed
+
+
+France
+         2e régiment étranger de parachutistes
+         Ecole Militair Interarmes 
+         Chasseurs Alpins
+ 
+
+Germany
+         German Berets
+
+ 
+
+Italy
+         Itally Bersaglieri
+ 
+
+Spain
+         Spain Army
+ 
+
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3319162048_comment_1.html#c-20524663292" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3319162048_comment_1.html#c-20524663292">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3319162048_comment_1.html#c-20524663292</link>
+		<dc:date>2021-03-18T16:53:18+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Why is this article still automaticly changed in to Offline?</description>
+		<content:encoded><![CDATA[
+			Why is this article still automaticly changed in to Offline?
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

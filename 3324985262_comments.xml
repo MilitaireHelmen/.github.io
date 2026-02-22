@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Baretembleem 15 Regiment Limburgse Jagers - Commentaires</title>
+  <description>
+https://www.limburgsejagers.nl/content/
+
+By far the most well-known ready part of the Regiment Limburgse Jagers was founded in 1957, the 42nd Panzerinfanterie Battalion (42 PainfBat), which was nicknamed 42nd Battalion Limburgse Jagers (42 BLJ), where many professionals, former shortage (KVV / TS / BBT) and conscripted personnel has spent his service.
+42 PainfBat was stationed from 1963 to 2006 at the Seedorf camp site (Germany). Upon departure of the Battalion back to the Netherlands, a Fahnenband from the Federal Republic of Germany was attached to the Bataljonsflag. The current modern 42 PainfBat is an operational unit that is part of 13 Light Brigade. The unit has taken over the old traditions of the Regiment Infanterie Limburgse Jagers and is now stationed in the Gen. Maj. De Ruyter van Steveninck barracks in Oirschot. </description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3324985262_comment_1.html#c-20427448544" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3324985262_comment_1.html#c-20427442948" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3324985262_comment_1.html#c-20427448544">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3324985262_comment_1.html#c-20427448544</link>
+		<dc:date>2020-05-12T17:16:58+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci</description>
+		<content:encoded><![CDATA[
+			Merci
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3324985262_comment_1.html#c-20427442948">
+		<title>Commentaire de lor141257</title>
+				<link>https://helmliefhebber.skyrock.com/3324985262_comment_1.html#c-20427442948</link>
+		<dc:date>2020-05-12T17:05:44+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>lor141257</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>joli insigne</description>
+		<content:encoded><![CDATA[
+			joli insigne
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

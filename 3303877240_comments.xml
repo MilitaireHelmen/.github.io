@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> British MKII F&amp;L 1941 - Commentaires</title>
+  <description>This is a British MKII made by the company F&amp;L in the year 1941.
+Based on the color I think this helmet has been re-used by The Netherland BB &quot;Bescherming Bevolking&quot; 
+F&amp;L = Fisher &amp; Ludlow LTD of Birmingham UK.
+Found on Wikipedia:
+Fisher and Ludlow was a British car body manufacturing company based in Castle Bromwich, Birmingham.
+It was acquired by the British Motor Corporation (BMC) in 1953. After the merger of BMC and Pressed Steel Company (PSC) in 1966, and the formation of the British Leyland Motor Corporation (BLMC) in 1968, the Fisher &amp; Ludlow business was merged with the PSC business to form Pressed Steel Fisher under BLMC.
+ 
+Some history on this company can be found on: https://www.gracesguide.co.uk/Fisher_and_Ludlow
+
+v
+v
+v
+v
+ Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

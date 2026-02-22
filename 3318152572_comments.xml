@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> French Helmet &quot;Casque Troupes Toutes Armes Modèle 51 OTAN&quot; Japy 1953 - Commentaires</title>
+  <description>French Helmet &quot;Casque Troupes Toutes Armes Modèle 51 OTAN&quot; Japy 1953
+ 
+French Helmet &quot;Casque Troupes Toutes Armes Modèle 51 OTAN&quot; or &quot;TTA 51&quot;
+After world war 2 the French came up with their own US M1 clone.
+It looks a lot like the US M1 but the shape of the shell is different. The US M1 liner will not fit into the TTA 51.
+This TTA 51 is a type 2, it has swivel bails to hold the chin strap. The type 1 has fixed bails like the first US M1 helmets.
+My helmet is made in 1953 by Japy
+ For pictures of the liner that came with this helmet see: part 2
+ 
+
+ 
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

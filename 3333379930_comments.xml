@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Beret Field Accommodation Unit - Commentaires</title>
+  <description>Belgian Beret Field Accommodation Unit
+ 
+https://www.mil.be/nl/eenheden/field-accommodation-unit
+The Field Accommodation Unit (FAU) is located at Beauvechain airbase and has eighty personnel.
+The unit is responsible for the infrastructure of the detachments during operations. This includes the construction and maintenance of the accommodation (heated and air-conditioned tents and containers), offices, kitchens, sanitary facilities, power supplies, water purification, and so on.
+The unit also provides specialized equipment to the Air Component, such as aircraft refueling facilities or runway lighting systems. She also helps the Medical Component set up her facilities.
+ 
+The FAU&#039;s motto is: Muniendum saepe, semper auxiliandum (Often building, always giving support).
+
+ 
+
+ This beret is a french model marked &quot;Plein Ciel&quot;
+I have not found any information on the manufacturer, these berets can be bougth online like here:
+https://amerikaantje.be/fr/produit/beret-bw-commando/  and
+ https://www.asmc.com/german-bw-commando-beret-plein-ciel-black and
+https://www.militarysurplus.eu/product-eng-4388-GERMAN-Black-PLEIN-CIEL-COMMANDO-BERET.html
+  
+ 
+Return to List of Berets
+ 
+picture found at http://www.kamp-vogelsang.be/interactief/uw_fotos_2017/od17_11gn_01/
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

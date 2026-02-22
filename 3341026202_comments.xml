@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian and Netherlands UN helmet compare - Commentaires</title>
+  <description>Belgian M51 Army helmet UN (2) compare
+ 
+These pictures show my Belgium M51 helmet UN (2) and my The Netherlands M53 helmet 1979 UN #2
+ 
+You can see the difference in the blue color used.
+ 
+Further there are no differences. The Belgian helmet dus not have any heat stamp in the rim so I do not know the manufacturer but I would not be surprised if it was Linnemann-Schnetzer just like the Netherlands helmet.
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3341026202_comment_1.html#c-20529015126" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3341026202_comment_1.html#c-20528881724" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3341026202_comment_1.html#c-20529015126">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3341026202_comment_1.html#c-20529015126</link>
+		<dc:date>2021-04-03T19:53:15+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced, a toi aussie un bon week-end de Pâques</description>
+		<content:encoded><![CDATA[
+			Merci Ced, a toi aussie un bon week-end de Pâques
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3341026202_comment_1.html#c-20528881724">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3341026202_comment_1.html#c-20528881724</link>
+		<dc:date>2021-04-03T11:32:01+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bon w-e de paques Bertie!</description>
+		<content:encoded><![CDATA[
+			bon w-e de paques Bertie!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

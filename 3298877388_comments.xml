@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Dutch M34 Helmet Restoration part 2 - Commentaires</title>
+  <description>After he paint was removed the sanding started to remove the rust and to get the shell smooth.
+I bought a reproduction helmet plate from 
+ In the book &quot;The Dutch Steel Helmet&quot; by K. de Joode I found that the helmet plate was designed by Chris van der Hoef, a dutch artist/designer. 
+
+ 
+ 
+an article about this emblem see: https://www.dropbox.com/s/94l8vxgojogao3j/De%20helm%20met%20de%20cent.pdf?dl=0
+ 
+
+It was not easy to get the plate soldered to the helmet but with some help to job got done.
+
+ Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

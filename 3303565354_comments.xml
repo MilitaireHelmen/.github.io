@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> French Helmet &quot;Casque Toutes Armes Modèle 78 serie 2&quot; - Commentaires</title>
+  <description>French Helmet &quot;Casque Toutes Armes Modèle 78 F1 series 2&quot;
+The helmet is made by Dunois located in 39190 Cousance France in the year 1986.
+We can see this helmet is a series 2 by the way the liner is installed into the shell.
+There are 6 rivets instead of 6 screws to connect the liner to the shell.
+Also there are 3 swivel bales to hold the chin straps insteas of 3 fixed bales.
+My next article will show this helmet with camouflage helmet cover:
+Casque Toutes Armes Modele 78 series 2 Camouflage.
+ 
+Compare with:
+Casque Toutes Armes Modele 78 F1 serie 1
+Casque Toutes Armes Modele 78 F1 serie 3
+ 
+
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3303565354_comment_1.html#c-20215238512" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3303565354_comment_1.html#c-20215155428" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3303565354_comment_1.html#c-20215238512">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3303565354_comment_1.html#c-20215238512</link>
+		<dc:date>2018-08-23T13:51:30+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci</description>
+		<content:encoded><![CDATA[
+			Merci
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3303565354_comment_1.html#c-20215155428">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3303565354_comment_1.html#c-20215155428</link>
+		<dc:date>2018-08-23T09:12:11+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>sacré collection!!</description>
+		<content:encoded><![CDATA[
+			sacré collection!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

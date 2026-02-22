@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Beret The Netherlands Intendance - Commentaires</title>
+  <description>Beret The Netherlands Intendance
+ 
+Made by K.M.A. in 1987
+ 
+The Intendance were the troops taking care of all logistics wand more within the Netherlands army.
+ 
+I found a video on youtube showing what the intendance did[ 
+ 
+The name intendance is no longer in use it became &quot;Bevoorrading en Transport&quot; Supplies and Transport.
+ 
+
+ Return to List of Berets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3318685526_comment_1.html#c-20247546020" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3318685526_comment_1.html#c-20247028464" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3318685526_comment_1.html#c-20247546020">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3318685526_comment_1.html#c-20247546020</link>
+		<dc:date>2018-11-29T21:59:16+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>merci, 
+Je pense que les bérets sont beaux aussi, ils occupent beaucoup moins d&#039;espace que les casques</description>
+		<content:encoded><![CDATA[
+			merci, <br />
+Je pense que les bérets sont beaux aussi, ils occupent beaucoup moins d&#039;espace que les casques
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3318685526_comment_1.html#c-20247028464">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3318685526_comment_1.html#c-20247028464</link>
+		<dc:date>2018-11-28T08:45:48+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>super!! un de plus pour ta belle collection!!!</description>
+		<content:encoded><![CDATA[
+			super!! un de plus pour ta belle collection!!!
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

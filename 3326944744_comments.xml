@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret Fernmeldetruppe - Commentaires</title>
+  <description>Germany beret Fernmeldetruppe
+ 
+The Fernmeldetruppe is a branch of service in the army and in the armed forces base of the Bundeswehr. In the army, the telecommunications team is one of the Einsatz- und Führungsunterstützungstruppen.
+The Fernmeldetruppe in the army is responsible for the operation of the communication and information network of the army.
+ https://de.wikipedia.org/wiki/Fernmeldetruppe_(Bundeswehr)
+ 
+
+
+
+List of German Berets
+ 
+ https://www.youtube.com/watch?v=z1J6oAmynSM
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3326944744_comment_1.html#c-20347816700" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3326944744_comment_1.html#c-20347760870" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3326944744_comment_1.html#c-20347816700">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3326944744_comment_1.html#c-20347816700</link>
+		<dc:date>2019-10-14T09:02:22+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>aussi une bonne semaine</description>
+		<content:encoded><![CDATA[
+			aussi une bonne semaine
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3326944744_comment_1.html#c-20347760870">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3326944744_comment_1.html#c-20347760870</link>
+		<dc:date>2019-10-13T21:58:44+02:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bonne semaine Bertie! :-) ced</description>
+		<content:encoded><![CDATA[
+			bonne semaine Bertie! :-) ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

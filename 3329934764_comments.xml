@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Germany beret &quot;KSK der Marine&quot; - Commentaires</title>
+  <description>Germany beret &quot;KSK der Marine&quot;
+ 
+KSK = Kommando Spezialkräfte
+https://en.wikipedia.org/wiki/Kommando_Spezialkr%C3%A4fte_Marine:
+Naval Special Forces Command, also called the Kampfschwimmer (&quot;Combat Swimmers&quot;, abbreviated &quot;KSM&quot;) or Verwendungsgruppe 3402 (Deployment Group 3402) are an elite unit of the Germany Navy, specializing in commando and amphibious warfare operations. They are the only special-purpose force of the German Navy. The Kampfschwimmer were set up when Germany joined NATO in 1955. 
+ 
+
+
+
+text in the beret
+ BIMI-Caps
+LHBw 464221
+Grösse: 57 2010
+ASD 01070A080
+8405-12-196-7536
+Barettsrumpen:
+100% Wolle
+Futter&quot;
+100% Baumwolle
+ 
+BIMI-Caps www.bimi-caps.de
+Adres: Clausewitzstraße 47A, 42389 Wuppertal, Duitsland
+Telefoon: +49 202 9469056
+
+
+List of German Berets
+
+Return to List of Berets
+ 
+https://www.facebook.com/KommandoSpezialkraefteMarine/
+ 
+
+ 
+</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

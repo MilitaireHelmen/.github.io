@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Paratrooper helmet 1972 - Commentaires</title>
+  <description>Belgian Paratrooper helmet 1972
+ 
+ 
+This helmet is simular to the German Model 1A1 LL Luftlandetruppenstahlhelm
+ The Belgians designated this helmet as the Model 71.
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+Made by SW = Schubert Werke Braunsweich
+Year 1972
+Size 66
+ 
+ 
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511421496" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511417338" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511212136" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511200954" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511421496">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511421496</link>
+		<dc:date>2021-01-30T09:32:30+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bon weekend Ced, le temps est si mauvais, et nous n&#039;avons nulle part où aller, afin que nous puissions être occupés avec notre collection,  Bertie</description>
+		<content:encoded><![CDATA[
+			bon weekend Ced, le temps est si mauvais, et nous n&#039;avons nulle part où aller, afin que nous puissions être occupés avec notre collection,  Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511417338">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511417338</link>
+		<dc:date>2021-01-30T09:12:27+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>bon w-e Bertie:-) ced</description>
+		<content:encoded><![CDATA[
+			bon w-e Bertie:-) ced
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511212136">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511212136</link>
+		<dc:date>2021-01-29T11:54:33+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci</description>
+		<content:encoded><![CDATA[
+			Merci
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511200954">
+		<title>Commentaire de iwojima55</title>
+				<link>https://helmliefhebber.skyrock.com/3339203436_comment_1.html#c-20511200954</link>
+		<dc:date>2021-01-29T11:06:17+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>iwojima55</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>cool ce sous casque para </description>
+		<content:encoded><![CDATA[
+			cool ce sous casque para 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

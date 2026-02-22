@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Belgian Navy Helmet Model 51 Liner - Commentaires</title>
+  <description>Belgian Navy Helmet Model 51 Liner
+ 
+ Normally a Navy helmet is dark blue but some one sprayed this one green.
+I do not know if this was done by an official organization or by by a someone who wanted to change it into an army helmet.
+This liner is from 1960.
+
+In the picture above you cane see the dark blue below the green.
+
+
+1960 
+ ZM &#968; FN  = Zeemacht / Force Naval = Navy
+ 
+20 / 54 lot number
+ 
+ 
+ 
+Return to List of Helmets
+ 
+ 
+Links:
+http://zmfn.be/</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577724876" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577710566" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577702556" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577700880" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577633262" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577618288" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577512182" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577724876">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577724876</link>
+		<dc:date>2021-11-07T10:49:42+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Rocourt Arsenal is AsMeca (5th echelon - heavy equipment, wheels and tracks)</description>
+		<content:encoded><![CDATA[
+			Rocourt Arsenal is AsMeca (5th echelon - heavy equipment, wheels and tracks)
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577710566">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577710566</link>
+		<dc:date>2021-11-07T09:59:55+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Roccourt?</description>
+		<content:encoded><![CDATA[
+			Roccourt?
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577702556">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577702556</link>
+		<dc:date>2021-11-07T09:19:22+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Two places : Bressoux or Ieper.</description>
+		<content:encoded><![CDATA[
+			Two places : Bressoux or Ieper.
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577700880">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577700880</link>
+		<dc:date>2021-11-07T09:10:17+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hello Thierry, do you know where the arsenal was?
+fine weekend, 
+Bertie</description>
+		<content:encoded><![CDATA[
+			Hello Thierry, do you know where the arsenal was?<br />
+fine weekend, <br />
+Bertie
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577633262">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577633262</link>
+		<dc:date>2021-11-06T20:37:55+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hello Bertie ! Once the arsenal refurbished the liners, they didn&#039;t care which color had to be used ! Thierry </description>
+		<content:encoded><![CDATA[
+			Hello Bertie ! Once the arsenal refurbished the liners, they didn&#039;t care which color had to be used ! Thierry 
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577618288">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577618288</link>
+		<dc:date>2021-11-06T19:09:43+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Thank you Thierry, for this information, I was sure this was done by someone who wanted to change it into an US army helmet.  have a nice weekend Bertie.</description>
+		<content:encoded><![CDATA[
+			Thank you Thierry, for this information, I was sure this was done by someone who wanted to change it into an US army helmet.  have a nice weekend Bertie.
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577512182">
+		<title>Commentaire de CasquesCollection</title>
+				<link>https://helmliefhebber.skyrock.com/3340853652_comment_1.html#c-20577512182</link>
+		<dc:date>2021-11-06T09:38:42+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>CasquesCollection</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Hello Bertie ! This helmet was refurbished/ re painted in arsenal.... and then sent back to Army (Landmacht - Force Terrestre) unit. You can find some Air Force (Luchtmacht - Force Aérienne) liners also re painted in kaki. Have a good day ! Thierry </description>
+		<content:encoded><![CDATA[
+			Hello Bertie ! This helmet was refurbished/ re painted in arsenal.... and then sent back to Army (Landmacht - Force Terrestre) unit. You can find some Air Force (Luchtmacht - Force Aérienne) liners also re painted in kaki. Have a good day ! Thierry 
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>

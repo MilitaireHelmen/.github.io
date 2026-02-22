@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> The Netherlands M53 helmet 1955 Police (part 3) - Commentaires</title>
+  <description>The Netherlands M53 helmet 1955 Police (part 3)
+Continued frpm Part 2
+ 
+Pictures with details:
+ 
+First picture shows the inscriptions within the helmet shell: VB555B3
+VB = Verblifa, manufacturer of the shell
+55 =  1955 year the shell was made.
+ 
+https://nl.wikipedia.org/wiki/Verblifa
+https://nl.wikipedia.org/wiki/Thomassen_%26_Drijver-Verblifa
+ 
+
+ 
+The liner shows severel stamps.
+ 
+SW 65  6
+SW = Schuberth Werke = the manufacturer of the Liner
+65 is the year of production 1965
+6 = June
+The N is the material used to make the liner.
+
+D.v.D = Departement van Defensie
+D.K.G. = Dienst Kwartiermeester Generaal 
+see https://nl.wikipedia.org/wiki/Materieellogistiek_Commando
+
+
+ 
+I found a picture showing Po;ice members wearing the M53 helmet:
+picture from:
+https://www.politieacademie.nl/kennisenonderzoek/kennis/mediatheek/PDF/87493.PDF
+
+ 
+ 
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+      </rdf:Seq>
+  </items>
+</channel>
+    </rdf:RDF>

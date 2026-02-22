@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="ISO-8859-15" ?>
+<rdf:RDF
+  xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+  xmlns:admin="http://webns.net/mvcb/"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns="http://purl.org/rss/1.0/">
+
+<channel rdf:about="https://helmliefhebber.skyrock.com/">
+  <title> Poland Wz2000 Helmet - Commentaires</title>
+  <description>These are pictures of my Polish Wz2000 helmet.
+ 
+The wz helmet. 2000 is a combat helmet made of composite materials used by the Polish army. It is gradually being withdrawn from service in favor of the wz.2005.
+ 
+The wz helmet. 2000 is inspired by the German Schubert helmet. Its hull painted green, is of a characteristic shape. The headdress is composed of a profiled strapping and a &quot;hammock&quot; (similar to that of the Helmet wz.67). The sweat band made of black leather is attached with Velcro fasteners. Its ballistic resistance is comparable to other helmets of the same type (&gt; 610 m / s). Its main flaw is limited compatibility with night vision binoculars.
+ 
+for a complete story about the Wz 2000 see:
+ https://www.world-war-helmets.com/fiche/Casque-Polonais-Wz-2000
+ 
+
+
+ 
+
+nacisn&#261;&#263; = push
+ 
+ continued at Poland Wz2000 Helmet part 2
+ 
+Return to List of Helmets</description>
+  <link>https://helmliefhebber.skyrock.com/</link>
+  <dc:language>fr</dc:language>
+  <dc:creator>Helmliefhebber</dc:creator>
+  <dc:rights></dc:rights>
+  <dc:date>2023-07-09T13:22:17+02:00</dc:date>
+  <admin:generatorAgent rdf:resource="https://www.skyrock.com/" />
+
+  <sy:updatePeriod>daily</sy:updatePeriod>
+  <sy:updateFrequency>1</sy:updateFrequency>
+  <sy:updateBase>2023-07-09T13:22:17+02:00</sy:updateBase>
+
+  <items>
+  <rdf:Seq>
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3338147268_comment_1.html#c-20501659606" />
+    	<rdf:li rdf:resource="https://helmliefhebber.skyrock.com/3338147268_comment_1.html#c-20501525102" />
+      </rdf:Seq>
+  </items>
+</channel>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3338147268_comment_1.html#c-20501659606">
+		<title>Commentaire de Helmliefhebber</title>
+				<link>https://helmliefhebber.skyrock.com/3338147268_comment_1.html#c-20501659606</link>
+		<dc:date>2020-12-26T21:43:05+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>Helmliefhebber</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>Merci Ced,  et pour toi et votre famille aussi joyeux noel</description>
+		<content:encoded><![CDATA[
+			Merci Ced,  et pour toi et votre famille aussi joyeux noel
+		]]></content:encoded>
+	    </item>
+    	    <item rdf:about="https://helmliefhebber.skyrock.com/3338147268_comment_1.html#c-20501525102">
+		<title>Commentaire de cedvdh</title>
+				<link>https://helmliefhebber.skyrock.com/3338147268_comment_1.html#c-20501525102</link>
+		<dc:date>2020-12-26T11:29:34+01:00</dc:date>
+		<dc:language>en</dc:language>
+		<dc:creator>cedvdh</dc:creator>
+		<dc:subject>Skyrock Blog</dc:subject>
+		<description>magnifique! joyeux noel Bertie!  ced</description>
+		<content:encoded><![CDATA[
+			magnifique! joyeux noel Bertie!  ced
+		]]></content:encoded>
+	    </item>
+    </rdf:RDF>
