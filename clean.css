@@ -1,0 +1,82 @@
+/* 1. Verberg de Skyrock-topbalk, zoekbalk, inlogknoppen en reclame */
+#header,
+#nav_top,
+#pub_up,
+#barrenoire_logo_menu,
+#fb-root {
+    display: none !important;
+}
+
+/* 2. Verberg de oude Franse Skyrock-zijbalk en niet-werkende actieknoppen */
+#barleft,
+.sidebar,
+.bloc_pub,
+.commentaires,
+.comment_form,
+.bottom_article,
+#footer,
+.footer_skyrock {
+    display: none !important;
+}
+
+/* 3. Maak de achtergrond rustig en verwijder de oude Skyrock-achtergrondafbeelding */
+body#blog {
+    background-image: none !important;
+    background-color: #f4f5f0 !important;
+    color: #222222 !important;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* 4. Centreer de hoofdinhoud over de volledige breedte (zonder smalle kolom) */
+#global,
+#wrapper.container,
+#content,
+.content_slim #content {
+    width: 95% !important;
+    max-width: 960px !important;
+    margin: 20px auto !important;
+    padding: 25px !important;
+    float: none !important;
+    background-color: #ffffff !important;
+    border-radius: 8px !important;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
+    box-sizing: border-box !important;
+}
+
+/* 5. Zorg dat alle helm-foto's netjes schalen op mobiel en desktop */
+.article_item img,
+#content img {
+    max-width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 15px auto !important;
+    border-radius: 4px !important;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.12) !important;
+}
+
+/* 6. Maak de koppen en links in je helmenlijst overzichtelijk */
+h1, h2, h3 {
+    color: #1e3523 !important; /* Donker legergroen */
+    margin-top: 1.2em !important;
+}
+
+a {
+    color: #2b4c32 !important;
+    text-decoration: none !important;
+    font-weight: 500;
+}
+
+a:hover {
+    text-decoration: underline !important;
+}
+
+/* 7. Maak de paginanummering onderaan netjes */
+.pagination {
+    text-align: center !important;
+    padding: 20px 0 !important;
+    font-size: 16px !important;
+}
