@@ -343,3 +343,9 @@ a[href*="index.htm"] {
     #footer, .footer, #skyrock_footer, .skyrock-footer {
         display: none !important;
     }
+    /* Verberg de laatste Skyrock-onderdelen onderaan (Archives-carrousel, paginering en Design by Skyrock) */
+    #archives, .archives, .bloc_archives, #blog_archives,
+    .pagination, #pagination, .pager, .nav_pages,
+    .blog_footer, #blog_footer, .habillage, .signaler, a[href*="abonne"], a[href*="abus"] {
+        display: none !important;
+    }
