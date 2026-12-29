@@ -260,7 +260,7 @@ body:not(:has(.bloc-description)) #barleft {
     }
 }
 /* =========================================================
-   9. LAATSTE OPRUIMING: HONNEURS, REACTIES, ARCHIVES & VOETTEKST WEG
+   9. LAATSTE OPRUIMING: ALLEEN OP VERVOLGPAGINA'S (NIET OP STARTPAGINA)
    ========================================================= */
 
 /* Verberg links op vervolgpagina's ook '17 HONNEURS' en het krulletje, behoud alleen de groene knop */
@@ -272,12 +272,23 @@ body:not(:has(.bloc-description)) #barleft h1::after {
     background: none !important;
 }
 
-/* Verberg de datumregel, deelknoppen (Amis / X Post) en het reactieblok onder het artikel */
-.article_footer, .article_bottom, .bloc_article_bottom, .post_footer,
-#article_maxified_container > div:not(.text-image-container),
-#blogcontent > div:not(.article_item):not(.bloc-description),
-#comments_container, #bloc_comment, .bloc-comment, .comments_list,
-#archives_container, .bloc_archives_home, .blog_archives,
-#footer_blog, .footer_blog, .skyrock_footer, .bottom_links {
+/* Verberg de extra Skyrock-blokken onder het artikel ALLEEN op vervolgpagina's */
+body:not(:has(.bloc-description)) .article_footer,
+body:not(:has(.bloc-description)) .article_bottom,
+body:not(:has(.bloc-description)) .bloc_article_bottom,
+body:not(:has(.bloc-description)) .post_footer,
+body:not(:has(.bloc-description)) #article_maxified_container > div:not(.text-image-container),
+body:not(:has(.bloc-description)) #blogcontent > div:not(.article_item):not(.bloc-description),
+body:not(:has(.bloc-description)) #comments_container,
+body:not(:has(.bloc-description)) #bloc_comment,
+body:not(:has(.bloc-description)) .bloc-comment,
+body:not(:has(.bloc-description)) .comments_list,
+body:not(:has(.bloc-description)) #archives_container,
+body:not(:has(.bloc-description)) .bloc_archives_home,
+body:not(:has(.bloc-description)) .blog_archives,
+body:not(:has(.bloc-description)) #footer_blog,
+body:not(:has(.bloc-description)) .footer_blog,
+body:not(:has(.bloc-description)) .skyrock_footer,
+body:not(:has(.bloc-description)) .bottom_links {
     display: none !important;
 }
