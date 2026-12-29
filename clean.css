@@ -200,3 +200,21 @@ a[href*="index.htm"] {
         font-size: 21px !important;
     }
 }
+/* Maak de naam Helmliefhebber linksboven helder wit */
+#barleft .blogpseudo a,
+#barleft h1 a {
+    color: #ffffff !important;
+    background-color: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+}
+
+/* Verwijder het laatste bruine Skyrock-krulletje onder de hoofdtitel */
+.bloc-description .description,
+.blogtitle::after,
+.bloc-description::before,
+.bloc-description::after {
+    background: none !important;
+    background-image: none !important;
+    content: none !important;
+}
