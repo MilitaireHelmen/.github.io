@@ -259,3 +259,25 @@ body:not(:has(.bloc-description)) #barleft {
         font-size: 21px !important;
     }
 }
+/* =========================================================
+   9. LAATSTE OPRUIMING: HONNEURS, REACTIES, ARCHIVES & VOETTEKST WEG
+   ========================================================= */
+
+/* Verberg links op vervolgpagina's ook '17 HONNEURS' en het krulletje, behoud alleen de groene knop */
+body:not(:has(.bloc-description)) #barleft > div:not(:has(a[href*="index.htm"])),
+body:not(:has(.bloc-description)) #barleft .sidebar-info-bloc,
+body:not(:has(.bloc-description)) #barleft::after,
+body:not(:has(.bloc-description)) #barleft h1::after {
+    display: none !important;
+    background: none !important;
+}
+
+/* Verberg de datumregel, deelknoppen (Amis / X Post) en het reactieblok onder het artikel */
+.article_footer, .article_bottom, .bloc_article_bottom, .post_footer,
+#article_maxified_container > div:not(.text-image-container),
+#blogcontent > div:not(.article_item):not(.bloc-description),
+#comments_container, #bloc_comment, .bloc-comment, .comments_list,
+#archives_container, .bloc_archives_home, .blog_archives,
+#footer_blog, .footer_blog, .skyrock_footer, .bottom_links {
+    display: none !important;
+}
