@@ -199,22 +199,17 @@ a[href*="index.htm"] {
     h1, h2.bloc_title, h2.bloc_title a {
         font-size: 21px !important;
     }
-}
-/* Maak de naam Helmliefhebber linksboven helder wit */
-#barleft .blogpseudo a,
-#barleft h1 a {
-    color: #ffffff !important;
-    background-color: transparent !important;
-    padding: 0 !important;
-    margin: 0 !important;
-}
+    /* 1. Maak Helmliefhebber linksboven helder wit */
+    body#blog #wrapper #barleft h1.blogpseudo a {
+        color: #ffffff !important;
+        background: none !important;
+    }
 
-/* Verwijder het laatste bruine Skyrock-krulletje onder de hoofdtitel */
-.bloc-description .description,
-.blogtitle::after,
-.bloc-description::before,
-.bloc-description::after {
-    background: none !important;
-    background-image: none !important;
-    content: none !important;
-}
+    /* 2. Verwijder het oude krul-ornament achter de titel */
+    body#blog #wrapper #blogcontent .bloc-description .post,
+    body#blog #wrapper #blogcontent .bloc-description h2.blogtitle {
+        background: none !important;
+        background-image: none !important;
+        padding-bottom: 10px !important;
+        margin-bottom: 16px !important;
+    }
