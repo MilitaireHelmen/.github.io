@@ -93,15 +93,15 @@ body#blog #wrapper #barleft h1.blogpseudo a {
     border-top: 1px solid #e5e7eb !important;
 }
 
-    .sidebar-info-bloc h3, .sidebar-info-bloc h3 a {
-        font-size: 14px !important;
-        text-transform: uppercase !important;
-        letter-spacing: 0.8px !important;
-        color: #4b5320 !important;
-        font-weight: 700 !important;
-        margin: 0 0 10px 0 !important;
-        text-decoration: none !important;
-    }
+.sidebar-info-bloc h3, .sidebar-info-bloc h3 a {
+    font-size: 14px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.8px !important;
+    color: #4b5320 !important;
+    font-weight: 700 !important;
+    margin: 0 0 10px 0 !important;
+    text-decoration: none !important;
+}
 
 /* 5. Hoofdinhoud: zowel oude (#blogcontent) als NIEUWE pagina's (#content) */
 #blogcontent {
@@ -180,12 +180,12 @@ a[href="./"]:not(.blogpseudo a) {
     transition: background-color 0.2s ease;
 }
 
-    #content > p:first-child a:hover,
-    a[href*="index.htm"]:hover,
-    .bt_retour:hover {
-        background-color: #363d16 !important;
-        color: #ffffff !important;
-    }
+#content > p:first-child a:hover,
+a[href*="index.htm"]:hover,
+.bt_retour:hover {
+    background-color: #363d16 !important;
+    color: #ffffff !important;
+}
 
 /* Links in artikelen en helmenlijst */
 .text-image-container a.link,
@@ -197,15 +197,15 @@ a[href="./"]:not(.blogpseudo a) {
     font-weight: 500 !important;
 }
 
-    .text-image-container a.link:hover,
-    .description a:hover,
-    #content a:hover {
-        color: #ffffff !important;
-        background-color: #4b5320 !important;
-        padding: 2px 6px !important;
-        border-radius: 4px !important;
-        border-bottom: none !important;
-    }
+.text-image-container a.link:hover,
+.description a:hover,
+#content a:hover {
+    color: #ffffff !important;
+    background-color: #4b5320 !important;
+    padding: 2px 6px !important;
+    border-radius: 4px !important;
+    border-bottom: none !important;
+}
 
 /* 6. Alle foto's haarscherp en passend binnen het kader */
 #content img,
@@ -242,3 +242,4 @@ a[href="./"]:not(.blogpseudo a) {
         font-size: 21px !important;
     }
 }
+
