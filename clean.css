@@ -332,3 +332,14 @@ a[href*="index.htm"] {
         margin-bottom: 18px !important;
         box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
     }
+    /* Verberg deelbalk (Amis / X Post), Kiffs en het volledige reactieblok */
+    .bloc_bottom, .share, .social_share, .kiffs,
+    #comments, .comments, #commentaires, .commentaires, #bloc_commentaires, .bloc-commentaires,
+    #comment_add, .comment_add, .warning, .alert {
+        display: none !important;
+    }
+
+    /* Verberg de enorme Skyrock voettekst helemaal onderaan */
+    #footer, .footer, #skyrock_footer, .skyrock-footer {
+        display: none !important;
+    }
