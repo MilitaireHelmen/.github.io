@@ -2,13 +2,19 @@
    MODERNE OPMAAK VOOR ZOWEL OUDE ALS NIEUWE PAGINA'S
    ========================================================= */
 
-/* 1. Verberg oude Skyrock-onderdelen */
+/* 1. Verberg alle oude Skyrock-onderdelen (boven, reacties, archief-carrousel en onderkant) */
 #header, #nav_top, #pub_up, #pub_up_fixed, .onchat,
 .mini-liste-actions, .liste-actions-centry, #more_actions_menu,
-#social, #fans, .commentaires, .bloc_comment, .comment_form,
-.js-comment-form, .article_footer .actions, .kiff_button,
-.partager, #footer, .footer_skyrock, #skyrock_footer, .signaler,
-div[id^="comment-"], .comments_bloc, .no_comment {
+#social, #fans, .commentaires, #commentaires, .bloc_comment, .bloc_commentaires, .bloc-commentaires,
+.comment_form, .js-comment-form, #comment_add, .comment_add,
+.article_footer .actions, .bloc_bottom, .share, .social_share, .kiffs, .kiff_button,
+.partager, #footer, .footer, .footer_skyrock, #skyrock_footer, .skyrock-footer,
+.signaler, div[id^="comment-"], #comments, .comments, .comments_bloc, .no_comment,
+.warning, .alert, .not_logged,
+#archives, .archives, .bloc_archives, #blog_archives,
+.pagination, #pagination, .pager, .nav_pages,
+.blog_footer, #blog_footer, .habillage, a[href*="abonne"], a[href*="abus"],
+a[href*="kiff"], a[href*="commenter"] {
     display: none !important;
 }
 
@@ -43,8 +49,10 @@ body#blog {
     align-items: flex-start !important;
 }
 
-/* 4. Zijbalk links (op pagina's die hem hebben) */
+/* 4. Zijbalk links: ALLEEN zichtbaar op de startpagina (waar .bloc-description is) */
+#barleft,
 #barleft.sidebar {
+    display: none !important;
     width: 280px !important;
     flex-shrink: 0 !important;
     float: none !important;
@@ -55,10 +63,17 @@ body#blog {
     border-top: 5px solid #4b5320 !important;
 }
 
-#barleft .blogpseudo a {
+body:has(.bloc-description) #barleft,
+body:has(.bloc-description) #barleft.sidebar {
+    display: block !important;
+}
+
+#barleft .blogpseudo a,
+body#blog #wrapper #barleft h1.blogpseudo a {
     font-size: 24px !important;
     font-weight: 700 !important;
     color: #2c3518 !important;
+    background: none !important;
     text-decoration: none !important;
     display: block !important;
     margin-bottom: 12px !important;
@@ -97,6 +112,15 @@ body#blog {
     margin: 0 !important;
 }
 
+/* Op vervolgpagina's mooi gecentreerd en breed bovenaan */
+#wrapper:not(:has(.bloc-description)) #blogcontent,
+body:not(:has(.bloc-description)) #blogcontent {
+    width: 100% !important;
+    max-width: 960px !important;
+    margin: 0 auto !important;
+    float: none !important;
+}
+
 #content,
 .bloc-description,
 .bloc.article_item {
@@ -111,7 +135,7 @@ body#blog {
     border-top: 5px solid #4b5320 !important;
 }
 
-/* Koppen (inclusief h1 op je nieuwe pagina's) */
+/* Koppen (zonder oude Skyrock-krulletjes) */
 h1, .blogtitle, h2.bloc_title, h2.bloc_title a {
     font-size: 26px !important;
     font-weight: 700 !important;
@@ -122,25 +146,43 @@ h1, .blogtitle, h2.bloc_title, h2.bloc_title a {
     margin-bottom: 14px !important;
     border-bottom: 2px solid #eef0eb !important;
     padding-bottom: 10px !important;
+    background: none !important;
+    background-image: none !important;
 }
 
-/* Terug-knop bovenaan artikelpagina's */
+.bloc_title::after, .bloc_title::before,
+.post, .post::before, .post::after,
+.article_item .post, .frontadmin-blog-article-wrapper {
+    background: none !important;
+    background-image: none !important;
+    content: none !important;
+}
+
+/* Groene terug-knop bovenaan artikelpagina's */
 #content > p:first-child a,
-a[href*="index.htm"] {
+#blogcontent > a,
+#blogcontent > p:first-child a,
+.back_to_blog,
+.bt_retour,
+a[href="index.htm"]:not(.blogpseudo a),
+a[href="index.html"]:not(.blogpseudo a),
+a[href="./"]:not(.blogpseudo a) {
     display: inline-block !important;
     background-color: #4b5320 !important;
     color: #ffffff !important;
-    padding: 9px 18px !important;
+    padding: 10px 18px !important;
     border-radius: 8px !important;
     text-decoration: none !important;
     font-weight: 600 !important;
-    margin-bottom: 12px !important;
+    margin-bottom: 18px !important;
     border-bottom: none !important;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
     transition: background-color 0.2s ease;
 }
 
     #content > p:first-child a:hover,
-    a[href*="index.htm"]:hover {
+    a[href*="index.htm"]:hover,
+    .bt_retour:hover {
         background-color: #363d16 !important;
         color: #ffffff !important;
     }
@@ -179,7 +221,7 @@ a[href*="index.htm"] {
     display: block !important;
 }
 
-/* 7. Mobielvriendelijk */
+/* 7. Mobielvriendelijk (schermen smaller dan 850px) */
 @media (max-width: 850px) {
     #wrapper.container {
         flex-direction: column !important;
@@ -199,153 +241,4 @@ a[href*="index.htm"] {
     h1, h2.bloc_title, h2.bloc_title a {
         font-size: 21px !important;
     }
-    /* 1. Maak Helmliefhebber linksboven helder wit */
-    body#blog #wrapper #barleft h1.blogpseudo a {
-        color: #ffffff !important;
-        background: none !important;
-    }
-
-    /* 2. Verwijder het oude krul-ornament achter de titel */
-    body#blog #wrapper #blogcontent .bloc-description .post,
-    body#blog #wrapper #blogcontent .bloc-description h2.blogtitle {
-        background: none !important;
-        background-image: none !important;
-        padding-bottom: 10px !important;
-        margin-bottom: 16px !important;
-    }
-    /* =========================================================
-   VERVOLGPAGINA'S: TITEL EN FOTO'S DIRECT BOVENAAN
-   ========================================================= */
-
-    /* Verberg de hele zijbalk op individuele artikelpagina's */
-    body.article #barleft,
-    body[class*="article"] #barleft,
-    body:has(.back_to_blog) #barleft,
-    body:has(a[href="index.htm"]) #barleft {
-        display: none !important;
-    }
-
-    /* Maak een duidelijke knop bovenaan om terug te gaan naar de lijst */
-    #blogcontent > p:first-child a,
-    .back_to_blog,
-    a[href="index.htm"]:not(.blogpseudo a) {
-        display: inline-block !important;
-        background-color: #4b5320 !important;
-        color: #ffffff !important;
-        padding: 10px 18px !important;
-        border-radius: 8px !important;
-        text-decoration: none !important;
-        font-weight: 600 !important;
-        margin-bottom: 18px !important;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12) !important;
-    }
-
-        a[href="index.htm"]:not(.blogpseudo a):hover {
-            background-color: #363d16 !important;
-        }
-
-    /* Zorg dat het artikel op vervolgpagina's de volledige breedte benut */
-    body:has(a[href="index.htm"]) #blogcontent {
-        max-width: 960px !important;
-        margin: 0 auto !important;
-    }
-    /* =========================================================
-   VERVOLGPAGINA'S: ZIJBALK WEG, TITEL EN FOTO'S DIRECT BOVENAAN
-   ========================================================= */
-
-    /* Verberg de hele linker zijbalk op elke pagina behalve de voorpagina */
-    #wrapper:not(:has(.bloc-description)) #barleft {
-        display: none !important;
-    }
-
-    /* Zet het artikel op vervolgpagina's netjes gecentreerd bovenaan */
-    #wrapper:not(:has(.bloc-description)) #blogcontent {
-        width: 100% !important;
-        max-width: 960px !important;
-        margin: 0 auto !important;
-    }
-
-    /* Maak een duidelijke groene terug-knop bovenaan elk artikel */
-    #blogcontent > a,
-    #blogcontent > p:first-child a,
-    a.bt_retour,
-    a[href="index.htm"]:not(.blogpseudo a) {
-        display: inline-block !important;
-        background-color: #4b5320 !important;
-        color: #ffffff !important;
-        padding: 10px 18px !important;
-        border-radius: 8px !important;
-        text-decoration: none !important;
-        font-weight: 600 !important;
-        margin-bottom: 18px !important;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
-    }
-    /* =========================================================
-   VERVOLGPAGINA'S: ZIJBALK & KRULLETJES DEFINITIEF WEG
-   ========================================================= */
-
-    /* Verberg de linker zijbalk op alle vervolgpagina's (waar geen .bloc-description is) */
-    #barleft {
-        display: none !important;
-    }
-
-    /* Zet de zijbalk ALLEEN aan op de startpagina (waar .bloc-description wel staat) */
-    body:has(.bloc-description) #barleft {
-        display: block !important;
-    }
-
-    /* Maak het artikel op vervolgpagina's mooi gecentreerd en breed bovenaan */
-    #wrapper:not(:has(.bloc-description)) #blogcontent,
-    body:not(:has(.bloc-description)) #blogcontent {
-        width: 100% !important;
-        max-width: 960px !important;
-        margin: 0 auto !important;
-        float: none !important;
-    }
-
-    /* Verwijder het oude krul-ornament onder de titel van elk artikel */
-    .bloc_title,
-    .bloc_title::after,
-    .bloc_title::before,
-    .post,
-    .post::before,
-    .post::after,
-    .article_item .post,
-    .frontadmin-blog-article-wrapper {
-        background: none !important;
-        background-image: none !important;
-        content: none !important;
-    }
-
-    /* Duidelijke groene terug-knop bovenaan elk artikel */
-    a[href="index.htm"],
-    a[href="index.html"],
-    a[href="./"],
-    .bt_retour {
-        display: inline-block !important;
-        background-color: #4b5320 !important;
-        color: #ffffff !important;
-        padding: 10px 18px !important;
-        border-radius: 8px !important;
-        text-decoration: none !important;
-        font-weight: 600 !important;
-        margin-bottom: 18px !important;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
-    }
-    /* Verberg deelbalk (Amis / X Post), Kiffs en het volledige reactieblok */
-    .bloc_bottom, .share, .social_share, .kiffs,
-    #comments, .comments, #commentaires, .commentaires, #bloc_commentaires, .bloc-commentaires,
-    #comment_add, .comment_add, .warning, .alert {
-        display: none !important;
-    }
-
-    /* Verberg de enorme Skyrock voettekst helemaal onderaan */
-    #footer, .footer, #skyrock_footer, .skyrock-footer {
-        display: none !important;
-    }
-    /* Verberg de laatste Skyrock-onderdelen onderaan (Archives-carrousel, paginering en Design by Skyrock) */
-    #archives, .archives, .bloc_archives, #blog_archives,
-    .pagination, #pagination, .pager, .nav_pages,
-    .blog_footer, #blog_footer, .habillage, .signaler, a[href*="abonne"], a[href*="abus"] {
-        display: none !important;
-    }
+}
