@@ -1,82 +1,236 @@
-/* 1. Verberg de Skyrock-topbalk, zoekbalk, inlogknoppen en reclame */
+/* =========================================================
+   MODERNE OPMAAK & OPSCHONING VOOR HELMLIEFHEBBER BLOG
+   ========================================================= */
+
+/* 1. Verberg alle oude, niet-werkende Skyrock-onderdelen */
 #header,
 #nav_top,
 #pub_up,
-#barrenoire_logo_menu,
-#fb-root {
-    display: none !important;
-}
-
-/* 2. Verberg de oude Franse Skyrock-zijbalk en niet-werkende actieknoppen */
-#barleft,
-.sidebar,
-.bloc_pub,
+#pub_up_fixed,
+.onchat,
+.mini-liste-actions,
+.liste-actions-centry,
+#more_actions_menu,
+#social,
+#fans,
 .commentaires,
+.bloc_comment,
 .comment_form,
-.bottom_article,
+.js-comment-form,
+.article_footer .actions,
+.kiff_button,
+.partager,
 #footer,
-.footer_skyrock {
+.footer_skyrock,
+#skyrock_footer,
+.signaler {
     display: none !important;
 }
 
-/* 3. Maak de achtergrond rustig en verwijder de oude Skyrock-achtergrondafbeelding */
+/* Verberg lege Skyrock-reactieblokken onder artikelen */
+div[id^="comment-"],
+.comments_bloc,
+.no_comment {
+    display: none !important;
+}
+
+/* 2. Algemene basis & moderne typografie */
+* {
+    box-sizing: border-box;
+}
+
 body#blog {
-    background-image: none !important;
-    background-color: #f4f5f0 !important;
-    color: #222222 !important;
-    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
     font-size: 16px !important;
-    line-height: 1.6 !important;
+    line-height: 1.65 !important;
+    color: #22252a !important;
+    background-color: #eef0eb !important;
+    background-blend-mode: soft-light;
     margin: 0 !important;
-    padding: 0 !important;
+    padding: 20px 15px !important;
 }
 
-/* 4. Centreer de hoofdinhoud over de volledige breedte (zonder smalle kolom) */
-#global,
-#wrapper.container,
-#content,
-.content_slim #content {
-    width: 95% !important;
-    max-width: 960px !important;
-    margin: 20px auto !important;
-    padding: 25px !important;
+/* 3. Hoofdcontainer verbreden en centreren */
+#global.skyrock,
+#wrapper.container {
+    width: 100% !important;
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 24px !important;
+    align-items: flex-start !important;
+}
+
+/* 4. Zijbalk (Links) moderniseren */
+#barleft.sidebar {
+    width: 280px !important;
+    flex-shrink: 0 !important;
     float: none !important;
-    background-color: #ffffff !important;
-    border-radius: 8px !important;
-    box-shadow: 0 2px 12px rgba(0,0,0,0.08) !important;
-    box-sizing: border-box !important;
+    background: #ffffff !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06) !important;
+    border-top: 5px solid #4b5320 !important; /* Legergroen accent */
 }
 
-/* 5. Zorg dat alle helm-foto's netjes schalen op mobiel en desktop */
+#barleft .blogpseudo a {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #2c3518 !important;
+    text-decoration: none !important;
+    display: block !important;
+    margin-bottom: 12px !important;
+}
+
+#barleft .avatar {
+    border-radius: 50% !important;
+    border: 3px solid #4b5320 !important;
+    width: 85px !important;
+    height: 85px !important;
+    object-fit: cover !important;
+}
+
+.sidebar-info-bloc {
+    margin-top: 22px !important;
+    padding-top: 16px !important;
+    border-top: 1px solid #e5e7eb !important;
+}
+
+    .sidebar-info-bloc h3,
+    .sidebar-info-bloc h3 a {
+        font-size: 14px !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.8px !important;
+        color: #4b5320 !important;
+        font-weight: 700 !important;
+        margin: 0 0 10px 0 !important;
+        text-decoration: none !important;
+    }
+
+/* 5. Artikelen & Hoofdinhoud (Rechts) */
+#blogcontent {
+    flex: 1 !important;
+    min-width: 0 !important;
+    width: auto !important;
+    float: none !important;
+    margin: 0 !important;
+}
+
+.bloc-description,
+.bloc.article_item {
+    background: #ffffff !important;
+    border-radius: 12px !important;
+    padding: 28px 32px !important;
+    margin-bottom: 24px !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06) !important;
+    border: 1px solid #e2e5de !important;
+}
+
+/* Titels van de blog en artikelen */
+.blogtitle,
+h2.bloc_title,
+h2.bloc_title a {
+    font-size: 24px !important;
+    font-weight: 700 !important;
+    color: #2c3518 !important;
+    text-decoration: none !important;
+    line-height: 1.3 !important;
+    margin-top: 0 !important;
+    margin-bottom: 14px !important;
+    border-bottom: 2px solid #eef0eb !important;
+    padding-bottom: 10px !important;
+}
+
+    h2.bloc_title a:hover {
+        color: #5d6b28 !important;
+    }
+
+/* Links in teksten en in de List of Helmets */
+.text-image-container a.link,
+.description a {
+    color: #3a4a1c !important;
+    text-decoration: none !important;
+    border-bottom: 1px dotted #7a8b48 !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease;
+}
+
+    .text-image-container a.link:hover,
+    .description a:hover {
+        color: #ffffff !important;
+        background-color: #4b5320 !important;
+        padding: 2px 6px !important;
+        border-radius: 4px !important;
+        border-bottom: none !important;
+    }
+
+/* 6. Afbeeldingen van helmen netjes en responsive maken */
 .article_item img,
-#content img {
+.text-image-container img,
+.image-container img {
     max-width: 100% !important;
     height: auto !important;
+    border-radius: 8px !important;
+    margin: 12px 0 !important;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12) !important;
     display: block !important;
-    margin: 15px auto !important;
-    border-radius: 4px !important;
-    box-shadow: 0 1px 6px rgba(0,0,0,0.12) !important;
 }
 
-/* 6. Maak de koppen en links in je helmenlijst overzichtelijk */
-h1, h2, h3 {
-    color: #1e3523 !important; /* Donker legergroen */
-    margin-top: 1.2em !important;
-}
-
-a {
-    color: #2b4c32 !important;
-    text-decoration: none !important;
-    font-weight: 500;
-}
-
-a:hover {
-    text-decoration: underline !important;
-}
-
-/* 7. Maak de paginanummering onderaan netjes */
-.pagination {
+/* 7. Paginanavigatie onderaan (1, 2, 3... 30) */
+.pagination,
+#pagination {
+    background: #ffffff !important;
+    padding: 15px 20px !important;
+    border-radius: 10px !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05) !important;
     text-align: center !important;
-    padding: 20px 0 !important;
-    font-size: 16px !important;
+}
+
+    .pagination a,
+    #pagination a {
+        display: inline-block !important;
+        padding: 6px 12px !important;
+        margin: 3px !important;
+        background: #eef0eb !important;
+        color: #2c3518 !important;
+        border-radius: 6px !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+    }
+
+        .pagination a:hover,
+        #pagination a:hover {
+            background: #4b5320 !important;
+            color: #ffffff !important;
+        }
+
+/* 8. Mobielvriendelijk (Smartphones & Tablets) */
+@media (max-width: 850px) {
+    #wrapper.container {
+        flex-direction: column !important;
+    }
+
+    #barleft.sidebar {
+        width: 100% !important;
+        order: 2 !important; /* Zet de zijbalk op mobiel onder de helmenlijst */
+    }
+
+    #blogcontent {
+        width: 100% !important;
+        order: 1 !important;
+    }
+
+    .bloc-description,
+    .bloc.article_item {
+        padding: 20px 18px !important;
+    }
+
+    h2.bloc_title,
+    h2.bloc_title a {
+        font-size: 20px !important;
+    }
 }
