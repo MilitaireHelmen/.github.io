@@ -2,8 +2,8 @@
    MODERNE OPMAAK VOOR ZOWEL OUDE ALS NIEUWE PAGINA'S
    ========================================================= */
 
-/* 1. Verberg alle oude Skyrock-onderdelen (boven, reacties, archief-carrousel en onderkant) */
-#header, #nav_top, #pub_up, #pub_up_fixed, .onchat,
+/* 1. Verberg alle oude Skyrock-onderdelen (reacties, archief-carrousel en onderkant) */
+#nav_top, #pub_up, #pub_up_fixed, .onchat,
 .mini-liste-actions, .liste-actions-centry, #more_actions_menu,
 #social, #fans, .commentaires, #commentaires, .bloc_comment, .bloc_commentaires, .bloc-commentaires,
 .comment_form, .js-comment-form, #comment_add, .comment_add,
@@ -93,15 +93,15 @@ body#blog #wrapper #barleft h1.blogpseudo a {
     border-top: 1px solid #e5e7eb !important;
 }
 
-.sidebar-info-bloc h3, .sidebar-info-bloc h3 a {
-    font-size: 14px !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.8px !important;
-    color: #4b5320 !important;
-    font-weight: 700 !important;
-    margin: 0 0 10px 0 !important;
-    text-decoration: none !important;
-}
+    .sidebar-info-bloc h3, .sidebar-info-bloc h3 a {
+        font-size: 14px !important;
+        text-transform: uppercase !important;
+        letter-spacing: 0.8px !important;
+        color: #4b5320 !important;
+        font-weight: 700 !important;
+        margin: 0 0 10px 0 !important;
+        text-decoration: none !important;
+    }
 
 /* 5. Hoofdinhoud: zowel oude (#blogcontent) als NIEUWE pagina's (#content) */
 #blogcontent {
@@ -180,12 +180,12 @@ a[href="./"]:not(.blogpseudo a) {
     transition: background-color 0.2s ease;
 }
 
-#content > p:first-child a:hover,
-a[href*="index.htm"]:hover,
-.bt_retour:hover {
-    background-color: #363d16 !important;
-    color: #ffffff !important;
-}
+    #content > p:first-child a:hover,
+    a[href*="index.htm"]:hover,
+    .bt_retour:hover {
+        background-color: #363d16 !important;
+        color: #ffffff !important;
+    }
 
 /* Links in artikelen en helmenlijst */
 .text-image-container a.link,
@@ -197,15 +197,15 @@ a[href*="index.htm"]:hover,
     font-weight: 500 !important;
 }
 
-.text-image-container a.link:hover,
-.description a:hover,
-#content a:hover {
-    color: #ffffff !important;
-    background-color: #4b5320 !important;
-    padding: 2px 6px !important;
-    border-radius: 4px !important;
-    border-bottom: none !important;
-}
+    .text-image-container a.link:hover,
+    .description a:hover,
+    #content a:hover {
+        color: #ffffff !important;
+        background-color: #4b5320 !important;
+        padding: 2px 6px !important;
+        border-radius: 4px !important;
+        border-bottom: none !important;
+    }
 
 /* 6. Alle foto's haarscherp en passend binnen het kader */
 #content img,
@@ -242,53 +242,32 @@ a[href*="index.htm"]:hover,
         font-size: 21px !important;
     }
 }
-/* Maak de oorspronkelijke terug-link van Skyrock weer zichtbaar als groene knop */
-.mini-liste-actions,
-.liste-actions-centry {
+
+/* 8. Maak het bovenste vak (#header) open voor de terug-link, maar verberg Skyrock-rommel */
+#header {
     display: block !important;
     background: transparent !important;
     border: none !important;
-    margin-bottom: 16px !important;
+    box-shadow: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-width: 960px !important;
+    margin: 0 auto 12px auto !important;
+    padding: 0 !important;
 }
 
-    .mini-liste-actions li:not(:first-child),
-    .liste-actions-centry li:not(:first-child) {
+    #header > *:not(:has(a[href*="index.htm"])) {
         display: none !important;
     }
 
-    .mini-liste-actions a[href*="index.htm"],
-    .liste-actions-centry a[href*="index.htm"] {
+    #header a[href*="index.htm"] {
         display: inline-block !important;
+        visibility: visible !important;
         background-color: #4b5320 !important;
         color: #ffffff !important;
         padding: 10px 18px !important;
         border-radius: 8px !important;
         text-decoration: none !important;
         font-weight: 600 !important;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
     }
-/* Maak de oorspronkelijke terug-link van Skyrock weer zichtbaar als groene knop */
-.mini-liste-actions,
-.liste-actions-centry {
-    display: block !important;
-    background: transparent !important;
-    border: none !important;
-    margin-bottom: 16px !important;
-}
-
-.mini-liste-actions li:not(:first-child),
-.liste-actions-centry li:not(:first-child) {
-    display: none !important;
-}
-
-.mini-liste-actions a[href*="index.htm"],
-.liste-actions-centry a[href*="index.htm"] {
-    display: inline-block !important;
-    background-color: #4b5320 !important;
-    color: #ffffff !important;
-    padding: 10px 18px !important;
-    border-radius: 8px !important;
-    text-decoration: none !important;
-    font-weight: 600 !important;
-}
-
-
