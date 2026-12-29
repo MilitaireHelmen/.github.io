@@ -271,3 +271,35 @@ a[href="./"]:not(.blogpseudo a) {
         font-weight: 600 !important;
         box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
     }
+/* Haal de link 'Retour au blog' uit de verborgen zijbalk en zet hem bovenaan als groene knop */
+body:not(:has(.bloc-description)) #barleft {
+    display: block !important;
+    width: 100% !important;
+    max-width: 960px !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 auto 12px auto !important;
+}
+
+    /* Verberg alles in de zijbalk op artikelpagina's BEHALVE het vak waar de terug-link in zit */
+    body:not(:has(.bloc-description)) #barleft > *:not(:has(a[href*="index.htm"])) {
+        display: none !important;
+    }
+
+    body:not(:has(.bloc-description)) #barleft div:has(a[href*="index.htm"]) > *:not(a[href*="index.htm"]) {
+        display: none !important;
+    }
+
+    /* Maak de terug-knop zelf groot, groen en klikbaar bovenaan */
+    body:not(:has(.bloc-description)) #barleft a[href*="index.htm"] {
+        display: inline-block !important;
+        background-color: #4b5320 !important;
+        color: #ffffff !important;
+        padding: 10px 18px !important;
+        border-radius: 8px !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
+    }
