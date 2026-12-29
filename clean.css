@@ -213,3 +213,39 @@ a[href*="index.htm"] {
         padding-bottom: 10px !important;
         margin-bottom: 16px !important;
     }
+    /* =========================================================
+   VERVOLGPAGINA'S: TITEL EN FOTO'S DIRECT BOVENAAN
+   ========================================================= */
+
+    /* Verberg de hele zijbalk op individuele artikelpagina's */
+    body.article #barleft,
+    body[class*="article"] #barleft,
+    body:has(.back_to_blog) #barleft,
+    body:has(a[href="index.htm"]) #barleft {
+        display: none !important;
+    }
+
+    /* Maak een duidelijke knop bovenaan om terug te gaan naar de lijst */
+    #blogcontent > p:first-child a,
+    .back_to_blog,
+    a[href="index.htm"]:not(.blogpseudo a) {
+        display: inline-block !important;
+        background-color: #4b5320 !important;
+        color: #ffffff !important;
+        padding: 10px 18px !important;
+        border-radius: 8px !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+        margin-bottom: 18px !important;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12) !important;
+    }
+
+        a[href="index.htm"]:not(.blogpseudo a):hover {
+            background-color: #363d16 !important;
+        }
+
+    /* Zorg dat het artikel op vervolgpagina's de volledige breedte benut */
+    body:has(a[href="index.htm"]) #blogcontent {
+        max-width: 960px !important;
+        margin: 0 auto !important;
+    }
