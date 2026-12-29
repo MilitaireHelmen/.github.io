@@ -2,7 +2,7 @@
    MODERNE OPMAAK VOOR ZOWEL OUDE ALS NIEUWE PAGINA'S
    ========================================================= */
 
-/* 1. Verberg alle oude Skyrock-onderdelen (reacties, archief-carrousel en onderkant) */
+/* 1. Verberg oude Skyrock-onderdelen (reacties, archief-carrousel en onderkant) */
 #nav_top, #pub_up, #pub_up_fixed, .onchat,
 .mini-liste-actions, .liste-actions-centry, #more_actions_menu,
 #social, #fans, .commentaires, #commentaires, .bloc_comment, .bloc_commentaires, .bloc-commentaires,
@@ -49,10 +49,10 @@ body#blog {
     align-items: flex-start !important;
 }
 
-/* 4. Zijbalk links: ALLEEN zichtbaar op de startpagina (waar .bloc-description is) */
-#barleft,
-#barleft.sidebar {
-    display: none !important;
+/* 4. Zijbalk links: ALLEEN normaal zichtbaar op de startpagina (waar .bloc-description is) */
+body:has(.bloc-description) #barleft,
+body:has(.bloc-description) #barleft.sidebar {
+    display: block !important;
     width: 280px !important;
     flex-shrink: 0 !important;
     float: none !important;
@@ -61,11 +61,6 @@ body#blog {
     padding: 20px !important;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06) !important;
     border-top: 5px solid #4b5320 !important;
-}
-
-body:has(.bloc-description) #barleft,
-body:has(.bloc-description) #barleft.sidebar {
-    display: block !important;
 }
 
 #barleft .blogpseudo a,
@@ -103,18 +98,10 @@ body#blog #wrapper #barleft h1.blogpseudo a {
         text-decoration: none !important;
     }
 
-/* 5. Hoofdinhoud: zowel oude (#blogcontent) als NIEUWE pagina's (#content) */
+/* 5. Hoofdinhoud: op vervolgpagina's altijd breed en gecentreerd in het midden */
 #blogcontent {
     flex: 1 !important;
     min-width: 0 !important;
-    width: auto !important;
-    float: none !important;
-    margin: 0 !important;
-}
-
-/* Op vervolgpagina's mooi gecentreerd en breed bovenaan */
-#wrapper:not(:has(.bloc-description)) #blogcontent,
-body:not(:has(.bloc-description)) #blogcontent {
     width: 100% !important;
     max-width: 960px !important;
     margin: 0 auto !important;
@@ -124,7 +111,6 @@ body:not(:has(.bloc-description)) #blogcontent {
 #content,
 .bloc-description,
 .bloc.article_item {
-    flex: 1 !important;
     width: 100% !important;
     background: #ffffff !important;
     border-radius: 12px !important;
@@ -158,35 +144,6 @@ h1, .blogtitle, h2.bloc_title, h2.bloc_title a {
     content: none !important;
 }
 
-/* Groene terug-knop bovenaan artikelpagina's */
-#content > p:first-child a,
-#blogcontent > a,
-#blogcontent > p:first-child a,
-.back_to_blog,
-.bt_retour,
-a[href="index.htm"]:not(.blogpseudo a),
-a[href="index.html"]:not(.blogpseudo a),
-a[href="./"]:not(.blogpseudo a) {
-    display: inline-block !important;
-    background-color: #4b5320 !important;
-    color: #ffffff !important;
-    padding: 10px 18px !important;
-    border-radius: 8px !important;
-    text-decoration: none !important;
-    font-weight: 600 !important;
-    margin-bottom: 18px !important;
-    border-bottom: none !important;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
-    transition: background-color 0.2s ease;
-}
-
-    #content > p:first-child a:hover,
-    a[href*="index.htm"]:hover,
-    .bt_retour:hover {
-        background-color: #363d16 !important;
-        color: #ffffff !important;
-    }
-
 /* Links in artikelen en helmenlijst */
 .text-image-container a.link,
 .description a,
@@ -207,6 +164,19 @@ a[href="./"]:not(.blogpseudo a) {
         border-bottom: none !important;
     }
 
+/* Maak 'Return to List of Helmets' onderaan artikelen een groene knop */
+a[href*="List-of-Helmets"] {
+    display: inline-block !important;
+    background-color: #4b5320 !important;
+    color: #ffffff !important;
+    padding: 10px 18px !important;
+    border-radius: 8px !important;
+    text-decoration: none !important;
+    font-weight: 600 !important;
+    border-bottom: none !important;
+    margin-top: 10px !important;
+}
+
 /* 6. Alle foto's haarscherp en passend binnen het kader */
 #content img,
 .article_item img,
@@ -221,29 +191,37 @@ a[href="./"]:not(.blogpseudo a) {
     display: block !important;
 }
 
-/* 7. Mobielvriendelijk (schermen smaller dan 850px) */
-@media (max-width: 850px) {
-    #wrapper.container {
-        flex-direction: column !important;
-    }
-
-    #barleft.sidebar {
-        width: 100% !important;
-        order: 2 !important;
-    }
-
-    #blogcontent, #content {
-        width: 100% !important;
-        padding: 20px 18px !important;
-        order: 1 !important;
-    }
-
-    h1, h2.bloc_title, h2.bloc_title a {
-        font-size: 21px !important;
-    }
+/* 7. Zwevende terug-knop linksboven op vervolgpagina's (duwt niets opzij) */
+body:not(:has(.bloc-description)) #barleft {
+    display: block !important;
+    position: fixed !important;
+    top: 16px !important;
+    left: 16px !important;
+    width: auto !important;
+    z-index: 9999 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
 }
 
-/* 8. Maak het bovenste vak (#header) open voor de terug-link, maar verberg Skyrock-rommel */
+    body:not(:has(.bloc-description)) #barleft *:not(:has(a[href*="index.htm"])):not(a[href*="index.htm"]):not(a[href*="index.htm"] *) {
+        display: none !important;
+    }
+
+    body:not(:has(.bloc-description)) #barleft a[href*="index.htm"],
+    #header a[href*="index.htm"] {
+        display: inline-block !important;
+        background-color: #4b5320 !important;
+        color: #ffffff !important;
+        padding: 10px 16px !important;
+        border-radius: 8px !important;
+        text-decoration: none !important;
+        font-weight: 600 !important;
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2) !important;
+    }
+
 #header {
     display: block !important;
     background: transparent !important;
@@ -260,46 +238,24 @@ a[href="./"]:not(.blogpseudo a) {
         display: none !important;
     }
 
-    #header a[href*="index.htm"] {
-        display: inline-block !important;
-        visibility: visible !important;
-        background-color: #4b5320 !important;
-        color: #ffffff !important;
-        padding: 10px 18px !important;
-        border-radius: 8px !important;
-        text-decoration: none !important;
-        font-weight: 600 !important;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
+/* 8. Mobielvriendelijk */
+@media (max-width: 850px) {
+    #wrapper.container {
+        flex-direction: column !important;
     }
-/* Haal de link 'Retour au blog' uit de verborgen zijbalk en zet hem bovenaan als groene knop */
-body:not(:has(.bloc-description)) #barleft {
-    display: block !important;
-    width: 100% !important;
-    max-width: 960px !important;
-    background: transparent !important;
-    border: none !important;
-    box-shadow: none !important;
-    padding: 0 !important;
-    margin: 0 auto 12px auto !important;
+
+    body:has(.bloc-description) #barleft.sidebar {
+        width: 100% !important;
+        order: 2 !important;
+    }
+
+    #blogcontent, #content {
+        width: 100% !important;
+        padding: 20px 18px !important;
+        order: 1 !important;
+    }
+
+    h1, h2.bloc_title, h2.bloc_title a {
+        font-size: 21px !important;
+    }
 }
-
-    /* Verberg alles in de zijbalk op artikelpagina's BEHALVE het vak waar de terug-link in zit */
-    body:not(:has(.bloc-description)) #barleft > *:not(:has(a[href*="index.htm"])) {
-        display: none !important;
-    }
-
-    body:not(:has(.bloc-description)) #barleft div:has(a[href*="index.htm"]) > *:not(a[href*="index.htm"]) {
-        display: none !important;
-    }
-
-    /* Maak de terug-knop zelf groot, groen en klikbaar bovenaan */
-    body:not(:has(.bloc-description)) #barleft a[href*="index.htm"] {
-        display: inline-block !important;
-        background-color: #4b5320 !important;
-        color: #ffffff !important;
-        padding: 10px 18px !important;
-        border-radius: 8px !important;
-        text-decoration: none !important;
-        font-weight: 600 !important;
-        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15) !important;
-    }
